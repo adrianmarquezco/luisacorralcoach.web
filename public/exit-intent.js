@@ -8,7 +8,7 @@
   if (EXCLUDED_PATHS.indexOf(path) !== -1) return;
 
   var STORAGE_KEY = 'exitPopupShownAt';
-  var COOLDOWN_MS = 7 * 24 * 60 * 60 * 1000; // 7 días
+  var COOLDOWN_MS = 3 * 24 * 60 * 60 * 1000; // 3 días
 
   function cooldownActive() {
     try {
@@ -21,21 +21,22 @@
 
   if (cooldownActive()) return;
 
+  var CTA_HREF = 'https://wa.me/34616054001?text=' + encodeURIComponent('Hola Luisa, vengo del aviso de tu web y quiero reservar la consulta gratuita de 30 minutos.');
+
+  function track(name) {
+    try { if (typeof gtag === 'function') gtag('event', name, { send_to: 'G-F4LRB81MPV', popup: 'exit_consulta_gratuita' }); } catch (e) {}
+  }
+
   var startTime = Date.now();
   var armed = false;
   var shown = false;
   var lastFocusedEl = null;
   var lastScrollY = window.scrollY;
 
-  function scrolledFraction() {
-    var max = document.documentElement.scrollHeight - window.innerHeight;
-    return max > 0 ? window.scrollY / max : 0;
-  }
-
   function checkArmed() {
     if (armed) return;
     var elapsed = Date.now() - startTime;
-    if (elapsed > 30000 || (elapsed > 15000 && scrolledFraction() > 0.25)) {
+    if (elapsed > 8000) {
       armed = true;
     }
   }
@@ -53,14 +54,14 @@
           '<img src="/assets/images/luisa-corral-retrato-sobre-mi-640w.webp" alt="Luisa Corral" width="72" height="72" loading="eager" decoding="async">' +
           '<span class="exit-icon-badge"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>' +
         '</div>' +
-        '<span class="exit-badge">Antes de irte</span>' +
-        '<h2 class="exit-title" id="exit-popup-title">Antes de irte, cuéntame qué te trae por aquí</h2>' +
-        '<p class="exit-subtitle">Puedes escribirme ahora mismo y te respondo yo misma, Luisa. No hace falta que lo tengas todo decidido.</p>' +
-        '<a href="https://wa.me/34616054001" target="_blank" rel="noopener noreferrer nofollow" class="exit-cta" id="exit-popup-cta">' +
-          '<i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Escribir por WhatsApp' +
+        '<span class="exit-badge">Consulta gratuita</span>' +
+        '<h2 class="exit-title" id="exit-popup-title">¿Hablamos 30 minutos, sin coste?</h2>' +
+        '<p class="exit-subtitle">Reserva aquí tu consulta gratuita de 30 minutos por videollamada. Me cuentas qué te trae por aquí y te digo con sinceridad si puedo ayudarte. Sin compromiso.</p>' +
+        '<a href="' + CTA_HREF + '" target="_blank" rel="noopener noreferrer nofollow" class="exit-cta" id="exit-popup-cta">' +
+          '<i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Quiero mi consulta gratuita' +
         '</a>' +
         '<button type="button" class="exit-secondary">No, gracias, seguir navegando</button>' +
-        '<div class="exit-trust"><i class="fa-solid fa-star" aria-hidden="true"></i><span>Primera consulta gratuita · Sin compromiso</span></div>' +
+        '<div class="exit-trust"><i class="fa-solid fa-star" aria-hidden="true"></i><span>Te respondo yo misma, Luisa · Sin compromiso</span></div>' +
       '</div>';
     document.body.appendChild(overlay);
     return overlay;
@@ -104,6 +105,7 @@
     lastFocusedEl = document.activeElement;
     overlay = buildPopup();
     overlay.classList.add('is-visible');
+    track('popup_view');
     document.body.classList.add('lc-exit-open');
 
     overlay.addEventListener('click', function (e) {
@@ -112,6 +114,7 @@
     overlay.querySelector('.exit-close').addEventListener('click', closePopup);
     overlay.querySelector('.exit-secondary').addEventListener('click', closePopup);
     overlay.querySelector('#exit-popup-cta').addEventListener('click', function () {
+      track('popup_click');
       if (typeof gtag_report_conversion_wa === 'function') gtag_report_conversion_wa();
       closePopup();
     });
