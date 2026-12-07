@@ -21,10 +21,30 @@
 
   if (cooldownActive()) return;
 
-  var CTA_HREF = 'https://wa.me/34616054001?text=' + encodeURIComponent('Hola Luisa, vengo del aviso de tu web y quiero reservar la consulta gratuita de 30 minutos.');
+  // En la sección de lecturas de oráculo el aviso ayuda a elegir lectura, en lugar de ofrecer la consulta gratuita.
+  var IS_ORACULO = path === '/lectura-de-oraculo' || path.indexOf('/lectura-de-oraculo/') === 0;
+  var COPY = IS_ORACULO ? {
+    msg: 'Hola Luisa, vengo del aviso de tu web y quiero que me ayudes a elegir una lectura de oráculo.',
+    badge: 'Lecturas de oráculo',
+    title: '¿Te ayudo a elegir tu lectura?',
+    text: 'Cuéntame qué estás viviendo y te recomiendo la lectura que mejor encaja. 15 €, en imágenes y audios en 24-48 h.',
+    cta: 'Ayúdame a elegir',
+    trust: 'Te respondo yo misma, Luisa',
+    popup: 'exit_oraculo'
+  } : {
+    msg: 'Hola Luisa, vengo del aviso de tu web y quiero reservar la consulta gratuita de 30 minutos.',
+    badge: 'Consulta gratuita',
+    title: '¿Hablamos 30 minutos, sin coste?',
+    text: 'Reserva aquí tu consulta gratuita de 30 minutos por videollamada. Me cuentas qué te trae por aquí y te digo con sinceridad si puedo ayudarte. Sin compromiso.',
+    cta: 'Quiero mi consulta gratuita',
+    trust: 'Te respondo yo misma, Luisa · Sin compromiso',
+    popup: 'exit_consulta_gratuita'
+  };
+
+  var CTA_HREF = 'https://wa.me/34616054001?text=' + encodeURIComponent(COPY.msg);
 
   function track(name) {
-    try { if (typeof gtag === 'function') gtag('event', name, { send_to: 'G-F4LRB81MPV', popup: 'exit_consulta_gratuita' }); } catch (e) {}
+    try { if (typeof gtag === 'function') gtag('event', name, { send_to: 'G-F4LRB81MPV', popup: COPY.popup }); } catch (e) {}
   }
 
   var startTime = Date.now();
@@ -54,14 +74,14 @@
           '<img src="/assets/images/luisa-corral-retrato-sobre-mi-640w.webp" alt="Luisa Corral" width="72" height="72" loading="eager" decoding="async">' +
           '<span class="exit-icon-badge"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>' +
         '</div>' +
-        '<span class="exit-badge">Consulta gratuita</span>' +
-        '<h2 class="exit-title" id="exit-popup-title">¿Hablamos 30 minutos, sin coste?</h2>' +
-        '<p class="exit-subtitle">Reserva aquí tu consulta gratuita de 30 minutos por videollamada. Me cuentas qué te trae por aquí y te digo con sinceridad si puedo ayudarte. Sin compromiso.</p>' +
+        '<span class="exit-badge">' + COPY.badge + '</span>' +
+        '<h2 class="exit-title" id="exit-popup-title">' + COPY.title + '</h2>' +
+        '<p class="exit-subtitle">' + COPY.text + '</p>' +
         '<a href="' + CTA_HREF + '" target="_blank" rel="noopener noreferrer nofollow" class="exit-cta" id="exit-popup-cta">' +
-          '<i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Quiero mi consulta gratuita' +
+          '<i class="fa-brands fa-whatsapp" aria-hidden="true"></i> ' + COPY.cta +
         '</a>' +
         '<button type="button" class="exit-secondary">No, gracias, seguir navegando</button>' +
-        '<div class="exit-trust"><i class="fa-solid fa-star" aria-hidden="true"></i><span>Te respondo yo misma, Luisa · Sin compromiso</span></div>' +
+        '<div class="exit-trust"><i class="fa-solid fa-star" aria-hidden="true"></i><span>' + COPY.trust + '</span></div>' +
       '</div>';
     document.body.appendChild(overlay);
     return overlay;
