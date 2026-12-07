@@ -108,6 +108,9 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       "inLanguage": "es-ES",
       "breadcrumb": {
         "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/evolutiva-anual#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/evolutiva-anual#service"
       }
     },
     {
@@ -193,6 +196,9 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 .lc-or-link:hover{color:#2D1B3D}
 .lc-or-note{background:#FAF7FC;border-left:4px solid #9B7EBD;border-radius:.75rem;padding:1rem 1.25rem;color:#6B5B7A;font-size:.95rem}
 @media (max-width:767px){.lc-or-hero-cta{width:100%}}
+.lc-bc{display:flex;flex-wrap:wrap;align-items:center;column-gap:.5rem;list-style:none;margin:0;padding:0}
+.lc-bc li{display:flex;align-items:center;gap:.5rem;min-height:44px}
+.lc-bc a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
   <body style="font-family:var(--font-family-body);"><a href="#main-content" class="skip-link">Saltar al contenido</a><style>.skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#2D1B3D;color:#fff;padding:.5rem 1rem;border-radius:0 0 .5rem 0;font-size:.875rem;font-weight:600;text-decoration:none}.skip-link:focus{left:0}</style><header id="global-header" class="code-section bg-[#FAF7FC] shadow-sm sticky top-0 z-50">
@@ -322,13 +328,13 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 
 <!-- Breadcrumb -->
 <div class="bg-[#FAF7FC] border-b border-[#E5D9F2]">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
-    <nav aria-label="Ruta de navegación" class="text-sm text-[#6B5B7A] flex items-center gap-2 flex-wrap">
-      <a href="/" class="hover:text-[#9B7EBD]">Inicio</a>
-      <i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i>
-      <a href="/lectura-de-oraculo" class="hover:text-[#9B7EBD]">Lectura de oráculo</a>
-      <i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i>
-      <span class="text-[#2D1B3D] font-semibold">Evolutiva anual</span>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1">
+    <nav aria-label="Ruta de navegación" class="text-sm text-[#6B5B7A]">
+      <ol class="lc-bc">
+        <li><a href="/" class="hover:text-[#9B7EBD]">Inicio</a></li>
+        <li><i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i><a href="/lectura-de-oraculo" class="hover:text-[#9B7EBD]">Lectura de oráculo</a></li>
+        <li><i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i><span class="text-[#2D1B3D] font-semibold" aria-current="page">Evolutiva anual</span></li>
+      </ol>
     </nav>
   </div>
 </div>

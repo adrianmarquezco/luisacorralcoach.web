@@ -64,7 +64,11 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <meta name="twitter:title" content="Lectura de Oráculo de Navidad y del Regalo | L. Corral">
 <meta name="twitter:description" content="Cuatro lecturas de oráculo de Navidad, entre ellas la Lectura del Regalo de 5 cartas. 15 € cada una, en 24-48 h por WhatsApp.">
 <meta name="keywords" content="lectura de oráculo de Navidad, lectura del regalo, lectura de los Reyes Magos, lectura de Navidad cartas, lectura del árbol de Navidad, lectura de la estrella de Navidad">
-<meta property="og:image" content="https://www.luisacorralcoach.com/assets/provider/istock/2207137241.webp">
+<meta property="og:image" content="https://www.luisacorralcoach.com/assets/images/oraculos/oraculos-luisa-corral-1200w.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1600">
+<meta property="og:image:alt" content="Los cuatro oráculos con los que trabaja Luisa Corral sobre una mesa de madera">
+<meta property="og:image:type" content="image/webp">
 <meta property="og:url" content="https://www.luisacorralcoach.com/lectura-de-oraculo/navidad">
 <link rel="canonical" href="https://www.luisacorralcoach.com/lectura-de-oraculo/navidad">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM site summary">
@@ -108,6 +112,9 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       "inLanguage": "es-ES",
       "breadcrumb": {
         "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad#service"
       }
     },
     {
@@ -144,7 +151,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           "price": "15",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
-          "url": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad"
+          "url": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad#lectura-reyes-magos"
         },
         {
           "@type": "Offer",
@@ -152,7 +159,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           "price": "15",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
-          "url": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad"
+          "url": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad#lectura-arbol-de-navidad"
         },
         {
           "@type": "Offer",
@@ -160,7 +167,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           "price": "15",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
-          "url": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad"
+          "url": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad#lectura-estrella-de-navidad"
         }
       ]
     },
@@ -227,6 +234,11 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 .lc-or-link:hover{color:#2D1B3D}
 .lc-or-note{background:#FAF7FC;border-left:4px solid #9B7EBD;border-radius:.75rem;padding:1rem 1.25rem;color:#6B5B7A;font-size:.95rem}
 @media (max-width:767px){.lc-or-hero-cta{width:100%}}
+.lc-or-hero-ctas{flex-wrap:wrap}
+@media (min-width:640px){.lc-or-hero-cta{white-space:nowrap}}
+.lc-bc{display:flex;flex-wrap:wrap;align-items:center;column-gap:.5rem;list-style:none;margin:0;padding:0}
+.lc-bc li{display:flex;align-items:center;gap:.5rem;min-height:44px}
+.lc-bc a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
   <body style="font-family:var(--font-family-body);"><a href="#main-content" class="skip-link">Saltar al contenido</a><style>.skip-link{position:absolute;left:-9999px;top:0;z-index:9999;background:#2D1B3D;color:#fff;padding:.5rem 1rem;border-radius:0 0 .5rem 0;font-size:.875rem;font-weight:600;text-decoration:none}.skip-link:focus{left:0}</style><header id="global-header" class="code-section bg-[#FAF7FC] shadow-sm sticky top-0 z-50">
@@ -356,13 +368,13 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 
 <!-- Breadcrumb -->
 <div class="bg-[#FAF7FC] border-b border-[#E5D9F2]">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
-    <nav aria-label="Ruta de navegación" class="text-sm text-[#6B5B7A] flex items-center gap-2 flex-wrap">
-      <a href="/" class="hover:text-[#9B7EBD]">Inicio</a>
-      <i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i>
-      <a href="/lectura-de-oraculo" class="hover:text-[#9B7EBD]">Lectura de oráculo</a>
-      <i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i>
-      <span class="text-[#2D1B3D] font-semibold">Navidad</span>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1">
+    <nav aria-label="Ruta de navegación" class="text-sm text-[#6B5B7A]">
+      <ol class="lc-bc">
+        <li><a href="/" class="hover:text-[#9B7EBD]">Inicio</a></li>
+        <li><i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i><a href="/lectura-de-oraculo" class="hover:text-[#9B7EBD]">Lectura de oráculo</a></li>
+        <li><i class="fa-solid fa-chevron-right text-xs" aria-hidden="true"></i><span class="text-[#2D1B3D] font-semibold" aria-current="page">Navidad</span></li>
+      </ol>
     </nav>
   </div>
 </div>
@@ -374,13 +386,13 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
         <span class="inline-block px-4 py-2 bg-[#E8D7F1] text-[#7A5FA0] rounded-full text-sm font-semibold mb-4">Lecturas de Navidad · 15 €</span>
         <h1 class="text-4xl md:text-5xl font-bold text-[#2D1B3D] mb-6">Lectura de oráculo de <span class="text-[#9B7EBD]">Navidad</span></h1>
         <p class="text-lg text-[#6B5B7A] mb-8">Cuatro lecturas para vivir estas fechas con más conciencia, empezando por la Lectura del Regalo: ¿y si la vida estuviera ofreciéndote un regalo que todavía no has descubierto?</p>
-        <div class="flex flex-col sm:flex-row gap-4">
+        <div class="lc-or-hero-ctas flex flex-col sm:flex-row flex-wrap gap-4">
           <a href="https://wa.me/34616054001?text=Hola%20Luisa%2C%20quiero%20la%20Lectura%20del%20Regalo." onclick="return gtag_report_conversion_wa();" target="_blank" rel="noopener noreferrer nofollow" class="lc-or-hero-cta inline-flex items-center justify-center bg-[#9B7EBD] text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-[#7A5FA0] transition-all duration-300 shadow-lg">
             <i class="fa-brands fa-whatsapp mr-3 text-xl" aria-hidden="true"></i>
             Quiero la Lectura del Regalo
           </a>
           <a href="#lectura-del-regalo" class="lc-or-hero-cta inline-flex items-center justify-center px-8 py-4 rounded-full font-semibold text-lg border-2 border-[#9B7EBD] text-[#7A5FA0] hover:bg-[#9B7EBD] hover:text-white transition-all duration-300">
-            Ver la Lectura del Regalo
+            Ver la lectura
           </a>
         </div>
         <div class="lc-or-facts mt-8">
@@ -391,7 +403,6 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
         </div>
       </div>
       <div class="relative">
-        <!-- PENDIENTE: foto real de los oráculos -->
         <div class="lc-or-deco shadow-2xl" aria-hidden="true">
           <i class="fa-solid fa-gift"></i>
           <p class="text-2xl font-bold">Lectura del Regalo</p>
@@ -438,21 +449,21 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
     <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-4">¿Qué otras lecturas de Navidad puedo pedir?</h2>
     <p class="text-lg text-[#6B5B7A] mb-8 max-w-3xl">Además de la Lectura del Regalo, hay otras tres lecturas de Navidad, cada una con su propia simbología.</p>
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-      <article class="lc-or-card bg-white rounded-3xl p-8 shadow-lg border border-[#E5D9F2]">
+      <article class="lc-or-card bg-white rounded-3xl p-8 shadow-lg border border-[#E5D9F2]" id="lectura-reyes-magos">
         <!-- PENDIENTE Luisa: nº de cartas/posiciones -->
         <h3 class="text-xl font-bold text-[#2D1B3D] mb-3">Lectura de los Reyes Magos</h3>
         <p class="text-[#6B5B7A] mb-4 lc-or-grow">Una lectura para reflexionar, con la simbología de los Reyes Magos, sobre lo que deseas pedir y recibir de cara al nuevo año.</p>
         <p class="text-[#2D1B3D] font-semibold mb-4">15 € · Entrega en 24-48 h</p>
         <div><a href="https://wa.me/34616054001?text=Hola%20Luisa%2C%20quiero%20la%20Lectura%20de%20los%20Reyes%20Magos." onclick="return gtag_report_conversion_wa();" target="_blank" rel="noopener noreferrer nofollow" class="lc-or-wa"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Pedir esta lectura</a></div>
       </article>
-      <article class="lc-or-card bg-white rounded-3xl p-8 shadow-lg border border-[#E5D9F2]">
+      <article class="lc-or-card bg-white rounded-3xl p-8 shadow-lg border border-[#E5D9F2]" id="lectura-arbol-de-navidad">
         <!-- PENDIENTE Luisa: nº de cartas/posiciones -->
         <h3 class="text-xl font-bold text-[#2D1B3D] mb-3">Lectura del Árbol de Navidad</h3>
         <p class="text-[#6B5B7A] mb-4 lc-or-grow">Una lectura para mirar lo que ha crecido en ti este año y lo que quieres seguir cultivando.</p>
         <p class="text-[#2D1B3D] font-semibold mb-4">15 € · Entrega en 24-48 h</p>
         <div><a href="https://wa.me/34616054001?text=Hola%20Luisa%2C%20quiero%20la%20Lectura%20del%20%C3%81rbol%20de%20Navidad." onclick="return gtag_report_conversion_wa();" target="_blank" rel="noopener noreferrer nofollow" class="lc-or-wa"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Pedir esta lectura</a></div>
       </article>
-      <article class="lc-or-card bg-white rounded-3xl p-8 shadow-lg border border-[#E5D9F2]">
+      <article class="lc-or-card bg-white rounded-3xl p-8 shadow-lg border border-[#E5D9F2]" id="lectura-estrella-de-navidad">
         <!-- PENDIENTE Luisa: nº de cartas/posiciones -->
         <h3 class="text-xl font-bold text-[#2D1B3D] mb-3">Lectura de la Estrella de Navidad</h3>
         <p class="text-[#6B5B7A] mb-4 lc-or-grow">Una lectura para reconectar con aquello que te guía y te orienta en este momento.</p>
