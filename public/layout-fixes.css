@@ -701,9 +701,7 @@ main h2[id] { scroll-margin-top: 7rem; }
 .post-body > div > h4,
 .post-body > div > blockquote,
 .post-body > div > .post-box {
-  max-width: 40rem;
-  margin-left: 0;
-  margin-right: auto;
+  max-width: none;
 }
 .post-body > div > p,
 .post-body > div > ul > li,
@@ -788,6 +786,5 @@ section :is(p,li) a.text-\[\#9B7EBD\],
 section :is(p,li) a.text-\[\#9B7EBD\]:hover,
 .post-body :is(p,li) a:hover { color: #2D1B3D; }
 
-/* Blog: todas las secciones de contenido con el mismo contenedor, para un único borde izquierdo */
-.post-body > div.max-w-3xl,
-.post-body > div.max-w-7xl { max-width: 56rem; }
+/* Blog: una única columna de lectura centrada (~70-75 caracteres por línea) para texto, tarjetas, tablas y FAQ */
+.post-body > div { max-width: 44rem; margin-left: auto; margin-right: auto; }
