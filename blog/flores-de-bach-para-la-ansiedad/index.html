@@ -31,10 +31,10 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&amp;family=Nunito+Sans:wght@300;400;500;600;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript>
         <link
-            href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Nunito+Sans:wght@300;400;500;600;700&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700&display=swap"
             rel="stylesheet"
         />
     </noscript>
@@ -838,10 +838,9 @@ main h2[id] { scroll-margin-top: 7rem; }
   .sm\:col-span-2{grid-column:span 2 / span 2}
 }
 
-/* Tipografías: fuente de respaldo con medidas parecidas para que el texto no salte al cargar Nunito Sans / Outfit */
+/* Tipografías: fuente de respaldo con medidas parecidas para que el texto no salte al cargar Nunito Sans */
 @font-face { font-family: "Nunito Sans Fallback"; src: local("Arial"), local("Helvetica"), local("Liberation Sans"); size-adjust: 104%; ascent-override: 97%; descent-override: 34%; line-gap-override: 0%; }
-@font-face { font-family: "Outfit Fallback"; src: local("Arial"), local("Helvetica"), local("Liberation Sans"); size-adjust: 102%; ascent-override: 98%; descent-override: 25%; line-gap-override: 0%; }
-:root { --font-family-body: "Nunito Sans", "Nunito Sans Fallback", sans-serif; --font-family-heading: "Outfit", "Outfit Fallback", sans-serif; }
+:root { --font-family-body: "Nunito Sans", "Nunito Sans Fallback", sans-serif; --font-family-heading: "Nunito Sans", "Nunito Sans Fallback", sans-serif; }
 
 .mt-auto { margin-top: auto; }
 @media (min-width: 768px) {
@@ -1022,32 +1021,26 @@ main h2[id] { scroll-margin-top: 7rem; }
     </ol>
   </nav>
 </section>
-<section class="code-section py-16 bg-white" id="introduccion">
+<section class="code-section py-16 bg-white post-body" id="introduccion">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12">
+    
       <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-6" id="que-es-la-ansiedad-y-como-afecta-tu-vida">
         ¿Qué es la ansiedad y cómo afecta tu vida?
       </h2>
-      <p class="text-[#6B5B7A] leading-relaxed mb-6">
+      <p class="mb-6">
         La ansiedad es la respuesta natural de tu cuerpo ante el estrés o el
         peligro, pero cuando se vuelve crónica o excesiva puede afectar
         seriamente tu calidad de vida, tus relaciones y tu bienestar general.
       </p>
-    </div>
-    <div class="prose prose-lg max-w-none">
-      <p class="text-lg text-[#6B5B7A] mb-6 leading-relaxed">
-        La ansiedad es una respuesta natural de nuestro cuerpo ante situaciones
-        de estrés o peligro. Sin embargo, cuando se vuelve crónica o excesiva,
-        puede afectar significativamente nuestra calidad de vida, nuestras relaciones
-        y bienestar general.
+    
+    
+<p class="mb-6">
+        Según la <a href="https://www.who.int/news-room/fact-sheets/detail/anxiety-disorders" target="_blank" rel="noopener">Organización Mundial de la Salud</a>,
+        los trastornos de ansiedad son los trastornos mentales más frecuentes
+        en el mundo: en 2021 afectaban a unos <strong>359 millones de
+        personas</strong>.
       </p>
-<p class="text-lg text-[#6B5B7A] mb-6 leading-relaxed">
-        Según la <strong>Organización Mundial de la Salud</strong>, la ansiedad
-        es el trastorno mental más común en el mundo, afectando a más de
-        <strong>300 millones de personas</strong>. En España, se estima que el
-        7% de la población padece algún trastorno de ansiedad.
-      </p>
-      <p class="text-lg text-[#6B5B7A] mb-6 leading-relaxed">
+      <p class="mb-6">
         Las manifestaciones más comunes incluyen:
       </p>
       <ul class="list-disc list-inside text-[#6B5B7A] mb-6 space-y-2">
@@ -1061,8 +1054,8 @@ main h2[id] { scroll-margin-top: 7rem; }
           Evitación de situaciones sociales o situaciones que generan miedo
         </li>
       </ul>
-    </div>
-    <div class="bg-gradient-to-br from-[#E8F5E9] to-[#C8E6C9] rounded-2xl p-8 mt-8 border-l-4 border-[#4CAF50]">
+    
+    <div class="post-box bg-gradient-to-br from-[#E8F5E9] to-[#C8E6C9] rounded-2xl p-8 mt-8 border-l-4 border-[#4CAF50]">
       <div class="flex items-start gap-4">
         <div class="flex-shrink-0">
           <i class="fa-solid fa-lightbulb text-[#2E7D32] text-2xl"></i>
@@ -1080,24 +1073,20 @@ main h2[id] { scroll-margin-top: 7rem; }
     </div>
   </div>
 </section>
-<section class="code-section py-16 bg-[#FAF7FC]" id="que-son">
+<section class="code-section py-16 bg-[#FAF7FC] post-body" id="que-son">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12">
+    
       <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-4" id="que-son-las-flores-de-bach">
         ¿Qué son las Flores de Bach?
       </h2>
-      <p class="text-[#6B5B7A] leading-relaxed mb-6">
+      <p class="mb-6">
         Las Flores de Bach son un sistema de 38 esencias florales creado en
         los años 30 por el Dr. Edward Bach, un médico británico que creía que
         los conflictos emocionales no resueltos están en el origen del
         malestar físico. Hoy se usan como terapia complementaria en más de
         100 países.
       </p>
-      <p class="text-lg text-[#6B5B7A] max-w-2xl mx-auto">
-        Descubre el legado del Dr. Edward Bach y cómo este sistema floral puede
-        transformar tu bienestar emocional
-      </p>
-    </div>
+    
     <div class="bg-white rounded-3xl p-8 shadow-lg mb-8">
       <h3 class="text-2xl font-bold text-[#2D1B3D] mb-4">
         La historia del Dr. Edward Bach
@@ -1115,9 +1104,10 @@ main h2[id] { scroll-margin-top: 7rem; }
         verdadera salud.
       </p>
       <p class="text-[#6B5B7A] leading-relaxed">
-        Hoy en día, el <strong>Sistema de Flores de Bach</strong> es reconocido
-        mundialmente como una forma de medicina vibracional complementaria,
-        utilizada por millones de personas en más de 100 países.
+        Hoy el <strong>sistema de Flores de Bach</strong> se usa en muchos
+        países como apoyo emocional complementario. Bach creía que cada esencia
+        actuaba sobre un estado de ánimo concreto; es su filosofía, no algo que
+        los estudios hayan demostrado.
       </p>
     </div>
     <div class="grid md:grid-cols-2 gap-6">
@@ -1130,21 +1120,8 @@ main h2[id] { scroll-margin-top: 7rem; }
         </div>
         <p class="text-[#6B5B7A]">
           Elaboradas a partir de flores silvestres de Inglaterra, infusionadas
-          en agua de manantial y conservadas con brandy orgánico. Sin químicos
-          artificiales.
-        </p>
-      </div>
-      <div class="bg-gradient-to-br from-[#9B7EBD]/10 to-[#7A5FA0]/10 rounded-2xl p-6 border border-[#E5D9F2]">
-        <div class="flex items-center gap-3 mb-4">
-          <div class="w-12 h-12 bg-[#9B7EBD] rounded-xl flex items-center justify-center">
-            <i class="fa-solid fa-heart text-white text-xl"></i>
-          </div>
-          <h4 class="text-xl font-bold text-[#2D1B3D]">
-            Terapia complementaria
-          </h4>
-        </div>
-        <p class="text-[#6B5B7A]">
-          Es un apoyo complementario, nunca un sustituto de la atención sanitaria. Si tomas medicación, estás embarazada o es para un menor, pídele antes consejo a tu médico o pediatra.
+          en agua de manantial. Para el preparado se usa un conservante: brandy
+          orgánico o, si prefieres evitar el alcohol, glicerina vegetal.
         </p>
       </div>
       <div class="bg-gradient-to-br from-[#9B7EBD]/10 to-[#7A5FA0]/10 rounded-2xl p-6 border border-[#E5D9F2]">
@@ -1155,43 +1132,27 @@ main h2[id] { scroll-margin-top: 7rem; }
           <h4 class="text-xl font-bold text-[#2D1B3D]">Enfoque emocional</h4>
         </div>
         <p class="text-[#6B5B7A]">
-          Trabajan a nivel vibracional, harmonizando las emociones en lugar de
-          suprimir síntomas. Abordan la causa raíz, no solo las manifestaciones.
-        </p>
-      </div>
-      <div class="bg-gradient-to-br from-[#9B7EBD]/10 to-[#7A5FA0]/10 rounded-2xl p-6 border border-[#E5D9F2]">
-        <div class="flex items-center gap-3 mb-4">
-          <div class="w-12 h-12 bg-[#9B7EBD] rounded-xl flex items-center justify-center">
-            <i class="fa-solid fa-users text-white text-xl"></i>
-          </div>
-          <h4 class="text-xl font-bold text-[#2D1B3D]">Complementario</h4>
-        </div>
-        <p class="text-[#6B5B7A]">
-          Pueden
-          potenciar los efectos de otras terapias sin interferir.
+          Se eligen según cómo te sientes (miedo, preocupación, impaciencia…),
+          no según un síntoma o un diagnóstico.
         </p>
       </div>
     </div>
   </div>
 </section>
-<section class="code-section py-16 bg-white" id="como-funcionan">
+<section class="code-section py-16 bg-white post-body" id="como-funcionan">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12">
+    
       <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-4" id="como-funcionan-las-flores-de-bach">
         ¿Cómo funcionan las Flores de Bach?
       </h2>
-      <p class="text-[#6B5B7A] leading-relaxed mb-6">
+      <p class="mb-6">
         Las Flores de Bach funcionan en 4 pasos: se identifica qué emoción
         hay detrás de tu ansiedad, se prepara un frasco personalizado con esas
-        esencias en agua de manantial y brandy, lo tomas en gotas varias
-        veces al día y, con la constancia, los disparadores de ansiedad van
-        perdiendo intensidad.
+        esencias en agua de manantial con conservante, lo tomas en gotas varias
+        veces al día y, cada pocas semanas, revisamos cómo te sientes para
+        ajustar la fórmula.
       </p>
-      <p class="text-lg text-[#6B5B7A] max-w-2xl mx-auto">
-        Comprende el mecanismo de acción y la filosofía detrás de esta terapia
-        floral
-      </p>
-    </div>
+    
     <div class="space-y-8">
       <div class="flex gap-6 items-start">
         <div class="flex-shrink-0 w-12 h-12 bg-[#9B7EBD] rounded-full flex items-center justify-center text-white font-bold text-xl">
@@ -1202,10 +1163,9 @@ main h2[id] { scroll-margin-top: 7rem; }
             Selección personalizada
           </h3>
           <p class="text-[#6B5B7A] leading-relaxed">
-            Cada persona vive la ansiedad de manera diferente. Un practitioner
-            de Flores de Bach te ayuda a identificar qué emociones específicas
-            están contribuyendo a tu estado de ansiedad: ¿es miedo,
-            incertidumbre, preocupación excesiva, soledad o desesperanza?
+            Cada persona vive la ansiedad de manera diferente. En la consulta te
+            ayudo a identificar qué emociones hay detrás de la tuya: ¿es miedo,
+            incertidumbre, preocupación excesiva, soledad o desánimo?
           </p>
         </div>
       </div>
@@ -1219,8 +1179,8 @@ main h2[id] { scroll-margin-top: 7rem; }
           </h3>
           <p class="text-[#6B5B7A] leading-relaxed">
             Se seleccionan las flores apropiadas y se mezclan en un frasco de
-            vidrio de 30ml con agua de manantial y una pequeña cantidad de
-            brandy como conservante. Esta mezcla se conoce como "remedio compuesto" o "blend personalizado". Así se elabora un <a href="/flores-de-bach/preparado-personalizado" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">preparado de Flores de Bach personalizado</a>.
+            vidrio de 30 ml con agua de manantial y un conservante (brandy
+            orgánico o glicerina vegetal sin alcohol). Esta mezcla se conoce como «remedio compuesto».
           </p>
         </div>
       </div>
@@ -1233,8 +1193,8 @@ main h2[id] { scroll-margin-top: 7rem; }
           <p class="text-[#6B5B7A] leading-relaxed">
             Se toman 4 gotas del preparado bajo la lengua, 4 veces al día. También
             puedes añadir 2 gotas por cada flor seleccionada a un vaso de agua y
-            beberlo a sorbos a lo largo del día. La consistencia es clave para
-            obtener resultados.
+            beberlo a sorbos a lo largo del día. Lo importante es tomarlas con
+            constancia.
           </p>
         </div>
       </div>
@@ -1244,61 +1204,33 @@ main h2[id] { scroll-margin-top: 7rem; }
         </div>
         <div>
           <h3 class="text-xl font-bold text-[#2D1B3D] mb-2">
-            armonización progresiva
+            Seguimiento y ajuste
           </h3>
           <p class="text-[#6B5B7A] leading-relaxed">
-            Al cabo de unas semanas, comenzarás a notar cambios en tu respuesta
-            emocional. Los disparadores de ansiedad little a poco pierden
-            intensidad, y desarrollas una mayor sensación de paz y equilibrio
-            interior.
+            Cada 3 o 4 semanas revisamos cómo estás y, si hace falta, ajusto la
+            fórmula. Cada persona lo vive a su ritmo, así que no puedo
+            prometerte un resultado concreto.
           </p>
         </div>
       </div>
     </div>
-    <div class="bg-gradient-to-br from-[#FAF7FC] to-[#F0EAF7] rounded-3xl p-8 mt-12 border border-[#E5D9F2]">
-      <div class="text-center">
-        <i class="fa-solid fa-clock text-[#9B7EBD] text-4xl mb-4"></i>
-        <h3 class="text-2xl font-bold text-[#2D1B3D] mb-3">
-          ¿Cuánto dura un proceso?
-        </h3>
-        <p class="text-[#6B5B7A] mb-4">
-          Cada persona lo vive a su ritmo; esto es solo orientativo y no una promesa de resultados:
-        </p>
-        <ul class="text-left max-w-md mx-auto space-y-2">
-          <li class="flex items-center gap-2 text-[#6B5B7A]">
-            <i class="fa-solid fa-check text-[#4CAF50]"></i>
-            <span><strong>Proceso corto:</strong> 1-2 semanas de seguimiento</span>
-          </li>
-          <li class="flex items-center gap-2 text-[#6B5B7A]">
-            <i class="fa-solid fa-check text-[#4CAF50]"></i>
-            <span><strong>Proceso medio:</strong> 3-6 semanas, ajustando la fórmula</span>
-          </li>
-          <li class="flex items-center gap-2 text-[#6B5B7A]">
-            <i class="fa-solid fa-check text-[#4CAF50]"></i>
-            <span><strong>Proceso largo:</strong> 2-3 meses con seguimiento</span>
-          </li>
-        </ul>
-      </div>
-    </div>
   </div>
 </section>
-<section class="code-section py-16 bg-[#FAF7FC]" id="grupos-emocionales">
+<section class="code-section py-16 bg-[#FAF7FC] post-body" id="grupos-emocionales">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12">
+    
       <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-4" id="los-7-grupos-emocionales-de-bach">
         Los 7 Grupos Emocionales de Bach
       </h2>
-      <p class="text-[#6B5B7A] leading-relaxed mb-6">
+      <p class="mb-6">
         Las 38 esencias de Bach se agrupan en 7 categorías emocionales
-        —miedo, incertidumbre, falta de interés en el presente, desaliento,
-        soledad, hipersensibilidad a la opinión ajena y desesperanza— y la
-        ansiedad puede manifestarse dentro de varias de ellas.
+        —miedo, incertidumbre, falta de interés por el presente, soledad,
+        hipersensibilidad a influencias e ideas, desaliento o desesperación, y
+        preocupación excesiva por los demás—, según la
+        clasificación del propio Edward Bach. La ansiedad puede aparecer en
+        varios de ellos.
       </p>
-      <p class="text-lg text-[#6B5B7A] max-w-2xl mx-auto">
-        Las 38 flores se dividen en 7 grupos según la emoción que tratan. La
-        ansiedad puede manifestarse de diferentes formas:
-      </p>
-    </div>
+    
     <div class="space-y-4">
       <div class="bg-white rounded-2xl p-6 shadow-md border-l-4 border-[#9B7EBD]">
         <div class="flex items-center gap-4">
@@ -1308,7 +1240,7 @@ main h2[id] { scroll-margin-top: 7rem; }
           <div>
             <h3 class="font-bold text-[#2D1B3D]">Miedo</h3>
             <p class="text-sm text-[#6B5B7A]">
-              Rock Rose, Mimulus, Cherry Plum, Aspen
+              Rock Rose, Mimulus, Cherry Plum, Aspen, Red Chestnut
             </p>
           </div>
         </div>
@@ -1316,7 +1248,7 @@ main h2[id] { scroll-margin-top: 7rem; }
       <div class="bg-white rounded-2xl p-6 shadow-md border-l-4 border-[#9B7EBD]">
         <div class="flex items-center gap-4">
           <div class="w-10 h-10 bg-[#9B7EBD]/20 rounded-full flex items-center justify-center">
-            <i class="fa-solid fa-dizzy text-[#9B7EBD]"></i>
+            <i class="fa-solid fa-circle-question text-[#9B7EBD]"></i>
           </div>
           <div>
             <h3 class="font-bold text-[#2D1B3D]">Incertidumbre</h3>
@@ -1329,29 +1261,12 @@ main h2[id] { scroll-margin-top: 7rem; }
       <div class="bg-white rounded-2xl p-6 shadow-md border-l-4 border-[#9B7EBD]">
         <div class="flex items-center gap-4">
           <div class="w-10 h-10 bg-[#9B7EBD]/20 rounded-full flex items-center justify-center">
-            <i class="fa-solid fa-heart-crack text-[#9B7EBD]"></i>
+            <i class="fa-solid fa-cloud text-[#9B7EBD]"></i>
           </div>
           <div>
-            <h3 class="font-bold text-[#2D1B3D]">
-              Falta de interés en el momento presente
-            </h3>
+            <h3 class="font-bold text-[#2D1B3D]">Falta de interés por el presente</h3>
             <p class="text-sm text-[#6B5B7A]">
-              Clematis, Honeysuckle, Wild Rose, Olive, White Chestnut, Mustard,
-              Chestnut Bud
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="bg-white rounded-2xl p-6 shadow-md border-l-4 border-[#9B7EBD]">
-        <div class="flex items-center gap-4">
-          <div class="w-10 h-10 bg-[#9B7EBD]/20 rounded-full flex items-center justify-center">
-            <i class="fa-solid fa-cloud-rain text-[#9B7EBD]"></i>
-          </div>
-          <div>
-            <h3 class="font-bold text-[#2D1B3D]">Desaliento y desesperación</h3>
-            <p class="text-sm text-[#6B5B7A]">
-              Larch, Pine, Elm, Sweet Chestnut, Star of Bethlehem, Willow, Oak,
-              Crab Apple
+              Clematis, Honeysuckle, Wild Rose, Olive, White Chestnut, Mustard, Chestnut Bud
             </p>
           </div>
         </div>
@@ -1372,12 +1287,10 @@ main h2[id] { scroll-margin-top: 7rem; }
       <div class="bg-white rounded-2xl p-6 shadow-md border-l-4 border-[#9B7EBD]">
         <div class="flex items-center gap-4">
           <div class="w-10 h-10 bg-[#9B7EBD]/20 rounded-full flex items-center justify-center">
-            <i class="fa-solid fa-person-harassing text-[#9B7EBD]"></i>
+            <i class="fa-solid fa-people-arrows text-[#9B7EBD]"></i>
           </div>
           <div>
-            <h3 class="font-bold text-[#2D1B3D]">
-              Hipersensibilidad a influencia y opiniones
-            </h3>
+            <h3 class="font-bold text-[#2D1B3D]">Hipersensibilidad a influencias e ideas</h3>
             <p class="text-sm text-[#6B5B7A]">
               Agrimony, Centaury, Walnut, Holly
             </p>
@@ -1387,12 +1300,25 @@ main h2[id] { scroll-margin-top: 7rem; }
       <div class="bg-white rounded-2xl p-6 shadow-md border-l-4 border-[#9B7EBD]">
         <div class="flex items-center gap-4">
           <div class="w-10 h-10 bg-[#9B7EBD]/20 rounded-full flex items-center justify-center">
-            <i class="fa-solid fa-chess-queen text-[#9B7EBD]"></i>
+            <i class="fa-solid fa-cloud-rain text-[#9B7EBD]"></i>
           </div>
           <div>
-            <h3 class="font-bold text-[#2D1B3D]">Abatimiento y desesperanza</h3>
+            <h3 class="font-bold text-[#2D1B3D]">Desaliento o desesperación</h3>
             <p class="text-sm text-[#6B5B7A]">
-              Gentian, Gorse, Hornbeam, Mustard, Oak, Wild Oat
+              Larch, Pine, Elm, Sweet Chestnut, Star of Bethlehem, Willow, Oak, Crab Apple
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-md border-l-4 border-[#9B7EBD]">
+        <div class="flex items-center gap-4">
+          <div class="w-10 h-10 bg-[#9B7EBD]/20 rounded-full flex items-center justify-center">
+            <i class="fa-solid fa-hand-holding-heart text-[#9B7EBD]"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-[#2D1B3D]">Preocupación excesiva por los demás</h3>
+            <p class="text-sm text-[#6B5B7A]">
+              Chicory, Vervain, Vine, Beech, Rock Water
             </p>
           </div>
         </div>
@@ -1400,24 +1326,19 @@ main h2[id] { scroll-margin-top: 7rem; }
     </div>
   </div>
 </section>
-<section class="code-section py-16 bg-white" id="spwtpo">
+<section class="code-section py-16 bg-white post-body" id="spwtpo">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12">
+    
       <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-4" id="que-flores-de-bach-usar-para-la-ansiedad">
         ¿Qué flores de Bach usar para la
         <span class="text-[#9B7EBD]">ansiedad</span>?
       </h2>
-      <p class="text-[#6B5B7A] leading-relaxed mb-6">
+      <p class="mb-6">
         No hay una única flor para la ansiedad: Mimulus se usa para miedos
         concretos, Aspen para la angustia sin causa conocida, Rock Rose para el miedo intenso, White Chestnut para los pensamientos repetitivos,
         Cerato para la inseguridad y Rescue Remedy como combinación tradicional para momentos de nervios puntuales.
       </p>
-      <p class="text-lg text-[#6B5B7A] max-w-3xl mx-auto">
-        El sistema Bach incluye flores específicas para diferentes tipos de
-        ansiedad. La selección depende del tipo de miedo o preocupación que
-        experimentes.
-      </p>
-    </div>
+    
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
       <div class="bg-gradient-to-br from-[#FAF7FC] to-[#F0EAF7] rounded-3xl p-8 border border-[#E5D9F2]">
         <div class="w-14 h-14 bg-[#9B7EBD] rounded-2xl flex items-center justify-center mb-4">
@@ -1489,8 +1410,8 @@ main h2[id] { scroll-margin-top: 7rem; }
         </div>
         <h3 class="text-xl font-bold text-[#2D1B3D] mb-3">Rescue Remedy</h3>
         <p class="text-[#6B5B7A] mb-4">
-          La fórmula de urgencia del Dr. Bach. Ideal para momentos de crisis,
-          exámenes, entrevistas o situaciones estresantes.
+          No es una de las 38 flores, sino una mezcla de cinco esencias pensada
+          para nervios puntuales: un examen, una entrevista, una mala noticia.
         </p>
         <p class="text-sm text-[#9B7EBD] font-semibold">
           <i class="fa-solid fa-tag mr-2"></i> Fórmula de urgencia
@@ -1500,20 +1421,17 @@ main h2[id] { scroll-margin-top: 7rem; }
   </div>
 </section>
 
-<section class="code-section py-16 bg-white" id="combinar-flores">
+<section class="code-section py-16 bg-white post-body" id="combinar-flores">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-12">
+    
       <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-4" id="como-combinar-las-flores-de-bach">
         Cómo combinar las Flores de Bach
       </h2>
-      <p class="text-[#6B5B7A] leading-relaxed mb-6">
+      <p class="mb-6">
         Para la ansiedad generalizada, una mezcla habitual combina Mimulus,
         Aspen, White Chestnut y Cerato; en momentos de nervios puntuales se usa tradicionalmente el Rescue Remedy, tomando 4 gotas bajo la lengua.
       </p>
-      <p class="text-lg text-[#6B5B7A] max-w-2xl mx-auto">
-        Una guía práctica para crear tu mezcla personalizada ante la ansiedad
-      </p>
-    </div>
+    
     <div class="bg-gradient-to-br from-[#FAF7FC] to-[#F0EAF7] rounded-3xl p-8 mb-8">
       <h3 class="text-xl font-bold text-[#2D1B3D] mb-4 flex items-center gap-2">
         <i class="fa-solid fa-layer-group text-[#9B7EBD]"></i>
@@ -1561,7 +1479,7 @@ main h2[id] { scroll-margin-top: 7rem; }
         </p>
       </div>
     </div>
-    <div class="bg-gradient-to-br from-[#E8F5E9] to-[#C8E6C9] rounded-2xl p-6 border-l-4 border-[#4CAF50]">
+    <div class="post-box bg-gradient-to-br from-[#E8F5E9] to-[#C8E6C9] rounded-2xl p-6 border-l-4 border-[#4CAF50]">
       <div class="flex items-start gap-4">
         <div class="flex-shrink-0">
           <i class="fa-solid fa-shield-alt text-[#2E7D32] text-2xl"></i>
@@ -1576,40 +1494,37 @@ main h2[id] { scroll-margin-top: 7rem; }
     </div>
   </div>
 </section>
-<section class="py-12 bg-[#FAF7FC]">
+<section class="py-12 bg-[#FAF7FC] post-body">
   <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="text-2xl md:text-3xl font-bold text-[#2D1B3D] mb-4" id="cuanto-dura-un-proceso-con-flores-de-bach">Flores de Bach para la ansiedad: cuánto dura un proceso</h2>
-    <p class="text-[#6B5B7A] leading-relaxed mb-6">
-      Un proceso con flores de Bach suele plantearse durante varias semanas (habitualmente entre 4 y 8), ajustando la fórmula según cómo te sientas. No se pueden garantizar resultados concretos.
+    <p class="mb-6">
+      Un proceso con flores de Bach suele plantearse durante varias semanas (habitualmente unos 2-3 meses), ajustando la fórmula según cómo te sientas. No se pueden garantizar resultados concretos.
     </p>
-    <p class="text-[#6B5B7A] mb-6">Una de las preguntas más habituales es cuánto dura un proceso con flores de Bach. La respuesta honesta es que varía según la persona y la intensidad del estado emocional.</p>
-    <p class="text-[#6B5B7A] mb-6">El sistema de Bach no es un medicamento de acción rápida: es un proceso de reequilibrio emocional gradual. Por eso el seguimiento con Luisa es importante: ajustar la fórmula a medida que el estado emocional cambia forma parte del proceso.</p>
+    <p class="mb-6">No es un medicamento de acción rápida, sino un proceso gradual: lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), y en cada revisión ajusto la fórmula a cómo estés.</p>
     <h2 class="text-2xl md:text-3xl font-bold text-[#2D1B3D] mb-4" id="se-pueden-tomar-las-flores-de-bach-junto-con-medicacion">¿Se pueden tomar las Flores de Bach junto con medicación para la ansiedad?</h2>
-    <p class="text-[#6B5B7A] leading-relaxed mb-6">
+    <p class="mb-6">
       Sí, las Flores de Bach se pueden tomar junto con medicación para la
-      ansiedad: son una terapia complementaria que no sustituye el
-      tratamiento médico ni psicológico prescrito, aunque conviene
-      consultarlo antes con tu médico si estás embarazada, tomas medicación o
-      es para un niño.
+      ansiedad, sin dejarla ni cambiarla. Coméntaselo a tu médico, sobre
+      todo si estás embarazada o es para un niño, y si prefieres evitar el
+      alcohol, el preparado se puede hacer con glicerina vegetal.
     </p>
-    <p class="text-[#6B5B7A] mb-6">Es una terapia complementaria que no sustituye la atención médica ni psicológica ni la medicación prescrita. Si estás embarazada, tomas medicación, tienes algún problema de salud o es para un niño, consúltalo antes con tu médico o pediatra.</p>
-    <p class="text-[#6B5B7A]">Si quieres saber cuánto cuesta empezar una terapia con Flores de Bach, puedes consultar la <a href="/blog/flores-de-bach-precio" class="text-[#9B7EBD] hover:underline font-semibold">guía completa de precios de la terapia floral de Bach en España</a>. Y si tienes dudas sobre si es el enfoque adecuado para ti, escríbele a Luisa directamente.</p>
+    <p>Empezar no cuesta nada: la primera consulta es gratuita, y el <a href="/blog/flores-de-bach-precio" class="text-[#9B7EBD] hover:underline font-semibold">precio de un proceso floral</a> se concreta después, según tu caso. Si dudas de si es para ti, escríbeme.</p>
   </div>
 </section>
-<section class="py-12 bg-white code-section" id="segun-tu-situacion">
+<section class="py-12 bg-white code-section post-body" id="segun-tu-situacion">
   <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="text-2xl md:text-3xl font-bold text-[#2D1B3D] mb-4" id="flores-de-bach-segun-tu-situacion">Flores de Bach según tu situación</h2>
-    <p class="text-[#6B5B7A] leading-relaxed mb-6">La ansiedad rara vez viene sola y la fórmula siempre se personaliza. Si te reconoces en alguna de estas situaciones, estas guías profundizan en cada una:</p>
+    <p class="mb-6">La ansiedad rara vez viene sola y la fórmula siempre se personaliza. Si te reconoces en alguna de estas situaciones, estas guías profundizan en cada una:</p>
     <ul class="text-[#6B5B7A] leading-relaxed space-y-3 mb-6">
-      <li><a href="/flores-de-bach/para-el-insomnio" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">Flores de Bach para el insomnio y para dormir</a>: las esencias que se asocian a los pensamientos repetitivos de la noche.</li>
-      <li><a href="/flores-de-bach#flores-bach-tristeza" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">Flores de Bach para la tristeza del alma</a>: cuando el desánimo no tiene un motivo claro.</li>
+      <li><a href="/flores-de-bach/para-el-insomnio" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">Cuando no puedes dormir</a>: las esencias que se asocian a los pensamientos repetitivos de la noche.</li>
+      <li><a href="/flores-de-bach#flores-bach-tristeza" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">Tristeza sin motivo claro</a>: cuando el desánimo no tiene una causa concreta.</li>
       <li><a href="/flores-de-bach/para-ninos" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">Flores de Bach para niños</a>: miedos, rabietas y adaptación a cambios, siempre con el visto bueno del pediatra.</li>
-      <li><a href="/flores-de-bach/para-oposiciones-y-examenes" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">Flores de Bach para exámenes y oposiciones</a>: los nervios previos a una prueba.</li>
+      <li><a href="/flores-de-bach/para-oposiciones-y-examenes" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">Nervios de exámenes</a>: lo que se suele usar antes de una prueba u oposición.</li>
     </ul>
-    <p class="text-[#6B5B7A] leading-relaxed">Para saber cómo funciona una sesión, qué incluye la <a href="/flores-de-bach" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">terapia con flores de Bach online</a> y cómo se elabora tu <a href="/flores-de-bach/preparado-personalizado" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">preparado personalizado de flores de Bach</a>, empieza por la consulta gratuita de 30 minutos.</p>
+    <p>La consulta de 30 minutos puede ser por videollamada, llamada, WhatsApp o email, y si después quieres un <a href="/flores-de-bach/preparado-personalizado" class="text-[#9B7EBD] underline hover:text-[#7A5FA0]">preparado a tu medida</a>, te lo envío a casa.</p>
   </div>
 </section>
-<section class="py-16 bg-[#FAF7FC] code-section" id="faq-ansiedad">
+<section class="py-16 bg-[#FAF7FC] code-section post-body" id="faq-ansiedad">
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-8 text-center" id="preguntas-frecuentes-sobre-flores-de-bach-y-ansiedad">
       Preguntas frecuentes sobre Flores de Bach y ansiedad
@@ -1722,17 +1637,7 @@ main h2[id] { scroll-margin-top: 7rem; }
       Artículos relacionados
     </h2>
     <div class="grid md:grid-cols-3 gap-6">
-      <a href="/flores-de-bach" class="group bg-gradient-to-br from-[#9B7EBD]/20 to-[#7A5FA0]/20 rounded-2xl p-6 border border-[#9B7EBD] hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
-        <div class="w-12 h-12 bg-[#9B7EBD] rounded-xl flex items-center justify-center mb-4">
-          <i class="fa-solid fa-spa text-white text-xl"></i>
-        </div>
-        <h3 class="text-lg font-bold text-[#2D1B3D] mb-2 group-hover:text-[#9B7EBD] transition-colors">
-          Sesiones de Flores de Bach
-        </h3>
-        <p class="text-sm text-[#6B5B7A]">
-          Reserva tu sesión personalizada de Flores de Bach online, desde cualquier punto de España.
-        </p>
-      </a>
+
       <a href="/blog/que-son-las-flores-de-bach" class="group bg-gradient-to-br from-[#FAF7FC] to-[#F0EAF7] rounded-2xl p-6 border border-[#E5D9F2] hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
         <div class="w-12 h-12 bg-[#9B7EBD] rounded-xl flex items-center justify-center mb-4">
           <i class="fa-solid fa-book text-white text-xl"></i>
@@ -1764,13 +1669,7 @@ main h2[id] { scroll-margin-top: 7rem; }
         <h3 class="text-lg font-bold text-[#2D1B3D] mb-2 group-hover:text-[#9B7EBD] transition-colors">Gestión del estrés y emociones</h3>
         <p class="text-sm text-[#6B5B7A]">Enfoque integral para la ansiedad y el estrés</p>
       </a>
-      <a href="/coaching-holistico" class="group bg-gradient-to-br from-[#FAF7FC] to-[#F0EAF7] rounded-2xl p-6 border border-[#E5D9F2] hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
-        <div class="w-12 h-12 bg-[#9B7EBD] rounded-xl flex items-center justify-center mb-4">
-          <i class="fa-solid fa-spa text-white text-xl"></i>
-        </div>
-        <h3 class="text-lg font-bold text-[#2D1B3D] mb-2 group-hover:text-[#9B7EBD] transition-colors">Coaching Holístico</h3>
-        <p class="text-sm text-[#6B5B7A]">Acompañamiento para un proceso más profundo</p>
-      </a>
+
     </div>
     <div class="mt-8 pt-8 border-t border-[#E5D9F2] text-center">
       <h3 class="text-lg font-bold text-[#2D1B3D] mb-4">
@@ -1805,7 +1704,7 @@ main h2[id] { scroll-margin-top: 7rem; }
         <a href="/flores-de-bach" class="blog-cta-btn blog-cta-btn--primary">Ver Flores de Bach</a>
         <a href="/contacto" class="blog-cta-btn blog-cta-btn--contact">Contactar</a>
         </div>
-        <a href="/blog/flores-de-bach-precio" class="blog-cta-more mt-2 text-[#6B5B7A] font-semibold hover:text-[#9B7EBD] transition-colors">Sigue leyendo: cuánto cuestan las Flores de Bach</a>
+        <a href="/blog/que-es-la-terapia-holistica" class="blog-cta-more mt-2 text-[#6B5B7A] font-semibold hover:text-[#9B7EBD] transition-colors">Sigue leyendo: qué es la terapia holística</a>
       </div>
       </div>
       <div class="bg-white rounded-3xl p-8 md:p-10 shadow-lg border border-[#E5D9F2] text-center flex flex-col items-center">
@@ -1840,7 +1739,7 @@ main h2[id] { scroll-margin-top: 7rem; }
           <a aria-label="Escribir por WhatsApp" target="_blank" href="https://wa.me/34616054001" onclick="return gtag_report_conversion_wa();" rel="noopener noreferrer nofollow" class="w-10 h-10 bg-[#9B7EBD] rounded-full flex items-center justify-center hover:bg-[#7A5FA0] transition-colors">
             <i class="fa-brands fa-whatsapp"></i>
           </a>
-          <a aria-label="Enviar un email" href="mailto:luisacorralcoach@gmail.com" rel="noopener noreferrer nofollow" class="w-10 h-10 bg-[#9B7EBD] rounded-full flex items-center justify-center hover:bg-[#7A5FA0] transition-colors">
+          <a aria-label="Enviar un email" href="mailto:luisacorralcoach@gmail.com" class="w-10 h-10 bg-[#9B7EBD] rounded-full flex items-center justify-center hover:bg-[#7A5FA0] transition-colors">
             <i class="fa-solid fa-envelope"></i>
           </a>
           <a href="https://www.instagram.com/luisacorralcoach/" target="_blank" rel="noopener noreferrer nofollow" aria-label="Instagram de Luisa Corral" class="w-10 h-10 bg-[#9B7EBD] rounded-full flex items-center justify-center hover:bg-[#7A5FA0] transition-colors">
