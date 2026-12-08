@@ -103,6 +103,11 @@
 (function () {
   var WA_PREFIX = 'https://wa.me/';
   var WA_CONTACT = /^https:\/\/wa\.me\/\d/;
+  // Google Ads (AW-18254510015): etiquetas de conversión
+  var ADS_WA = 'AW-18254510015/NnuGCO7OhMocEL_vtoBE';
+  // Etiqueta de la conversión «Formulario de contacto»: pendiente de crearla en Google Ads.
+  // Cuando exista, poner aquí 'AW-18254510015/XXXXXXXX'. Vacía = no se envía a Ads.
+  var ADS_FORM = '';
 
   function pageLabel() {
     if (location.pathname === '/' || location.pathname === '/index.html') return 'la página de inicio';
@@ -146,6 +151,53 @@
     }
     if (method && typeof gtag === 'function') {
       gtag('event', 'generate_lead', { send_to: 'G-F4LRB81MPV', method: method });
+      // Google Ads: conversión de WhatsApp para enlaces que no la disparan ya en su onclick
+      // (barra fija móvil, popup de salida y cualquier enlace creado por JS).
+      var oc = a.getAttribute('onclick') || '';
+      if (method === 'whatsapp' && oc.indexOf('gtag_report_conversion') === -1) {
+        gtag('event', 'conversion', { send_to: ADS_WA });
+      }
     }
   }, true);
+
+  // ---- Formularios (Formspree): envío sin salir de la página y medición fiable ----
+  // Con el plan gratuito de Formspree el campo _next no redirige a la web, así que la
+  // conversión basada en ?enviado=1 no llegaba a dispararse. Enviamos por fetch y medimos aquí.
+  var FORM_MSG = {
+    form: '¡Gracias! He recibido tu mensaje y te responderé lo antes posible.',
+    newsletter: '¡Gracias por suscribirte! Pronto recibirás contenido en tu correo.'
+  };
+  document.addEventListener('submit', function (e) {
+    var form = e.target;
+    if (!form || !form.action || form.action.indexOf('formspree.io') === -1 || !window.fetch) return;
+    e.preventDefault();
+    var next = form.querySelector('input[name="_next"]');
+    var kind = next && /newsletter/.test(next.value) ? 'newsletter' : 'form';
+    var btn = form.querySelector('[type="submit"]');
+    if (btn) { btn.disabled = true; }
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+      .then(function (r) {
+        if (!r.ok) throw new Error('formspree ' + r.status);
+        if (typeof gtag === 'function') {
+          if (kind === 'newsletter') {
+            gtag('event', 'sign_up', { send_to: 'G-F4LRB81MPV', method: 'newsletter' });
+          } else {
+            gtag('event', 'generate_lead', { send_to: 'G-F4LRB81MPV', method: 'form' });
+            if (ADS_FORM) gtag('event', 'conversion', { send_to: ADS_FORM });
+          }
+        }
+        var ok = document.createElement('div');
+        ok.setAttribute('role', 'status');
+        ok.setAttribute('tabindex', '-1');
+        ok.style.cssText = 'background:#2D1B3D;color:#fff;padding:1.25rem 1.5rem;border-radius:1rem;text-align:center;font-weight:600';
+        ok.textContent = FORM_MSG[kind];
+        form.parentNode.replaceChild(ok, form);
+        try { ok.focus(); } catch (err) {}
+      })
+      .catch(function () {
+        // Si falla el envío por fetch, se envía de la forma tradicional.
+        if (btn) { btn.disabled = false; }
+        HTMLFormElement.prototype.submit.call(form);
+      });
+  });
 })();

@@ -135,7 +135,7 @@
     overlay.querySelector('.exit-secondary').addEventListener('click', closePopup);
     overlay.querySelector('#exit-popup-cta').addEventListener('click', function () {
       track('popup_click');
-      if (typeof gtag_report_conversion_wa === 'function') gtag_report_conversion_wa();
+      // La conversión de Google Ads la dispara el listener común de js/cookie-consent.js.
       closePopup();
     });
     document.addEventListener('keydown', onKeydown);
