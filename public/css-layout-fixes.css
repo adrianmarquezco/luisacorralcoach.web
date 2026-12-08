@@ -702,7 +702,7 @@ main h2[id] { scroll-margin-top: 7rem; }
 .post-body > div > blockquote,
 .post-body > div > .post-box {
   max-width: 40rem;
-  margin-left: auto;
+  margin-left: 0;
   margin-right: auto;
 }
 .post-body > div > p,
@@ -774,3 +774,20 @@ main h2[id] { scroll-margin-top: 7rem; }
   .post-body > div > h3 { font-size: 1.5rem; }
   .post-body > div > h4 { font-size: 1.25rem; }
 }
+
+/* Destinos de botones: que no queden bajo la cabecera fija */
+section[id],
+#contacto { scroll-margin-top: 6.5rem; }
+
+/* Descripciones de tarjetas hermanas: mismo tamaño (16px) */
+:is(h3,h4,p.font-semibold) + p.text-sm.text-\[\#6B5B7A\] { font-size: 1rem; line-height: 1.5rem; }
+
+/* Contraste de enlaces en texto corrido */
+section :is(p,li) a.text-\[\#9B7EBD\],
+.post-body :is(p,li) a { color: #7A5FA0; }
+section :is(p,li) a.text-\[\#9B7EBD\]:hover,
+.post-body :is(p,li) a:hover { color: #2D1B3D; }
+
+/* Blog: todas las secciones de contenido con el mismo contenedor, para un único borde izquierdo */
+.post-body > div.max-w-3xl,
+.post-body > div.max-w-7xl { max-width: 56rem; }

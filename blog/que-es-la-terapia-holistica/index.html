@@ -513,7 +513,7 @@ main h1,main h2,main h3,main h4,#htcta p.text-2xl,#next-level-cta p{text-wrap:ba
     </p>
 
     <h3 class="text-2xl font-bold text-[#2D1B3D] ht-h3">¿Cuántas sesiones de terapia holística hacen falta?</h3>
-    <p class="ht-capsule">El número de sesiones de terapia holística depende de la técnica y de lo que estés viviendo: a veces basta una sesión para parar y ordenar ideas, y otros procesos piden semanas. Como referencia, un proceso de Flores de Bach suele tener entre 3 y 5 sesiones en 2 o 3 meses.</p>
+    <p class="ht-capsule">El número de sesiones de terapia holística depende de la técnica y de lo que estés viviendo: a veces basta una sesión para parar y ordenar ideas, y otros procesos piden semanas. Como referencia, un proceso de Flores de Bach suele incluir una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total).</p>
     <ul class="ht-list">
       <li><strong>Reiki Delfín:</strong> sesiones sueltas, tantas como necesites y cuando las necesites.</li>
       <li><strong>Sakh Majat:</strong> se trabaja en packs de 3 o de 6 sesiones.</li>
@@ -1118,8 +1118,5 @@ main h1,main h2,main h3,main h4,#htcta p.text-2xl,#next-level-cta p{text-wrap:ba
 <script src="/public/site-enhancements.js" defer></script>
 <script>
 (function(){function u(o){var w=o.querySelector('.ht-table-wrap');if(!w)return;o.classList.toggle('has-more',w.scrollWidth-w.clientWidth-w.scrollLeft>2);}document.querySelectorAll('.ht-table-outer').forEach(function(o){var w=o.querySelector('.ht-table-wrap');u(o);w&&w.addEventListener('scroll',function(){u(o);},{passive:true});});window.addEventListener('resize',function(){document.querySelectorAll('.ht-table-outer').forEach(u);});window.addEventListener('load',function(){document.querySelectorAll('.ht-table-outer').forEach(u);});})();
-</script>
-<script>
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-ht-faq] [data-landingsite-faq-question]');if(!b)return;setTimeout(function(){var p=b.closest('[data-landingsite-faq-item]').querySelector('[data-landingsite-faq-answer]');b.setAttribute('aria-expanded',p&&!p.classList.contains('hidden')?'true':'false');},0);});
 </script>
 </body></html>
