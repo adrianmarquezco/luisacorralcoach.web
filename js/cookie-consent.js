@@ -105,9 +105,7 @@
   var WA_CONTACT = /^https:\/\/wa\.me\/\d/;
   // Google Ads (AW-18254510015): etiquetas de conversión
   var ADS_WA = 'AW-18254510015/NnuGCO7OhMocEL_vtoBE';
-  // Etiqueta de la conversión «Formulario de contacto»: pendiente de crearla en Google Ads.
-  // Cuando exista, poner aquí 'AW-18254510015/XXXXXXXX'. Vacía = no se envía a Ads.
-  var ADS_FORM = '';
+  var ADS_FORM = 'AW-18254510015/bM6MCLOkj8gdEL_vtoBE';
 
   function pageLabel() {
     if (location.pathname === '/' || location.pathname === '/index.html') return 'la página de inicio';
@@ -183,7 +181,7 @@
             gtag('event', 'sign_up', { send_to: 'G-F4LRB81MPV', method: 'newsletter' });
           } else {
             gtag('event', 'generate_lead', { send_to: 'G-F4LRB81MPV', method: 'form' });
-            if (ADS_FORM) gtag('event', 'conversion', { send_to: ADS_FORM });
+            if (ADS_FORM) gtag('event', 'conversion', { send_to: ADS_FORM, value: 1.0, currency: 'EUR' });
           }
         }
         var ok = document.createElement('div');
