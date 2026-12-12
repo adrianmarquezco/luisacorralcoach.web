@@ -622,105 +622,74 @@ ${faqSection({
 ${ctaBlock()}`
 }
 
+// JSON-LD con las mismas convenciones que el sitio publicado (Fase 1C): nodos con @id,
+// referencias a #website / #business, sin ofertas que no figuren en el texto visible.
+// Solo se usa para páginas NUEVAS: writePage() no sobrescribe páginas existentes.
 function buildSchema(e, isHub) {
-  if (isHub) {
-    return {
-      '@context': 'https://schema.org',
-      '@graph': [
-        {
-          '@type': 'WebPage',
-          name: 'Enfoques de coaching holístico',
-          url: `${BASE}/enfoques`,
-          description:
-            'Enfoques transaccionales de Luisa Corral: estrés, propósito, equilibrio, mindfulness y desbloqueo emocional.',
-          about: { '@id': BUSINESS_ID },
-        },
-        {
-          '@type': 'BreadcrumbList',
-          itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${BASE}/` },
-            { '@type': 'ListItem', position: 2, name: 'Enfoques', item: `${BASE}/enfoques` },
-          ],
-        },
-        {
-          '@type': 'FAQPage',
-          mainEntity: [
-            {
-              '@type': 'Question',
-              name: '¿Qué es un enfoque de coaching?',
-              acceptedAnswer: {
-                '@type': 'Answer',
-                text: 'Es una landing orientada a un resultado concreto (ansiedad, propósito, equilibrio, etc.). En sesión elegimos el servicio que mejor encaje: coaching holístico, Flores de Bach, meditaciones o Reiki Delfín.',
-              },
-            },
-            {
-              '@type': 'Question',
-              name: '¿Puedo reservar online si no vivo en Galicia?',
-              acceptedAnswer: {
-                '@type': 'Answer',
-                text: 'Sí. Luisa Corral ofrece sesiones por videollamada para toda España y Latinoamérica, además de presencial en Narón (comarca de Ferrolterra, A Coruña).',
-              },
-            },
-          ],
-        },
+  const url = isHub ? `${BASE}/enfoques` : `${BASE}/enfoques/${e.slug}`
+  const crumbs = [
+    { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${BASE}/` },
+    { '@type': 'ListItem', position: 2, name: 'Enfoques', item: `${BASE}/enfoques` },
+  ]
+  if (!isHub) crumbs.push({ '@type': 'ListItem', position: 3, name: e.breadcrumb, item: url })
+  const faqs = isHub ? HUB_FAQS : e.faqs
+  const graph = [
+    {
+      '@type': 'WebPage',
+      '@id': `${url}#webpage`,
+      url,
+      name: isHub ? 'Enfoques de coaching holístico' : e.title.split('|')[0].trim(),
+      description: e.description,
+      isPartOf: { '@id': `${BASE}/#website` },
+      inLanguage: 'es-ES',
+      about: { '@id': BUSINESS_ID },
+      breadcrumb: { '@id': `${url}#breadcrumb` },
+    },
+  ]
+  if (!isHub) {
+    const service = {
+      '@type': 'Service',
+      '@id': `${url}#service`,
+      name: e.breadcrumb,
+      description: e.description,
+      url,
+      provider: BUSINESS_PROVIDER,
+      areaServed: [
+        { '@type': 'Country', name: 'España' },
+        { '@type': 'AdministrativeArea', name: 'Galicia' },
+        { '@type': 'City', name: 'Narón' },
       ],
     }
+    // Solo ofertas con precio visible en la página: definirlas en e.offers.
+    if (e.offers && e.offers.length) {
+      service.offers = e.offers.map((o) => ({ '@type': 'Offer', priceCurrency: 'EUR', ...o }))
+    }
+    graph.push(service)
   }
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'WebPage',
-        '@id': `${BASE}/enfoques/${e.slug}#webpage`,
-        name: e.title.split('|')[0].trim(),
-        url: `${BASE}/enfoques/${e.slug}`,
-        description: e.description,
-        inLanguage: 'es-ES',
-      },
-      {
-        '@type': 'Service',
-        name: e.breadcrumb,
-        description: e.description,
-        url: `${BASE}/enfoques/${e.slug}`,
-        provider: BUSINESS_PROVIDER,
-        mentions: { '@id': BUSINESS_ID },
-        areaServed: [
-          { '@type': 'Country', name: 'España' },
-          { '@type': 'AdministrativeArea', name: 'Galicia' },
-          { '@type': 'City', name: 'Narón' },
-        ],
-        offers: {
-          '@type': 'Offer',
-          price: '50',
-          priceCurrency: 'EUR',
-          url: `${BASE}/contacto`,
-          availability: 'https://schema.org/InStock',
-        },
-      },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${BASE}/` },
-          { '@type': 'ListItem', position: 2, name: 'Enfoques', item: `${BASE}/enfoques` },
-          {
-            '@type': 'ListItem',
-            position: 3,
-            name: e.breadcrumb,
-            item: `${BASE}/enfoques/${e.slug}`,
-          },
-        ],
-      },
-      {
-        '@type': 'FAQPage',
-        mainEntity: e.faqs.map((f) => ({
-          '@type': 'Question',
-          name: f.q,
-          acceptedAnswer: { '@type': 'Answer', text: f.a },
-        })),
-      },
-    ],
+  graph.push({ '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: crumbs })
+  if (faqs && faqs.length) {
+    graph.push({
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    })
   }
+  return { '@context': 'https://schema.org', '@graph': graph }
 }
+
+const HUB_FAQS = [
+  {
+    q: '¿Qué es un enfoque de coaching?',
+    a: 'Es una landing orientada a un resultado concreto (ansiedad, propósito, equilibrio, etc.). En sesión elegimos el servicio que mejor encaje: coaching holístico, Flores de Bach, meditaciones o Reiki Delfín.',
+  },
+  {
+    q: '¿Puedo reservar online si no vivo en Galicia?',
+    a: 'Sí. Luisa Corral ofrece sesiones por videollamada para toda España y Latinoamérica, además de presencial en Narón (comarca de Ferrolterra, A Coruña).',
+  },
+]
 
 function writePage(relPath, body, meta, isHub = false) {
   const canonical = isHub ? `${BASE}/enfoques` : `${BASE}/enfoques/${meta.slug}`
@@ -742,6 +711,13 @@ function writePage(relPath, body, meta, isHub = false) {
       "import('/js/enfoques/index.js')"
     )
   const out = path.join(ROOT, relPath)
+  // Las páginas publicadas se han revisado a mano (contenido, FAQ y JSON-LD de la Fase 1C).
+  // Regenerarlas desde esta plantilla las devolvería a una versión antigua, así que solo
+  // se escriben páginas nuevas salvo que se pase --force de forma explícita.
+  if (fs.existsSync(out) && !process.argv.includes('--force')) {
+    console.log('Skip (ya existe, no se sobrescribe):', relPath)
+    return
+  }
   fs.mkdirSync(path.dirname(out), { recursive: true })
   fs.writeFileSync(out, html)
   console.log('Wrote', relPath)

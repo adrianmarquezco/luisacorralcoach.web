@@ -17,12 +17,12 @@ const ROOT = path.resolve(
 const GENERIC_AI =
   /Luisa Corral es coach holística certificada con más de 8 años de experiencia\. Ofrece sesiones de Flores de Bach/
 
+// Negocio de área de servicio sin dirección pública: solo localidad, provincia y país
+// (sin calle ni código postal). Debe coincidir con el JSON-LD de index.html (Fase 1C).
 const ADDRESS_BLOCK = `"address": {
         "@type": "PostalAddress",
-        "streetAddress": "Comarca de Ferrolterra",
         "addressLocality": "Narón",
         "addressRegion": "A Coruña",
-        "postalCode": "15570",
         "addressCountry": "ES"
       }`
 
@@ -110,65 +110,10 @@ function insertBlogBreadcrumb(html, items) {
 }
 
 function fixContactSchema(html) {
-  const contactSchema = `<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "ContactPage",
-      "name": "Contacto - Luisa Corral Coach Holística",
-      "description": "Reserva sesión con Luisa Corral: WhatsApp, email y formulario. Coach holística en Narón (Ferrolterra, A Coruña) y online.",
-      "url": "${BASE}/contacto",
-      "about": { "@id": "${BUSINESS_ID}" },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+34616054001",
-        "email": "luisacorralcoach@gmail.com",
-        "contactType": "customer service",
-        "availableLanguage": ["es"],
-        "areaServed": ["ES", "MX", "AR", "CO"]
-      }
-    },
-    {
-      "@type": "LocalBusiness",
-      "@id": "${BUSINESS_ID}",
-      "name": "Luisa Corral - Coach Holística",
-      "url": "${BASE}/",
-      "telephone": "+34616054001",
-      "email": "luisacorralcoach@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Comarca de Ferrolterra",
-        "addressLocality": "Narón",
-        "addressRegion": "A Coruña",
-        "postalCode": "15570",
-        "addressCountry": "ES"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 43.5483,
-        "longitude": -8.1900
-      },
-      "areaServed": [
-        { "@type": "City", "name": "Narón" },
-        { "@type": "AdministrativeArea", "name": "A Coruña" },
-        { "@type": "Country", "name": "España" }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "${BASE}/" },
-        { "@type": "ListItem", "position": 2, "name": "Contacto", "item": "${BASE}/contacto" }
-      ]
-    }
-  ]
-}
-</script>`
-  return html.replace(
-    /<script type="application\/ld\+json">\s*\{\s*"@context": "https:\/\/schema.org",\s*"@type": "ContactPage"[\s\S]*?<\/script>/,
-    contactSchema
-  )
+  // Desactivado (Fase 1C): el JSON-LD de /contacto se mantiene a mano en contacto/index.html
+  // (ContactPage + BreadcrumbList + FAQPage, referenciando #business). La plantilla antigua
+  // duplicaba el LocalBusiness con calle, código postal y coordenadas que no son públicos.
+  return html
 }
 
 function patchContactBody(html) {
