@@ -70,300 +70,251 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <meta name="twitter:description" content="Terapia con Flores de Bach en Mallorca, Menorca e Ibiza: consulta gratis por videollamada y, aparte, preparado desde 25 € enviado a casa. Coaching online.">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "WebPage",
-   "@id": "https://www.luisacorralcoach.com/en-baleares#webpage",
-   "url": "https://www.luisacorralcoach.com/en-baleares",
-   "name": "Flores de Bach y coaching online en Mallorca y Baleares",
-   "description": "Terapia con Flores de Bach en Mallorca, Menorca e Ibiza: consulta gratis por videollamada y, aparte, preparado desde 25 € enviado a casa. Coaching online.",
-   "inLanguage": "es-ES",
-   "about": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "breadcrumb": {
-    "@id": "https://www.luisacorralcoach.com/en-baleares#breadcrumb"
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "@id": "https://www.luisacorralcoach.com/en-baleares#breadcrumb",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://www.luisacorralcoach.com/"
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/en-baleares#webpage",
+      "url": "https://www.luisacorralcoach.com/en-baleares",
+      "name": "Flores de Bach y coaching online en Mallorca y Baleares",
+      "description": "Terapia con Flores de Bach en Mallorca, Menorca e Ibiza: consulta gratis por videollamada y, aparte, preparado desde 25 € enviado a casa. Coaching online.",
+      "inLanguage": "es-ES",
+      "about": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/en-baleares#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      }
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Islas Baleares",
-     "item": "https://www.luisacorralcoach.com/en-baleares"
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-baleares#servicio-angelical",
+      "name": "Coaching angelical online para Baleares",
+      "serviceType": "Coaching angelical",
+      "description": "Sesiones de coaching angelical por videollamada para conectar con la energía de los arcángeles y ganar claridad.",
+      "url": "https://www.luisacorralcoach.com/coaching-angelical",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Islas Baleares"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión de exploración",
+        "description": "Primera sesión gratuita de 30 minutos",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-baleares#servicio-holistico",
+      "name": "Coaching holístico online para Baleares",
+      "serviceType": "Coaching holístico",
+      "description": "Acompañamiento 1:1 por videollamada para bloqueos emocionales, cambios y propósito vital.",
+      "url": "https://www.luisacorralcoach.com/coaching-holistico",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Islas Baleares"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión Única de Coaching Holístico",
+        "description": "60-90 minutos de sesión por videollamada",
+        "price": "50",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-baleares#servicio-flores",
+      "name": "Flores de Bach online para Baleares",
+      "serviceType": "Flores de Bach",
+      "description": "Consulta online de Flores de Bach y preparado personalizado enviado por correo a domicilio.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Islas Baleares"
+      },
+      "availableLanguage": "es",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Consulta de valoración",
+          "description": "Consulta inicial gratuita para conocer tu caso",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Preparado Personalizado de Flores de Bach",
+          "description": "Frasco elaborado con las esencias que tu caso necesite; el precio final depende de las esencias",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "itemOffered": {
+            "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#product"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-baleares#servicio-reiki",
+      "name": "Reiki Delfín a distancia online para Baleares",
+      "serviceType": "Reiki Delfín a distancia",
+      "description": "Armonización energética a distancia por videollamada, en sesiones de 60 minutos.",
+      "url": "https://www.luisacorralcoach.com/reiki-delfin",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Islas Baleares"
+      },
+      "availableLanguage": "es",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Sesión de Reiki Delfín",
+          "description": "Sesión de armonización energética de 60 minutos por videollamada",
+          "price": "30",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Conexión con los Delfines",
+          "description": "Sesión guiada de 60 minutos",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Armonización Guiada con Reiki Delfín",
+          "description": "Sesión guiada de 60 minutos",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-baleares#servicio-meditaciones",
+      "name": "Meditación personalizada online para Baleares",
+      "serviceType": "Meditación personalizada",
+      "description": "Iniciación a la meditación, mindfulness guiado y audios de meditación hechos a medida.",
+      "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Islas Baleares"
+      },
+      "availableLanguage": "es",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Sesión de iniciación a la meditación",
+          "description": "Sesión de 45 minutos",
+          "price": "10",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Meditación personalizada en audio",
+          "description": "Audio personalizado tras cuestionario previo",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.luisacorralcoach.com/en-baleares#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Islas Baleares",
+          "item": "https://www.luisacorralcoach.com/en-baleares"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.luisacorralcoach.com/en-baleares#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿A qué islas de Baleares llegan estos servicios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A las cuatro: Mallorca, Menorca, Ibiza y Formentera. Las sesiones son por videollamada y el preparado de Flores de Bach se envía por correo a tu domicilio en cualquiera de ellas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las sesiones son en catalán o en castellano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las sesiones se hacen en castellano, aunque en Baleares el catalán sea también lengua oficial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo hacer el proceso solo en los meses de menos trabajo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Puedes reservar sesiones sueltas o concentrar un pack en la época que te venga mejor; el calendario se ajusta a tu disponibilidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué arcángel ayuda en los cambios de vida como mudanzas o jubilación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El arcángel Gabriel acompaña los tránsitos y nuevos comienzos: mudanzas, jubilación, el final de una etapa laboral. Ayuda a soltar lo que termina y a abrirte a lo nuevo sin la sensación de perder el control."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las Flores de Bach sustituyen ayuda profesional si la sensación de estar desbordada es constante?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Son un apoyo emocional complementario. Si la sensación de desborde es constante o afecta a tu salud, lo adecuado es consultar también con un profesional."
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-baleares#servicio-angelical",
-   "name": "Coaching angelical online para Baleares",
-   "serviceType": "Coaching angelical",
-   "description": "Sesiones de coaching angelical por videollamada para conectar con la energía de los arcángeles y ganar claridad.",
-   "url": "https://www.luisacorralcoach.com/coaching-angelical",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Islas Baleares"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de exploración",
-     "description": "Primera sesión gratuita de 30 minutos",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Sesión de Coaching Angelical",
-     "description": "Sesión de 90 minutos por videollamada",
-     "price": "60",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 4 Sesiones de Coaching Angelical",
-     "description": "Trabajo profundo con seguimiento entre sesiones",
-     "price": "200",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-baleares#servicio-holistico",
-   "name": "Coaching holístico online para Baleares",
-   "serviceType": "Coaching holístico",
-   "description": "Acompañamiento 1:1 por videollamada para bloqueos emocionales, cambios y propósito vital.",
-   "url": "https://www.luisacorralcoach.com/coaching-holistico",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Islas Baleares"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión Única de Coaching Holístico",
-     "description": "60-90 minutos de sesión por videollamada",
-     "price": "50",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 4 Sesiones de Coaching Holístico",
-     "description": "Proceso completo con seguimiento entre sesiones y meditación personalizada",
-     "price": "180",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 8 Sesiones de Coaching Holístico",
-     "description": "8 semanas de acompañamiento con soporte por WhatsApp y sesión extra de regalo",
-     "price": "320",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-baleares#servicio-flores",
-   "name": "Flores de Bach online para Baleares",
-   "serviceType": "Flores de Bach",
-   "description": "Consulta online de Flores de Bach y preparado personalizado enviado por correo a domicilio.",
-   "url": "https://www.luisacorralcoach.com/flores-de-bach",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Islas Baleares"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Consulta de valoración",
-     "description": "Consulta inicial gratuita para conocer tu caso",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Preparado Personalizado de Flores de Bach",
-     "description": "Frasco elaborado con las esencias que tu caso necesite; el precio final depende de las esencias",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-baleares#servicio-reiki",
-   "name": "Reiki Delfín a distancia online para Baleares",
-   "serviceType": "Reiki Delfín a distancia",
-   "description": "Armonización energética a distancia por videollamada, en sesiones de 60 minutos.",
-   "url": "https://www.luisacorralcoach.com/reiki-delfin",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Islas Baleares"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de Reiki Delfín",
-     "description": "Sesión de armonización energética de 60 minutos por videollamada",
-     "price": "30",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Conexión con los Delfines",
-     "description": "Sesión guiada de 60 minutos",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Armonización Guiada con Reiki Delfín",
-     "description": "Sesión guiada de 60 minutos",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-baleares#servicio-meditaciones",
-   "name": "Meditación personalizada online para Baleares",
-   "serviceType": "Meditación personalizada",
-   "description": "Iniciación a la meditación, mindfulness guiado y audios de meditación hechos a medida.",
-   "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Islas Baleares"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de iniciación a la meditación",
-     "description": "Sesión de 45 minutos",
-     "price": "10",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Meditación mindfulness",
-     "description": "Sesión de meditación guiada de 60 minutos por videollamada",
-     "price": "18",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Meditación personalizada en audio",
-     "description": "Audio personalizado tras cuestionario previo",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 8 semanas de mindfulness",
-     "description": "8 sesiones semanales de 60 minutos por videollamada",
-     "price": "120",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "@id": "https://www.luisacorralcoach.com/en-baleares#faq",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "¿A qué islas de Baleares llegan estos servicios?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "A las cuatro: Mallorca, Menorca, Ibiza y Formentera. Las sesiones son por videollamada y el preparado de Flores de Bach se envía por correo a tu domicilio en cualquiera de ellas."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Las sesiones son en catalán o en castellano?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Las sesiones se hacen en castellano, aunque en Baleares el catalán sea también lengua oficial."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Puedo hacer el proceso solo en los meses de menos trabajo?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sí. Puedes reservar sesiones sueltas o concentrar un pack en la época que te venga mejor; el calendario se ajusta a tu disponibilidad."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Qué arcángel ayuda en los cambios de vida como mudanzas o jubilación?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "El arcángel Gabriel acompaña los tránsitos y nuevos comienzos: mudanzas, jubilación, el final de una etapa laboral. Ayuda a soltar lo que termina y a abrirte a lo nuevo sin la sensación de perder el control."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Las Flores de Bach sustituyen ayuda profesional si la sensación de estar desbordada es constante?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. Son un apoyo emocional complementario. Si la sensación de desborde es constante o afecta a tu salud, lo adecuado es consultar también con un profesional."
-   }
-  }
- ]
+  ]
 }
 </script>
     <script src="/js/cookie-consent.js" defer></script>

@@ -71,57 +71,149 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Flores de Bach", "item": "https://www.luisacorralcoach.com/flores-de-bach" },
-    { "@type": "ListItem", "position": 3, "name": "Flores de Bach para Niños" }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-ninos#webpage",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/para-ninos",
+      "name": "Flores de Bach y niños: guía para familias | L. Corral",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-ninos#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Terapia con Flores de Bach",
+      "name": "Flores de Bach y niños: acompañamiento emocional complementario",
+      "description": "Fórmula personalizada de Flores de Bach para niños: miedos, rabietas, separaciones y adaptación escolar. Sistema del Dr. Edward Bach. Sesiones en Narón y online.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/para-ninos",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Consulta de valoración",
+        "description": "Consulta inicial gratuita para conocer el caso y orientar, por videollamada, llamada, WhatsApp o email",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-ninos#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Flores de Bach",
+          "item": "https://www.luisacorralcoach.com/flores-de-bach"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Flores de Bach para Niños"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-ninos#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se pueden usar flores de Bach con niños?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, como acompañamiento emocional complementario y siempre con el visto bueno de su pediatra. Las familias suelen consultarme por miedos, rabietas, dificultad para separarse de los padres o cambios como empezar el colegio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿A partir de qué edad se pueden dar flores de Bach a un niño?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No hay una edad mínima establecida, pero antes de empezar conviene consultarlo con su pediatra. La entrevista con los padres permite adaptar la fórmula a la etapa del niño."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué flores de Bach son las más usadas en niños?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el sistema de Bach, Mimulus se asocia a los miedos concretos (la oscuridad, ir al médico), Rock Rose al miedo intenso o el sobresalto, Chicory a la necesidad de atención, Walnut a la adaptación a cambios como empezar el colegio y Clematis a los niños soñadores, con la cabeza en las nubes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se le da la fórmula a un niño que no sabe tragar gotas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se puede añadir a agua, zumo o cualquier bebida, o aplicar en los labios, las muñecas o detrás de las orejas. Te doy indicaciones claras según su edad y, si el preparado lleva alcohol como conservante, te propongo una base sin alcohol."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las Flores de Bach sustituyen al pediatra o a la medicación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Son un acompañamiento complementario que no sustituye la atención médica ni psicológica ni la medicación prescrita. Ante cualquier duda, consúltalo antes con su pediatra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo es la sesión de flores de Bach para un niño?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La entrevista se hace con el padre, la madre o el tutor por videollamada, llamada, WhatsApp o email, ya que son quienes mejor conocen el día a día del niño. Si tiene edad suficiente, puede participar en parte de la conversación."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta la terapia de flores de Bach para niños?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La primera consulta de valoración es gratuita. El precio del proceso se concreta en esa consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura un proceso con flores de Bach en un niño?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), aunque cada proceso es distinto. No se garantizan resultados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo dar Rescue Remedy a mi hijo en un momento puntual de nervios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consúltalo antes con su pediatra. El Rescue Remedy se usa en momentos puntuales; para situaciones que se repiten, como miedos recurrentes, la fórmula personalizada se ajusta mejor a lo que vive tu hijo."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-ninos#faq"
+    }
   ]
 }
 </script>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Flores de Bach y niños: guía para familias">
 <meta name="twitter:description" content="Flores de Bach y niños: acompañamiento emocional complementario, siempre con el visto bueno del pediatra. Luisa Corral, Narón y online.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "¿Se pueden usar flores de Bach con niños?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, como acompañamiento emocional complementario y siempre con el visto bueno de su pediatra. Las familias suelen consultarme por miedos, rabietas, dificultad para separarse de los padres o cambios como empezar el colegio."}},
-    {"@type": "Question", "name": "¿A partir de qué edad se pueden dar flores de Bach a un niño?", "acceptedAnswer": {"@type": "Answer", "text": "No hay una edad mínima establecida, pero antes de empezar conviene consultarlo con su pediatra. La entrevista con los padres permite adaptar la fórmula a la etapa del niño."}},
-    {"@type": "Question", "name": "¿Qué flores de Bach son las más usadas en niños?", "acceptedAnswer": {"@type": "Answer", "text": "En el sistema de Bach, Mimulus se asocia a los miedos concretos (la oscuridad, ir al médico), Rock Rose al miedo intenso o el sobresalto, Chicory a la necesidad de atención, Walnut a la adaptación a cambios como empezar el colegio y Clematis a los niños soñadores, con la cabeza en las nubes."}},
-    {"@type": "Question", "name": "¿Cómo se le da la fórmula a un niño que no sabe tragar gotas?", "acceptedAnswer": {"@type": "Answer", "text": "Se puede añadir a agua, zumo o cualquier bebida, o aplicar en los labios, las muñecas o detrás de las orejas. Te doy indicaciones claras según su edad y, si el preparado lleva alcohol como conservante, te propongo una base sin alcohol."}},
-    {"@type": "Question", "name": "¿Las Flores de Bach sustituyen al pediatra o a la medicación?", "acceptedAnswer": {"@type": "Answer", "text": "No. Son un acompañamiento complementario que no sustituye la atención médica ni psicológica ni la medicación prescrita. Ante cualquier duda, consúltalo antes con su pediatra."}},
-    {"@type": "Question", "name": "¿Cómo es la sesión de flores de Bach para un niño?", "acceptedAnswer": {"@type": "Answer", "text": "La entrevista se hace con el padre, la madre o el tutor por videollamada, llamada, WhatsApp o email, ya que son quienes mejor conocen el día a día del niño. Si tiene edad suficiente, puede participar en parte de la conversación."}},
-    {"@type": "Question", "name": "¿Cuánto cuesta la terapia de flores de Bach para niños?", "acceptedAnswer": {"@type": "Answer", "text": "La primera consulta de valoración es gratuita. El precio del proceso se concreta en esa consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."}},
-    {"@type": "Question", "name": "¿Cuánto dura un proceso con flores de Bach en un niño?", "acceptedAnswer": {"@type": "Answer", "text": "Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), aunque cada proceso es distinto. No se garantizan resultados."}},
-    {"@type": "Question", "name": "¿Puedo dar Rescue Remedy a mi hijo en un momento puntual de nervios?", "acceptedAnswer": {"@type": "Answer", "text": "Consúltalo antes con su pediatra. El Rescue Remedy se usa en momentos puntuales; para situaciones que se repiten, como miedos recurrentes, la fórmula personalizada se ajusta mejor a lo que vive tu hijo."}}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service", "serviceType": "Terapia con Flores de Bach",
-  "name": "Flores de Bach y niños: acompañamiento emocional complementario",
-  "description": "Fórmula personalizada de Flores de Bach para niños: miedos, rabietas, separaciones y adaptación escolar. Sistema del Dr. Edward Bach. Sesiones en Narón y online.",
-  "url": "https://www.luisacorralcoach.com/flores-de-bach/para-ninos",
-  "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-  "areaServed": "España",
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Consulta de valoración",
-      "description": "Consulta inicial gratuita para conocer el caso y orientar, por videollamada, llamada, WhatsApp o email",
-      "price": "0",
-      "priceCurrency": "EUR"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SpeakableSpecification","cssSelector":["h1","[data-speakable]"]}
-</script>
     <link rel="modulepreload" href="/js/flores-de-bach/index.js">
       <script src="/js/cookie-consent.js" defer></script>
       <link rel="stylesheet" href="/public/exit-intent.css">

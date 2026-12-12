@@ -73,44 +73,77 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Reiki Delfín" }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Service", "serviceType": "Sesión de Reiki Delfín a distancia",
-      "name": "Reiki Delfín",
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin#webpage",
+      "url": "https://www.luisacorralcoach.com/reiki-delfin",
+      "name": "Reiki a distancia (Reiki Delfín) desde 25 € | Luisa Corral",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/reiki-delfin#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Sesión de Reiki Delfín a distancia",
+      "name": "Reiki a distancia con Reiki Delfín",
       "description": "Modalidad de armonización energética que combina el Reiki con la esencia de los delfines, planteada como un espacio de relajación orientado a la liberación emocional, la alegría y la conexión con la energía del océano. Sesiones online, con base en Narón, Galicia.",
       "url": "https://www.luisacorralcoach.com/reiki-delfin",
-      "provider": { "@type": ["LocalBusiness", "Organization"], "@id": "https://www.luisacorralcoach.com/#business", "name": "Luisa Corral Coach", "telephone": "+34616054001", "email": "luisacorralcoach@gmail.com", "address": { "@type": "PostalAddress", "addressLocality": "Narón", "addressRegion": "A Coruña", "postalCode": "15570", "addressCountry": "ES" }, "url": "https://www.luisacorralcoach.com/" },
-      "areaServed": "España",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
       "offers": [
         {
           "@type": "Offer",
           "name": "Sesión de Reiki Delfín",
           "description": "Sesión de armonización energética de 60 minutos por videollamada",
           "price": "30",
-          "priceCurrency": "EUR", "availability": "https://schema.org/InStock" },
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
         {
           "@type": "Offer",
           "name": "Conexión con los Delfines",
           "description": "Sesión guiada de 60 minutos con meditación guiada y preguntas sobre crecimiento o vidas pasadas",
           "price": "25",
-          "priceCurrency": "EUR", "availability": "https://schema.org/InStock" },
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
         {
           "@type": "Offer",
           "name": "Armonización Guiada con Reiki Delfín",
           "description": "Sesión guiada de 60 minutos con los delfines de la Atlántida",
           "price": "25",
-          "priceCurrency": "EUR", "availability": "https://schema.org/InStock" }
-      ]
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reiki Delfín"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin#breadcrumb"
     },
     {
       "@type": "FAQPage",
@@ -267,41 +300,8 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
             "text": "Escribe por WhatsApp al +34 616 054 001 contándole qué sientes que necesitas liberar o trabajar; te indicará el siguiente paso."
           }
         }
-      ]
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "Cómo funciona una sesión de Reiki Delfín con Luisa Corral",
-  "description": "Proceso para recibir una sesión de Reiki Delfín online por videollamada con Luisa Corral, en Narón y toda España.",
-  "step": [
-    {
-      "@type": "HowToStep",
-      "position": 1,
-      "name": "Contacta con Luisa",
-      "text": "Escríbele por WhatsApp o mediante el formulario de contacto. Cuéntale qué sientes que necesitas liberar o trabajar: bloqueos emocionales, tristeza, falta de alegría o tensión acumulada."
-    },
-    {
-      "@type": "HowToStep",
-      "position": 2,
-      "name": "Preparación de la sesión",
-      "text": "Luisa te indica cómo prepararte para la sesión: un espacio tranquilo, ropa cómoda y disposición a recibir. La sesión se realiza online por videollamada."
-    },
-    {
-      "@type": "HowToStep",
-      "position": 3,
-      "name": "Sesión de Reiki Delfín (60 min)",
-      "text": "Durante la sesión de 60 minutos, Luisa te guía en una meditación breve y canaliza la energía del delfín en un espacio de relajación pensado para soltar bloqueos emocionales y reconectar con la alegría."
-    },
-    {
-      "@type": "HowToStep",
-      "position": 4,
-      "name": "Integración post-sesión",
-      "text": "Tras la sesión es habitual sentir ligereza, calma o un movimiento emocional. Luisa te orienta sobre cómo integrar la experiencia en los días siguientes y si necesitas sesiones adicionales."
+      ],
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin#faq"
     }
   ]
 }

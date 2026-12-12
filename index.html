@@ -76,73 +76,362 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["LocalBusiness", "Organization"],
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
       "@id": "https://www.luisacorralcoach.com/#business",
       "name": "Luisa Corral Coach",
- "alternateName": "Luisa Corral - Coach Holística",
-      "description": "Coach holística y terapeuta floral con base en Narón, Galicia. Servicios de Flores de Bach, Coaching Holístico, Meditaciones Personalizadas y Reiki Delfín, online para España. Sesiones presenciales solo en Narón.",
+      "alternateName": "Luisa Corral - Coach Holística",
+      "description": "Coach holística. Sesiones de Flores de Bach, coaching holístico, meditaciones personalizadas y reiki delfín. Online para toda España, con base en Narón (Galicia).",
       "url": "https://www.luisacorralcoach.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.luisacorralcoach.com/assets/images/cf/xaKlCos5cTg_1RWzIu_h-A-b366db84-bd47-474a-5c88-9bc6624d9b00.webp",
+        "contentUrl": "https://www.luisacorralcoach.com/assets/images/cf/xaKlCos5cTg_1RWzIu_h-A-b366db84-bd47-474a-5c88-9bc6624d9b00.webp",
+        "width": 640,
+        "height": 391,
+        "caption": "Logotipo de Luisa Corral"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.luisacorralcoach.com/assets/images/cf/xaKlCos5cTg_1RWzIu_h-A-f9775a9c-9e0c-4f03-95ec-7351e41d3000-public.webp",
+        "contentUrl": "https://www.luisacorralcoach.com/assets/images/cf/xaKlCos5cTg_1RWzIu_h-A-f9775a9c-9e0c-4f03-95ec-7351e41d3000-public.webp",
+        "width": 1620,
+        "height": 1080
+      },
       "telephone": "+34616054001",
       "email": "luisacorralcoach@gmail.com",
-      "image": "https://www.luisacorralcoach.com/assets/images/cf/xaKlCos5cTg_1RWzIu_h-A-f9775a9c-9e0c-4f03-95ec-7351e41d3000-public.webp",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Narón",
         "addressRegion": "A Coruña",
-        "postalCode": "15570",
         "addressCountry": "ES"
       },
       "areaServed": [
-        { "@type": "Country", "name": "España" }
+        {
+          "@type": "Country",
+          "name": "España"
+        },
+        {
+          "@type": "City",
+          "name": "Narón",
+          "containedInPlace": {
+            "@type": "AdministrativeArea",
+            "name": "A Coruña"
+          }
+        }
       ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Servicios",
-        "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flores de Bach", "serviceType": "Flores de Bach" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Coaching Holístico", "serviceType": "Coaching Holístico" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Meditaciones Personalizadas", "serviceType": "Meditaciones Personalizadas" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reiki Delfín", "serviceType": "Reiki Delfín" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Coaching Angelical", "serviceType": "Coaching Angelical" } }
-        ]
-      },
-      "priceRange": "€€",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 43.5483,
-        "longitude": -8.1900
-      },
       "hasMap": "https://www.google.com/maps?cid=6013598372108663446",
-      "sameAs": [
-  "https://www.google.com/maps?cid=6013598372108663446",
-  "https://www.instagram.com/luisacorralcoach/",
-  "https://www.tiktok.com/@luisacorral_coach"
- ],
+      "priceRange": "10 €-320 €",
+      "currenciesAccepted": "EUR",
+      "paymentAccepted": "Transferencia bancaria, Bizum, PayPal",
       "contactPoint": {
         "@type": "ContactPoint",
         "telephone": "+34616054001",
+        "email": "luisacorralcoach@gmail.com",
         "contactType": "customer service",
-        "availableLanguage": "Spanish"
+        "availableLanguage": "es",
+        "areaServed": "ES"
+      },
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.luisacorralcoach.com/sobre-mi#person",
+        "name": "Luisa Corral",
+        "url": "https://www.luisacorralcoach.com/sobre-mi"
+      },
+      "knowsAbout": [
+        "Coaching holístico",
+        "Flores de Bach",
+        "Meditación guiada",
+        "Mindfulness",
+        "Coaching angelical",
+        "Coaching espiritual",
+        "Reiki Delfín",
+        "Sakh Majat",
+        "Lectura de oráculo"
+      ],
+      "sameAs": [
+        "https://www.google.com/maps?cid=6013598372108663446",
+        "https://www.instagram.com/luisacorralcoach/",
+        "https://www.tiktok.com/@luisacorral_coach",
+        "https://whatsapp.com/channel/0029Vb94Dy90Vyc7xskxbT3A"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de Luisa Corral Coach",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Terapia con Flores de Bach online",
+            "url": "https://www.luisacorralcoach.com/flores-de-bach",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Consulta de valoración",
+                "price": "0",
+                "priceCurrency": "EUR",
+                "description": "Consulta inicial gratuita para conocer tu caso y orientarte, por videollamada, llamada, WhatsApp o email",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/flores-de-bach#service"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "AggregateOffer",
+            "name": "Preparado personalizado de Flores de Bach",
+            "lowPrice": "25",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/MadeToOrder",
+            "itemOffered": {
+              "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#product"
+            }
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Coaching holístico online",
+            "url": "https://www.luisacorralcoach.com/coaching-holistico",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Sesión Única de Coaching Holístico",
+                "price": "50",
+                "priceCurrency": "EUR",
+                "description": "60-90 minutos de sesión por videollamada",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/coaching-holistico#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Pack 4 Sesiones de Coaching Holístico",
+                "price": "180",
+                "priceCurrency": "EUR",
+                "description": "Proceso completo con seguimiento entre sesiones y meditación personalizada",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/coaching-holistico#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Pack 8 Sesiones de Coaching Holístico",
+                "price": "320",
+                "priceCurrency": "EUR",
+                "description": "8 semanas de acompañamiento con soporte por WhatsApp y sesión extra de regalo",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/coaching-holistico#service"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Meditación guiada personalizada online",
+            "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Sesión de iniciación a la meditación",
+                "price": "10",
+                "priceCurrency": "EUR",
+                "description": "Sesión de 45 minutos. Introducción y técnicas básicas para empezar.",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/meditaciones-personalizadas#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Meditación mindfulness",
+                "price": "18",
+                "priceCurrency": "EUR",
+                "description": "Sesión de meditación guiada de 60 minutos por videollamada.",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/meditaciones-personalizadas#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Meditación personalizada en audio",
+                "price": "25",
+                "priceCurrency": "EUR",
+                "description": "Cuestionario previo, creación del audio personalizado para practicar en casa.",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/meditaciones-personalizadas#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Pack 8 semanas de mindfulness",
+                "price": "120",
+                "priceCurrency": "EUR",
+                "description": "8 sesiones semanales de 60 minutos por videollamada.",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/meditaciones-personalizadas#service"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Coaching angelical online",
+            "url": "https://www.luisacorralcoach.com/coaching-angelical",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Sesión de Coaching Angelical",
+                "price": "60",
+                "priceCurrency": "EUR",
+                "description": "Sesión de 90 minutos por videollamada",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/coaching-angelical#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Pack 4 Sesiones de Coaching Angelical",
+                "price": "200",
+                "priceCurrency": "EUR",
+                "description": "Trabajo profundo con seguimiento entre sesiones",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/coaching-angelical#service"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Coaching espiritual online",
+            "url": "https://www.luisacorralcoach.com/coaching-espiritual",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Primera conversación de coaching espiritual",
+                "price": "0",
+                "priceCurrency": "EUR",
+                "description": "Conversación online gratuita y sin compromiso para valorar qué camino encaja mejor",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/coaching-espiritual#service"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Reiki a distancia con Reiki Delfín",
+            "url": "https://www.luisacorralcoach.com/reiki-delfin",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Sesión de Reiki Delfín",
+                "price": "30",
+                "priceCurrency": "EUR",
+                "description": "Sesión de armonización energética de 60 minutos por videollamada",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/reiki-delfin#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Conexión con los Delfines",
+                "price": "25",
+                "priceCurrency": "EUR",
+                "description": "Sesión guiada de 60 minutos con meditación guiada y preguntas sobre crecimiento o vidas pasadas",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/reiki-delfin#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Armonización Guiada con Reiki Delfín",
+                "price": "25",
+                "priceCurrency": "EUR",
+                "description": "Sesión guiada de 60 minutos con los delfines de la Atlántida",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/reiki-delfin#service"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Terapia Sakh Majat online",
+            "url": "https://www.luisacorralcoach.com/sakh-majat",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Primera consulta de Sakh Majat",
+                "price": "0",
+                "priceCurrency": "EUR",
+                "description": "Consulta online gratuita de 30 minutos",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/sakh-majat#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Pack de 3 sesiones de Sakh Majat 1",
+                "price": "33",
+                "priceCurrency": "EUR",
+                "description": "Pack de 3 sesiones online",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/sakh-majat#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Pack de 6 sesiones de Sakh Majat 1",
+                "price": "55",
+                "priceCurrency": "EUR",
+                "description": "Pack de 6 sesiones online",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/sakh-majat#service"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Lectura de oráculo online",
+            "url": "https://www.luisacorralcoach.com/lectura-de-oraculo",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Lectura de oráculo",
+                "price": "15",
+                "priceCurrency": "EUR",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo#service"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Retiro espiritual de fin de semana en Galicia",
+            "url": "https://www.luisacorralcoach.com/retiros-espirituales",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://www.luisacorralcoach.com/retiros-espirituales#service"
+                }
+              }
+            ]
+          }
+        ]
       }
     },
     {
-      "@type": "Person",
-      "@id": "https://www.luisacorralcoach.com/sobre-mi#person",
-      "name": "Luisa Corral",
-      "jobTitle": "Coach Holística",
-      "description": "Coach holística con más de 8 años de experiencia. Especializada en Flores de Bach, Mindfulness, Coaching Angelical y Reiki Delfín. Acompaña a mujeres en procesos de transformación personal y gestión emocional.",
-      "url": "https://www.luisacorralcoach.com/sobre-mi",
-      "sameAs": [
-        "https://www.instagram.com/luisacorralcoach/",
-        "https://www.tiktok.com/@luisacorral_coach",
-        "https://www.google.com/maps?cid=6013598372108663446"
-      ]
-    },
-    {
       "@type": "WebSite",
+      "@id": "https://www.luisacorralcoach.com/#website",
       "url": "https://www.luisacorralcoach.com/",
-      "name": "Luisa Corral - Coach Holística",
-      "inLanguage": "es-ES"
+      "name": "Luisa Corral Coach",
+      "alternateName": "Luisa Corral - Coach Holística",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      }
     },
     {
       "@type": "WebPage",
@@ -153,7 +442,18 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       "inLanguage": "es-ES",
       "speakable": {
         "@type": "SpeakableSpecification",
-        "cssSelector": [".speakable-intro"]
+        "cssSelector": [
+          ".speakable-intro"
+        ]
+      },
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "about": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/#breadcrumb"
       }
     },
     {
@@ -165,11 +465,13 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           "name": "Inicio",
           "item": "https://www.luisacorralcoach.com/"
         }
-      ]
+      ],
+      "@id": "https://www.luisacorralcoach.com/#breadcrumb"
     }
   ]
 }
-</script>    <link rel="modulepreload" href="/js/home/index.js">
+</script>
+<link rel="modulepreload" href="/js/home/index.js">
       <script src="/js/cookie-consent.js" defer></script>
       <link rel="stylesheet" href="/public/exit-intent.css">
       <script src="/public/exit-intent.js" defer></script>

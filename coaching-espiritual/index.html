@@ -73,58 +73,144 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Coaching Espiritual" }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Service", "serviceType": "Coaching espiritual",
-      "name": "Coaching Espiritual",
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/coaching-espiritual#webpage",
+      "url": "https://www.luisacorralcoach.com/coaching-espiritual",
+      "name": "Coach espiritual online: 1.ª charla gratis | Luisa Corral",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/coaching-espiritual#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Coaching espiritual",
+      "name": "Coaching espiritual online",
       "description": "Acompañamiento espiritual online con Luisa Corral: conexión interior, intuición y propósito. Tras la primera conversación gratuita, la sesión se enfoca en coaching angelical o coaching holístico según lo que necesite cada persona.",
       "url": "https://www.luisacorralcoach.com/coaching-espiritual",
-      "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-      "areaServed": "España",
-      "offers": [
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Primera conversación de coaching espiritual",
+        "description": "Conversación online gratuita y sin compromiso para valorar qué camino encaja mejor",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "@id": "https://www.luisacorralcoach.com/coaching-espiritual#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
         {
-          "@type": "Offer",
-          "name": "Primera conversación de coaching espiritual",
-          "description": "Conversación online gratuita y sin compromiso para valorar qué camino encaja mejor",
-          "price": "0",
-          "priceCurrency": "EUR"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Coaching Espiritual"
         }
-      ]
+      ],
+      "@id": "https://www.luisacorralcoach.com/coaching-espiritual#breadcrumb"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"¿Qué es el coaching espiritual?","acceptedAnswer":{"@type":"Answer","text":"El coaching espiritual es un acompañamiento que integra tu conexión interior, tu intuición y tu propósito dentro de un proceso de desarrollo personal. En la primera sesión se decide, según lo que buscas, si el camino concreto es el coaching angelical, el coaching holístico o una combinación de ambos con herramientas energéticas."}},
-        {"@type":"Question","name":"¿En qué se diferencia del coaching angelical?","acceptedAnswer":{"@type":"Answer","text":"El coaching angelical es una de las dos vías concretas dentro del coaching espiritual: trabaja específicamente con la conexión a la energía de ángeles y arcángeles para recibir guía y armonización."}},
-        {"@type":"Question","name":"¿En qué se diferencia del coaching holístico?","acceptedAnswer":{"@type":"Answer","text":"El coaching holístico es la otra vía concreta: un marco integral de desarrollo personal centrado en la conversación, los objetivos y el acompañamiento emocional, sin foco específico en ángeles o energía."}},
-        {"@type":"Question","name":"¿Necesito tener creencias religiosas o esotéricas?","acceptedAnswer":{"@type":"Answer","text":"No. El coaching espiritual trabaja la espiritualidad en un sentido amplio, no religioso. Cualquier persona curiosa por explorar su dimensión interior puede beneficiarse, tenga las creencias que tenga."}},
-        {"@type":"Question","name":"¿Cuánto cuesta una sesión de coaching espiritual online?","acceptedAnswer":{"@type":"Answer","text":"La primera conversación es gratuita y sin compromiso. El precio de las sesiones depende del camino que elijamos: desde 50€ en coaching holístico o desde 60€ en coaching angelical."}},
-        {"@type":"Question","name":"¿Las sesiones son online?","acceptedAnswer":{"@type":"Answer","text":"Sí, por videollamada para toda España. Las sesiones presenciales son solo en Narón (A Coruña)."}},
-        {"@type":"Question","name":"¿Puedo tener un coach espiritual online si vivo en Barcelona, Madrid o Málaga?","acceptedAnswer":{"@type":"Answer","text":"Sí. Todas las sesiones de coaching espiritual son por videollamada, así que da igual en qué ciudad o comunidad autónoma vivas: la primera conversación es gratuita y se hace online, igual que el resto del proceso."}},
-        {"@type":"Question","name":"¿Es lo mismo un coach espiritual que una guía espiritual online?","acceptedAnswer":{"@type":"Answer","text":"Se parecen, pero el enfoque cambia: una guía espiritual suele orientarte desde su propia visión, mientras que el coaching espiritual te acompaña para que escuches tu intuición y tomes tus propias decisiones. Si buscas una guía espiritual online, la primera conversación gratuita sirve para ver si este acompañamiento encaja contigo."}},
-        {"@type":"Question","name":"¿El coaching espiritual sustituye a la terapia psicológica?","acceptedAnswer":{"@type":"Answer","text":"No. Es un acompañamiento complementario de desarrollo personal; no diagnostica ni trata enfermedades y no sustituye la atención médica ni psicológica."}},
-        {"@type":"Question","name":"¿Cómo reservo mi primera sesión?","acceptedAnswer":{"@type":"Answer","text":"Escribe por WhatsApp al +34 616 054 001 o usa el formulario de contacto contando brevemente qué te trae, y agendamos tu primera conversación gratuita."}}
-      ]
-    },
-    {
-      "@type": "HowTo",
-      "name": "Cómo funciona una sesión de coaching espiritual con Luisa Corral",
-      "description": "Proceso para recibir coaching espiritual online por videollamada con Luisa Corral, coach holística en Narón y toda España.",
-      "step": [
-        { "@type": "HowToStep", "position": 1, "name": "Primera conversación gratuita", "text": "Escribe por WhatsApp o el formulario de contacto y cuéntale a Luisa qué buscas: claridad, conexión, propósito o equilibrio energético." },
-        { "@type": "HowToStep", "position": 2, "name": "Elegís juntas el camino", "text": "Según lo que resuena contigo, la sesión se enfoca en coaching angelical, coaching holístico o una combinación con Reiki Delfín, Flores de Bach o Sakh Majat." },
-        { "@type": "HowToStep", "position": 3, "name": "Sesiones online continuas", "text": "Seguís el proceso por videollamada, con la periodicidad que necesites, para toda España." }
-      ]
+        {
+          "@type": "Question",
+          "name": "¿Qué es el coaching espiritual?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El coaching espiritual es un acompañamiento que integra tu conexión interior, tu intuición y tu propósito dentro de un proceso de desarrollo personal. En la primera sesión se decide, según lo que buscas, si el camino concreto es el coaching angelical, el coaching holístico o una combinación de ambos con herramientas energéticas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencia del coaching angelical?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El coaching angelical es una de las dos vías concretas dentro del coaching espiritual: trabaja específicamente con la conexión a la energía de ángeles y arcángeles para recibir guía y armonización."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencia del coaching holístico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El coaching holístico es la otra vía concreta: un marco integral de desarrollo personal centrado en la conversación, los objetivos y el acompañamiento emocional, sin foco específico en ángeles o energía."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito tener creencias religiosas o esotéricas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El coaching espiritual trabaja la espiritualidad en un sentido amplio, no religioso. Cualquier persona curiosa por explorar su dimensión interior puede beneficiarse, tenga las creencias que tenga."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta una sesión de coaching espiritual online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La primera conversación es gratuita y sin compromiso. El precio de las sesiones depende del camino que elijamos: desde 50€ en coaching holístico o desde 60€ en coaching angelical."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las sesiones son online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, por videollamada para toda España. Las sesiones presenciales son solo en Narón (A Coruña)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo tener un coach espiritual online si vivo en Barcelona, Madrid o Málaga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Todas las sesiones de coaching espiritual son por videollamada, así que da igual en qué ciudad o comunidad autónoma vivas: la primera conversación es gratuita y se hace online, igual que el resto del proceso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es lo mismo un coach espiritual que una guía espiritual online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se parecen, pero el enfoque cambia: una guía espiritual suele orientarte desde su propia visión, mientras que el coaching espiritual te acompaña para que escuches tu intuición y tomes tus propias decisiones. Si buscas una guía espiritual online, la primera conversación gratuita sirve para ver si este acompañamiento encaja contigo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El coaching espiritual sustituye a la terapia psicológica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Es un acompañamiento complementario de desarrollo personal; no diagnostica ni trata enfermedades y no sustituye la atención médica ni psicológica."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo reservo mi primera sesión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escribe por WhatsApp al +34 616 054 001 o usa el formulario de contacto contando brevemente qué te trae, y agendamos tu primera conversación gratuita."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/coaching-espiritual#faq"
     }
   ]
 }

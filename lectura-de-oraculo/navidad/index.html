@@ -77,33 +77,6 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Inicio",
-      "item": "https://www.luisacorralcoach.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Lectura de oráculo",
-      "item": "https://www.luisacorralcoach.com/lectura-de-oraculo"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Navidad",
-      "item": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad"
-    }
-  ],
-  "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad#breadcrumb"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
@@ -117,6 +90,9 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       },
       "mainEntity": {
         "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad#service"
+      },
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
       }
     },
     {
@@ -174,6 +150,30 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       ]
     },
     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Lectura de oráculo",
+          "item": "https://www.luisacorralcoach.com/lectura-de-oraculo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Navidad",
+          "item": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad#breadcrumb"
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
@@ -208,7 +208,8 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
             "text": "Cada lectura de Navidad cuesta 15 € y la recibes en imágenes y audios por WhatsApp en 24-48 h."
           }
         }
-      ]
+      ],
+      "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/navidad#faq"
     }
   ]
 }

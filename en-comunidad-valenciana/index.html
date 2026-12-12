@@ -70,318 +70,267 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <meta name="twitter:description" content="Coaching holístico y angelical por videollamada, en castellano, y Flores de Bach enviadas a Valencia, Alicante y Castellón. Primera charla gratis.">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "WebPage",
-   "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#webpage",
-   "url": "https://www.luisacorralcoach.com/en-comunidad-valenciana",
-   "name": "Coaching holístico online en Valencia, Alicante y Castellón",
-   "description": "Coaching holístico y angelical por videollamada, en castellano, y Flores de Bach enviadas a Valencia, Alicante y Castellón. Primera charla gratis.",
-   "inLanguage": "es-ES",
-   "about": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "breadcrumb": {
-    "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#breadcrumb"
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#breadcrumb",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://www.luisacorralcoach.com/"
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#webpage",
+      "url": "https://www.luisacorralcoach.com/en-comunidad-valenciana",
+      "name": "Coaching holístico online en Valencia, Alicante y Castellón",
+      "description": "Coaching holístico y angelical por videollamada, en castellano, y Flores de Bach enviadas a Valencia, Alicante y Castellón. Primera charla gratis.",
+      "inLanguage": "es-ES",
+      "about": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      }
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Comunidad Valenciana",
-     "item": "https://www.luisacorralcoach.com/en-comunidad-valenciana"
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-angelical",
+      "name": "Coaching angelical online para la Comunidad Valenciana",
+      "serviceType": "Coaching angelical",
+      "description": "Sesiones de coaching angelical por videollamada para conectar con la energía de los arcángeles y ganar claridad.",
+      "url": "https://www.luisacorralcoach.com/coaching-angelical",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Comunidad Valenciana"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión de exploración",
+        "description": "Primera sesión gratuita de 30 minutos",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-holistico",
+      "name": "Coaching holístico online para la Comunidad Valenciana",
+      "serviceType": "Coaching holístico",
+      "description": "Acompañamiento 1:1 por videollamada para bloqueos emocionales, cambios y propósito vital.",
+      "url": "https://www.luisacorralcoach.com/coaching-holistico",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Comunidad Valenciana"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión Única de Coaching Holístico",
+        "description": "60-90 minutos de sesión por videollamada",
+        "price": "50",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-flores",
+      "name": "Flores de Bach online para la Comunidad Valenciana",
+      "serviceType": "Flores de Bach",
+      "description": "Consulta online de Flores de Bach y preparado personalizado enviado por correo a domicilio.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Comunidad Valenciana"
+      },
+      "availableLanguage": "es",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Consulta de valoración",
+          "description": "Consulta inicial gratuita para conocer tu caso",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Preparado Personalizado de Flores de Bach",
+          "description": "Frasco elaborado con las esencias que tu caso necesite; el precio final depende de las esencias",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "itemOffered": {
+            "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#product"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-reiki",
+      "name": "Reiki Delfín a distancia online para la Comunidad Valenciana",
+      "serviceType": "Reiki Delfín a distancia",
+      "description": "Armonización energética a distancia por videollamada, en sesiones de 60 minutos.",
+      "url": "https://www.luisacorralcoach.com/reiki-delfin",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Comunidad Valenciana"
+      },
+      "availableLanguage": "es",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Sesión de Reiki Delfín",
+          "description": "Sesión de armonización energética de 60 minutos por videollamada",
+          "price": "30",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Conexión con los Delfines",
+          "description": "Sesión guiada de 60 minutos",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Armonización Guiada con Reiki Delfín",
+          "description": "Sesión guiada de 60 minutos",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-meditaciones",
+      "name": "Meditación personalizada online para la Comunidad Valenciana",
+      "serviceType": "Meditación personalizada",
+      "description": "Iniciación a la meditación, mindfulness guiado y audios de meditación hechos a medida.",
+      "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Comunidad Valenciana"
+      },
+      "availableLanguage": "es",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Sesión de iniciación a la meditación",
+          "description": "Sesión de 45 minutos",
+          "price": "10",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Meditación personalizada en audio",
+          "description": "Audio personalizado tras cuestionario previo",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-espiritual",
+      "name": "Coaching espiritual online para la Comunidad Valenciana",
+      "serviceType": "Coaching espiritual",
+      "description": "Primera conversación gratuita para decidir qué enfoque encaja contigo.",
+      "url": "https://www.luisacorralcoach.com/coaching-espiritual",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Comunidad Valenciana"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Primera conversación de coaching espiritual",
+        "description": "Conversación online gratuita y sin compromiso",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Comunidad Valenciana",
+          "item": "https://www.luisacorralcoach.com/en-comunidad-valenciana"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Las sesiones son en valenciano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, las sesiones se hacen en castellano, aunque el valenciano sea lengua cooficial en la Comunidad Valenciana."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tarda en llegar el preparado de Flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se envía por correo postal a tu domicilio y normalmente llega en pocos días, igual a Valencia que a Alicante o Castellón."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué servicio elijo si me cuesta decir que no?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de cómo lo vivas: el coaching holístico trabaja el patrón de fondo y las Flores de Bach, con esencias como Centaury, acompañan el estado emocional. En la primera conversación se valora cuál encaja mejor o si conviene combinarlos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve el coaching angelical si tengo ansiedad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No es un tratamiento para la ansiedad ni sustituye la atención médica o psicológica: si la ansiedad es intensa o persistente, lo primero es un profesional sanitario. Es un acompañamiento espiritual en el que el arcángel Rafael se asocia a la calma ante el agobio y a una sensación de seguridad interior."
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-angelical",
-   "name": "Coaching angelical online para la Comunidad Valenciana",
-   "serviceType": "Coaching angelical",
-   "description": "Sesiones de coaching angelical por videollamada para conectar con la energía de los arcángeles y ganar claridad.",
-   "url": "https://www.luisacorralcoach.com/coaching-angelical",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Comunidad Valenciana"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de exploración",
-     "description": "Primera sesión gratuita de 30 minutos",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Sesión de Coaching Angelical",
-     "description": "Sesión de 90 minutos por videollamada",
-     "price": "60",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 4 Sesiones de Coaching Angelical",
-     "description": "Trabajo profundo con seguimiento entre sesiones",
-     "price": "200",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-holistico",
-   "name": "Coaching holístico online para la Comunidad Valenciana",
-   "serviceType": "Coaching holístico",
-   "description": "Acompañamiento 1:1 por videollamada para bloqueos emocionales, cambios y propósito vital.",
-   "url": "https://www.luisacorralcoach.com/coaching-holistico",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Comunidad Valenciana"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión Única de Coaching Holístico",
-     "description": "60-90 minutos de sesión por videollamada",
-     "price": "50",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 4 Sesiones de Coaching Holístico",
-     "description": "Proceso completo con seguimiento entre sesiones y meditación personalizada",
-     "price": "180",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 8 Sesiones de Coaching Holístico",
-     "description": "8 semanas de acompañamiento con soporte por WhatsApp y sesión extra de regalo",
-     "price": "320",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-flores",
-   "name": "Flores de Bach online para la Comunidad Valenciana",
-   "serviceType": "Flores de Bach",
-   "description": "Consulta online de Flores de Bach y preparado personalizado enviado por correo a domicilio.",
-   "url": "https://www.luisacorralcoach.com/flores-de-bach",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Comunidad Valenciana"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Consulta de valoración",
-     "description": "Consulta inicial gratuita para conocer tu caso",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Preparado Personalizado de Flores de Bach",
-     "description": "Frasco elaborado con las esencias que tu caso necesite; el precio final depende de las esencias",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-reiki",
-   "name": "Reiki Delfín a distancia online para la Comunidad Valenciana",
-   "serviceType": "Reiki Delfín a distancia",
-   "description": "Armonización energética a distancia por videollamada, en sesiones de 60 minutos.",
-   "url": "https://www.luisacorralcoach.com/reiki-delfin",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Comunidad Valenciana"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de Reiki Delfín",
-     "description": "Sesión de armonización energética de 60 minutos por videollamada",
-     "price": "30",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Conexión con los Delfines",
-     "description": "Sesión guiada de 60 minutos",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Armonización Guiada con Reiki Delfín",
-     "description": "Sesión guiada de 60 minutos",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-meditaciones",
-   "name": "Meditación personalizada online para la Comunidad Valenciana",
-   "serviceType": "Meditación personalizada",
-   "description": "Iniciación a la meditación, mindfulness guiado y audios de meditación hechos a medida.",
-   "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Comunidad Valenciana"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de iniciación a la meditación",
-     "description": "Sesión de 45 minutos",
-     "price": "10",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Meditación mindfulness",
-     "description": "Sesión de meditación guiada de 60 minutos por videollamada",
-     "price": "18",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Meditación personalizada en audio",
-     "description": "Audio personalizado tras cuestionario previo",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 8 semanas de mindfulness",
-     "description": "8 sesiones semanales de 60 minutos por videollamada",
-     "price": "120",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#servicio-espiritual",
-   "name": "Coaching espiritual online para la Comunidad Valenciana",
-   "serviceType": "Coaching espiritual",
-   "description": "Primera conversación gratuita para decidir qué enfoque encaja contigo.",
-   "url": "https://www.luisacorralcoach.com/coaching-espiritual",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Comunidad Valenciana"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Primera conversación de coaching espiritual",
-     "description": "Conversación online gratuita y sin compromiso",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "@id": "https://www.luisacorralcoach.com/en-comunidad-valenciana#faq",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "¿Las sesiones son en valenciano?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No, las sesiones se hacen en castellano, aunque el valenciano sea lengua cooficial en la Comunidad Valenciana."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Cuánto tarda en llegar el preparado de Flores de Bach?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Se envía por correo postal a tu domicilio y normalmente llega en pocos días, igual a Valencia que a Alicante o Castellón."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Qué servicio elijo si me cuesta decir que no?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Depende de cómo lo vivas: el coaching holístico trabaja el patrón de fondo y las Flores de Bach, con esencias como Centaury, acompañan el estado emocional. En la primera conversación se valora cuál encaja mejor o si conviene combinarlos."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Sirve el coaching angelical si tengo ansiedad?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No es un tratamiento para la ansiedad ni sustituye la atención médica o psicológica: si la ansiedad es intensa o persistente, lo primero es un profesional sanitario. Es un acompañamiento espiritual en el que el arcángel Rafael se asocia a la calma ante el agobio y a una sensación de seguridad interior."
-   }
-  }
- ]
+  ]
 }
 </script>
     <script src="/js/cookie-consent.js" defer></script>

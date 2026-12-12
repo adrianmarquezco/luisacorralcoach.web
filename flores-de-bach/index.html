@@ -70,70 +70,228 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Flores de Bach" }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".speakable-intro",
+          ".speakable-faq"
+        ]
+      },
+      "url": "https://www.luisacorralcoach.com/flores-de-bach",
+      "name": "Flores de Bach Online en España",
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach#webpage",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/flores-de-bach#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Terapia con Flores de Bach",
+      "name": "Terapia con Flores de Bach online",
+      "description": "Fórmulas florales personalizadas como acompañamiento emocional. El sistema del Dr. Edward Bach con 38 esencias acompaña estados emocionales como miedo, preocupación, incertidumbre o soledad. Luisa Corral, coach holística y terapeuta floral, prepara cada fórmula de forma personalizada. Sesiones en Narón y online.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Consulta de valoración",
+          "description": "Consulta inicial gratuita para conocer tu caso y orientarte, por videollamada, llamada, WhatsApp o email",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Preparado Personalizado de Flores de Bach",
+          "description": "Frasco elaborado con las esencias que tu caso necesite. El precio final depende de las esencias y gotas utilizadas.",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "itemOffered": {
+            "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#product"
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Flores de Bach"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo funciona la terapia con flores de Bach online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Empiezas con una consulta gratuita de 30 minutos por videollamada, llamada, WhatsApp o email, en la que solo se hace la valoración emocional. Si después quieres un preparado personalizado, es un servicio aparte (desde 25€) que se elabora y se envía a tu casa. Así, la terapia floral de Bach se puede hacer a distancia igual que en persona."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las flores de Bach sirven para la ansiedad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No son un tratamiento para la ansiedad. El sistema de Bach incluye esencias asociadas a distintas formas de miedo e inquietud —Mimulus, asociada a los miedos concretos; Aspen, a la inquietud sin causa definida, y Rock Rose, al miedo intenso o el sobresalto— que se pueden usar como acompañamiento emocional, junto a la ayuda profesional que necesites. La fórmula se personaliza según el estado emocional de cada persona."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué flores de Bach se asocian a la tristeza del alma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende del tipo de tristeza: en el sistema de Bach, Mustard se asocia a la tristeza sin causa aparente, Gentian al desánimo tras un revés, Gorse a la desesperanza, Sweet Chestnut a la angustia extrema, Star of Bethlehem al impacto de una pérdida y Honeysuckle a la nostalgia. No se elige una por síntoma: se combinan según tu caso, por eso la selección se hace tras una consulta personal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se pueden testar las Flores de Bach para saber cuáles necesito?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Muchas personas buscan un test de Flores de Bach para saber qué esencias necesitan, pero un test rápido o un cuestionario online no sustituye a una entrevista personal: la elección depende de tu estado emocional concreto, no de una lista de síntomas. Por eso la primera consulta es gratuita y dura 30 minutos: sirve para valorar tu situación y, si después quieres un preparado, elegir las esencias que tu caso necesite entre las 38 del sistema Bach."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se pueden tomar flores de Bach durante un tratamiento médico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, como acompañamiento complementario: no sustituyen la atención médica ni psicológica ni la medicación prescrita. Si estás embarazada, tomas medicación, tienes algún problema de salud o es para un niño, consúltalo antes con tu médico o pediatra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo funciona una sesión de flores de Bach online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La sesión se realiza online, por videollamada, llamada, WhatsApp o email. En la primera consulta gratuita, de 30 minutos, hago la valoración emocional mediante una entrevista. Si después quieres un preparado, selecciono las esencias, preparo tu fórmula personalizada y te la envío por correo a tu domicilio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura un proceso con flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), aunque cada proceso es distinto. No se pueden garantizar resultados concretos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se pueden usar las flores de Bach en niños?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se pueden valorar en niños como apoyo emocional complementario, nunca como sustituto de la atención sanitaria. Antes de empezar, consúltalo con tu pediatra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántas sesiones de flores de Bach necesito?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), aunque cada proceso es distinto. La primera consulta (30 min, gratuita) sirve para valorar tu situación; el preparado se elabora aparte, si lo quieres. Las revisiones duran 30-45 minutos y sirven para ver cómo te sientes y ajustar la fórmula. El precio del proceso se concreta en tu consulta gratuita, según si es terapia floral, coaching o ambos combinados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre las Flores de Bach y el Rescue Remedy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El Rescue Remedy es una combinación fija de 5 flores de Bach pensada para momentos puntuales de nervios o impacto emocional, como un examen o una mala noticia. Está disponible en farmacias. La terapia floral personalizada es diferente: parte de una entrevista individual y crea una fórmula específica para tu estado emocional. El Rescue Remedy se usa en un momento concreto; la fórmula personalizada se ajusta a tu situación de fondo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si el proceso no es lo que esperaba?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La consulta inicial de valoración es gratuita y sin compromiso, así puedes decidir sin riesgo. Si después no sientes que las flores te hayan acompañado como esperabas, hablaremos para ajustar la fórmula o buscar otra alternativa. Mi objetivo es que te sientas bien acompañada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta la primera consulta de Flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La primera sesión de valoración es gratuita y sirve para resolver dudas antes de comprometerte. El precio del proceso a seguir se concreta en esa misma consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo cancelar o cambiar la fecha de mi sesión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Puedes reprogramar tu cita con margen razonable de antelación escribiendo por WhatsApp. Busco siempre la máxima flexibilidad según tu disponibilidad de mañana o tarde."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo recibo la fórmula si la consulta es online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Si tras la consulta pides tu preparado, elaboro tu fórmula personalizada y te la envío por correo postal a cualquier domicilio de España, normalmente en pocos días."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito receta médica para empezar terapia floral de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. No es un tratamiento médico ni requiere prescripción. Puedes reservar directamente tu consulta por WhatsApp o email."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si no noto ningún cambio tras unas semanas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hablaremos para revisar y ajustar tu fórmula sin coste en el seguimiento ya incluido; si sientes que no te aporta, buscamos juntas otro enfoque."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo reservo mi cita de Flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Puedes escribir directamente por WhatsApp al +34 616 054 001 o por email a luisacorralcoach@gmail.com. Te confirmo un horario disponible en 24-48h."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach#faq"
+    }
   ]
 }
 </script>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Terapia con Flores de Bach online: 1.ª consulta gratis">
 <meta name="twitter:description" content="Terapia con Flores de Bach online: primera consulta gratuita de 30 min. Si después quieres un preparado, va aparte: desde 25 € con envío a casa.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "¿Cómo funciona la terapia con flores de Bach online?", "acceptedAnswer": {"@type": "Answer", "text": "Empiezas con una consulta gratuita de 30 minutos por videollamada, llamada, WhatsApp o email, en la que solo se hace la valoración emocional. Si después quieres un preparado personalizado, es un servicio aparte (desde 25€) que se elabora y se envía a tu casa. Así, la terapia floral de Bach se puede hacer a distancia igual que en persona."}},
-    {"@type": "Question", "name": "¿Las flores de Bach sirven para la ansiedad?", "acceptedAnswer": {"@type": "Answer", "text": "No son un tratamiento para la ansiedad. El sistema de Bach incluye esencias asociadas a distintas formas de miedo e inquietud —Mimulus, asociada a los miedos concretos; Aspen, a la inquietud sin causa definida, y Rock Rose, al miedo intenso o el sobresalto— que se pueden usar como acompañamiento emocional, junto a la ayuda profesional que necesites. La fórmula se personaliza según el estado emocional de cada persona."}},
-    {"@type": "Question", "name": "¿Qué flores de Bach se asocian a la tristeza del alma?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del tipo de tristeza: en el sistema de Bach, Mustard se asocia a la tristeza sin causa aparente, Gentian al desánimo tras un revés, Gorse a la desesperanza, Sweet Chestnut a la angustia extrema, Star of Bethlehem al impacto de una pérdida y Honeysuckle a la nostalgia. No se elige una por síntoma: se combinan según tu caso, por eso la selección se hace tras una consulta personal."}},
-    {"@type": "Question", "name": "¿Se pueden testar las Flores de Bach para saber cuáles necesito?", "acceptedAnswer": {"@type": "Answer", "text": "Muchas personas buscan un test de Flores de Bach para saber qué esencias necesitan, pero un test rápido o un cuestionario online no sustituye a una entrevista personal: la elección depende de tu estado emocional concreto, no de una lista de síntomas. Por eso la primera consulta es gratuita y dura 30 minutos: sirve para valorar tu situación y, si después quieres un preparado, elegir las esencias que tu caso necesite entre las 38 del sistema Bach."}},
-    {"@type": "Question", "name": "¿Se pueden tomar flores de Bach durante un tratamiento médico?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, como acompañamiento complementario: no sustituyen la atención médica ni psicológica ni la medicación prescrita. Si estás embarazada, tomas medicación, tienes algún problema de salud o es para un niño, consúltalo antes con tu médico o pediatra."}},
-    {"@type": "Question", "name": "¿Cómo funciona una sesión de flores de Bach online?", "acceptedAnswer": {"@type": "Answer", "text": "La sesión se realiza online, por videollamada, llamada, WhatsApp o email. En la primera consulta gratuita, de 30 minutos, hago la valoración emocional mediante una entrevista. Si después quieres un preparado, selecciono las esencias, preparo tu fórmula personalizada y te la envío por correo a tu domicilio."}},
-    {"@type": "Question", "name": "¿Cuánto dura un proceso con flores de Bach?", "acceptedAnswer": {"@type": "Answer", "text": "Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), aunque cada proceso es distinto. No se pueden garantizar resultados concretos."}},
-    {"@type": "Question", "name": "¿Se pueden usar las flores de Bach en niños?", "acceptedAnswer": {"@type": "Answer", "text": "Se pueden valorar en niños como apoyo emocional complementario, nunca como sustituto de la atención sanitaria. Antes de empezar, consúltalo con tu pediatra."}},
-    {"@type": "Question", "name": "¿Cuántas sesiones de flores de Bach necesito?", "acceptedAnswer": {"@type": "Answer", "text": "Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), aunque cada proceso es distinto. La primera consulta (30 min, gratuita) sirve para valorar tu situación; el preparado se elabora aparte, si lo quieres. Las revisiones duran 30-45 minutos y sirven para ver cómo te sientes y ajustar la fórmula. El precio del proceso se concreta en tu consulta gratuita, según si es terapia floral, coaching o ambos combinados."}},
-    {"@type": "Question", "name": "¿Qué diferencia hay entre las Flores de Bach y el Rescue Remedy?", "acceptedAnswer": {"@type": "Answer", "text": "El Rescue Remedy es una combinación fija de 5 flores de Bach pensada para momentos puntuales de nervios o impacto emocional, como un examen o una mala noticia. Está disponible en farmacias. La terapia floral personalizada es diferente: parte de una entrevista individual y crea una fórmula específica para tu estado emocional. El Rescue Remedy se usa en un momento concreto; la fórmula personalizada se ajusta a tu situación de fondo."}},
-    {"@type": "Question", "name": "¿Qué pasa si el proceso no es lo que esperaba?", "acceptedAnswer": {"@type": "Answer", "text": "La consulta inicial de valoración es gratuita y sin compromiso, así puedes decidir sin riesgo. Si después no sientes que las flores te hayan acompañado como esperabas, hablaremos para ajustar la fórmula o buscar otra alternativa. Mi objetivo es que te sientas bien acompañada."}},
-    {"@type": "Question", "name": "¿Cuánto cuesta la primera consulta de Flores de Bach?", "acceptedAnswer": {"@type": "Answer", "text": "La primera sesión de valoración es gratuita y sirve para resolver dudas antes de comprometerte. El precio del proceso a seguir se concreta en esa misma consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."}},
-    {"@type": "Question", "name": "¿Puedo cancelar o cambiar la fecha de mi sesión?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Puedes reprogramar tu cita con margen razonable de antelación escribiendo por WhatsApp. Busco siempre la máxima flexibilidad según tu disponibilidad de mañana o tarde."}},
-    {"@type": "Question", "name": "¿Cómo recibo la fórmula si la consulta es online?", "acceptedAnswer": {"@type": "Answer", "text": "Si tras la consulta pides tu preparado, elaboro tu fórmula personalizada y te la envío por correo postal a cualquier domicilio de España, normalmente en pocos días."}},
-    {"@type": "Question", "name": "¿Necesito receta médica para empezar terapia floral de Bach?", "acceptedAnswer": {"@type": "Answer", "text": "No. No es un tratamiento médico ni requiere prescripción. Puedes reservar directamente tu consulta por WhatsApp o email."}},
-    {"@type": "Question", "name": "¿Qué pasa si no noto ningún cambio tras unas semanas?", "acceptedAnswer": {"@type": "Answer", "text": "Hablaremos para revisar y ajustar tu fórmula sin coste en el seguimiento ya incluido; si sientes que no te aporta, buscamos juntas otro enfoque."}},
-    {"@type": "Question", "name": "¿Cómo reservo mi cita de Flores de Bach?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes escribir directamente por WhatsApp al +34 616 054 001 o por email a luisacorralcoach@gmail.com. Te confirmo un horario disponible en 24-48h."}}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service", "serviceType": "Terapia con Flores de Bach",
-  "name": "Terapia de Flores de Bach",
-  "description": "Fórmulas florales personalizadas como acompañamiento emocional. El sistema del Dr. Edward Bach con 38 esencias acompaña estados emocionales como miedo, preocupación, incertidumbre o soledad. Luisa Corral, coach holística y terapeuta floral, prepara cada fórmula de forma personalizada. Sesiones en Narón y online.",
-  "url": "https://www.luisacorralcoach.com/flores-de-bach",
-  "provider": { "@type": ["LocalBusiness", "Organization"], "@id": "https://www.luisacorralcoach.com/#business", "name": "Luisa Corral Coach", "telephone": "+34616054001", "email": "luisacorralcoach@gmail.com", "address": { "@type": "PostalAddress", "addressLocality": "Narón", "addressRegion": "A Coruña", "postalCode": "15570", "addressCountry": "ES" }, "url": "https://www.luisacorralcoach.com/" },
-  "areaServed": "España",
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Consulta de valoración",
-      "description": "Consulta inicial gratuita para conocer tu caso y orientarte, por videollamada, llamada, WhatsApp o email",
-      "price": "0",
-      "priceCurrency": "EUR", "availability": "https://schema.org/InStock" },
-    {
-      "@type": "Offer",
-      "name": "Preparado Personalizado de Flores de Bach",
-      "description": "Frasco elaborado con las esencias que tu caso necesite. El precio final depende de las esencias y gotas utilizadas.",
-      "price": "25",
-      "priceCurrency": "EUR", "availability": "https://schema.org/InStock" }
-  ]
-}
-</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".speakable-intro",".speakable-faq"]},"url":"https://www.luisacorralcoach.com/flores-de-bach","name":"Flores de Bach Online en España"}</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HowTo","name":"Cómo funciona una sesión de Flores de Bach con Luisa Corral","description":"Proceso paso a paso de una sesión de terapia floral con Flores de Bach con Luisa Corral en España.","step":[{"@type":"HowToStep","position":1,"name":"Consulta inicial gratuita","text":"Por videollamada, llamada, WhatsApp o email. Valoración emocional mediante una entrevista personalizada para entender tu estado actual."},{"@type":"HowToStep","position":2,"name":"Si quieres tu preparado: selección de esencias y preparación de la fórmula","text":"Si decides pedir tu preparado, se seleccionan las esencias que tu caso necesite, de las 38 disponibles del sistema Bach. La fórmula es 100% personalizada."},{"@type":"HowToStep","position":3,"name":"Envío de la fórmula floral a tu domicilio","text":"El preparado se elabora y se envía por correo a tu domicilio en toda España. Lo habitual es una revisión cada 3-4 semanas, unos 2-3 meses en total."},{"@type":"HowToStep","position":4,"name":"Seguimiento y ajuste","text":"Se realizan revisiones para evaluar la evolución y ajustar la fórmula si es necesario. Soporte por WhatsApp entre sesiones."}]}
-</script>
     <link rel="modulepreload" href="/js/flores-de-bach/index.js">
       <script src="/js/cookie-consent.js" defer></script>
       <link rel="stylesheet" href="/public/exit-intent.css">

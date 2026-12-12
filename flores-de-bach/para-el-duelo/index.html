@@ -71,56 +71,141 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Flores de Bach", "item": "https://www.luisacorralcoach.com/flores-de-bach" },
-    { "@type": "ListItem", "position": 3, "name": "Flores de Bach para el Duelo" }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-duelo#webpage",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/para-el-duelo",
+      "name": "Flores de Bach para el duelo: fórmula personalizada",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-duelo#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Terapia con Flores de Bach",
+      "name": "Terapia de Flores de Bach para el Duelo",
+      "description": "Fórmula personalizada de Flores de Bach para acompañar procesos de duelo y pérdida de un ser querido. Sistema del Dr. Edward Bach. Sesiones en Narón y online.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/para-el-duelo",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Consulta de valoración",
+        "description": "Consulta inicial gratuita para conocer el caso y orientar, por videollamada, llamada, WhatsApp o email",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-duelo#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Flores de Bach",
+          "item": "https://www.luisacorralcoach.com/flores-de-bach"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Flores de Bach para el Duelo"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-duelo#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Sirven las flores de Bach para el duelo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pueden acompañarlo. El sistema Bach incluye esencias asociadas al impacto de una mala noticia (Star of Bethlehem), la angustia extrema (Sweet Chestnut) o la dificultad para aceptar lo ocurrido (Willow, Honeysuckle). No eliminan el dolor del duelo: acompañan el proceso emocional de forma suave."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué momento del duelo puedo empezar con flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En cualquier momento: tanto en los primeros días como en un duelo que sigue pesando meses después. La fórmula se adapta a cómo te encuentras en cada etapa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué flores de Bach se usan más en procesos de duelo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el sistema de Bach, Star of Bethlehem se asocia al impacto de la pérdida, Sweet Chestnut a la angustia y la desesperación extrema, Honeysuckle a quedarse anclada en el pasado, Willow al resentimiento o la sensación de injusticia, y Walnut a los cambios de etapa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las flores de Bach sustituyen el acompañamiento psicológico en un duelo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Son un acompañamiento emocional complementario, nunca un sustituto de la terapia psicológica, sobre todo si el duelo es complicado o te desborda en el día a día."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo es la sesión de flores de Bach para el duelo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una conversación por videollamada, llamada, WhatsApp o email en la que te escucho: cómo fue la pérdida, en qué momento estás y qué emociones predominan. A partir de ahí preparo una fórmula personalizada con las esencias que encajan contigo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta la terapia de flores de Bach para el duelo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La primera consulta de valoración es gratuita. El precio del proceso se concreta en esa consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura un proceso con flores de Bach en un duelo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El duelo tiene su propio ritmo y no se acorta. Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), aunque cada proceso es distinto. No se garantizan resultados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo tomar flores de Bach si tomo medicación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, como apoyo complementario. Si tomas medicación, estás embarazada o es para un menor, pide antes consejo a tu médico o pediatra."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-duelo#faq"
+    }
   ]
 }
 </script>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Flores de Bach para el duelo: fórmula personalizada">
 <meta name="twitter:description" content="Qué Flores de Bach acompañan el duelo y la pérdida y cómo se prepara tu fórmula personalizada, enviada a tu casa. Primera consulta gratuita.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "¿Sirven las flores de Bach para el duelo?", "acceptedAnswer": {"@type": "Answer", "text": "Pueden acompañarlo. El sistema Bach incluye esencias asociadas al impacto de una mala noticia (Star of Bethlehem), la angustia extrema (Sweet Chestnut) o la dificultad para aceptar lo ocurrido (Willow, Honeysuckle). No eliminan el dolor del duelo: acompañan el proceso emocional de forma suave."}},
-    {"@type": "Question", "name": "¿En qué momento del duelo puedo empezar con flores de Bach?", "acceptedAnswer": {"@type": "Answer", "text": "En cualquier momento: tanto en los primeros días como en un duelo que sigue pesando meses después. La fórmula se adapta a cómo te encuentras en cada etapa."}},
-    {"@type": "Question", "name": "¿Qué flores de Bach se usan más en procesos de duelo?", "acceptedAnswer": {"@type": "Answer", "text": "En el sistema de Bach, Star of Bethlehem se asocia al impacto de la pérdida, Sweet Chestnut a la angustia y la desesperación extrema, Honeysuckle a quedarse anclada en el pasado, Willow al resentimiento o la sensación de injusticia, y Walnut a los cambios de etapa."}},
-    {"@type": "Question", "name": "¿Las flores de Bach sustituyen el acompañamiento psicológico en un duelo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Son un acompañamiento emocional complementario, nunca un sustituto de la terapia psicológica, sobre todo si el duelo es complicado o te desborda en el día a día."}},
-    {"@type": "Question", "name": "¿Cómo es la sesión de flores de Bach para el duelo?", "acceptedAnswer": {"@type": "Answer", "text": "Es una conversación por videollamada, llamada, WhatsApp o email en la que te escucho: cómo fue la pérdida, en qué momento estás y qué emociones predominan. A partir de ahí preparo una fórmula personalizada con las esencias que encajan contigo."}},
-    {"@type": "Question", "name": "¿Cuánto cuesta la terapia de flores de Bach para el duelo?", "acceptedAnswer": {"@type": "Answer", "text": "La primera consulta de valoración es gratuita. El precio del proceso se concreta en esa consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."}},
-    {"@type": "Question", "name": "¿Cuánto dura un proceso con flores de Bach en un duelo?", "acceptedAnswer": {"@type": "Answer", "text": "El duelo tiene su propio ritmo y no se acorta. Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), aunque cada proceso es distinto. No se garantizan resultados."}},
-    {"@type": "Question", "name": "¿Puedo tomar flores de Bach si tomo medicación?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, como apoyo complementario. Si tomas medicación, estás embarazada o es para un menor, pide antes consejo a tu médico o pediatra."}}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service", "serviceType": "Terapia con Flores de Bach",
-  "name": "Terapia de Flores de Bach para el Duelo",
-  "description": "Fórmula personalizada de Flores de Bach para acompañar procesos de duelo y pérdida de un ser querido. Sistema del Dr. Edward Bach. Sesiones en Narón y online.",
-  "url": "https://www.luisacorralcoach.com/flores-de-bach/para-el-duelo",
-  "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-  "areaServed": "España",
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Consulta de valoración",
-      "description": "Consulta inicial gratuita para conocer el caso y orientar, por videollamada, llamada, WhatsApp o email",
-      "price": "0",
-      "priceCurrency": "EUR"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SpeakableSpecification","cssSelector":["h1","[data-speakable]"]}
-</script>
     <link rel="modulepreload" href="/js/flores-de-bach/index.js">
       <script src="/js/cookie-consent.js" defer></script>
       <link rel="stylesheet" href="/public/exit-intent.css">

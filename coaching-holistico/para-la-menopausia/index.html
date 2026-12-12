@@ -82,71 +82,152 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       "url": "https://www.luisacorralcoach.com/coaching-holistico/para-la-menopausia",
       "description": "Coaching holístico para la menopausia con Luisa Corral: cambio de identidad y emociones de esta etapa. Online toda España, con base en Narón. Desde 50€.",
       "inLanguage": "es-ES",
-      "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".speakable-intro", ".speakable-faq"] }
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".speakable-intro",
+          ".speakable-faq"
+        ]
+      },
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/coaching-holistico/para-la-menopausia#breadcrumb"
+      }
     },
     {
-      "@type": "Service", "serviceType": "Coaching holístico",
+      "@type": "Service",
+      "serviceType": "Coaching holístico",
       "name": "Coaching Holístico para la Menopausia",
       "description": "Acompañamiento integral para el cambio de identidad y la vivencia emocional de la menopausia, con coaching holístico y herramientas complementarias.",
       "url": "https://www.luisacorralcoach.com/coaching-holistico/para-la-menopausia",
-      "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-      "areaServed": "España",
-  "offers": [
-      {
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": [
+        {
           "@type": "Offer",
           "name": "Sesión Única de Coaching Holístico",
           "description": "60-90 minutos de sesión por videollamada",
           "price": "50",
           "priceCurrency": "EUR"
-      },
-      {
+        },
+        {
           "@type": "Offer",
           "name": "Pack 4 Sesiones de Coaching Holístico",
           "description": "Proceso completo con seguimiento entre sesiones y meditación personalizada",
           "price": "180",
           "priceCurrency": "EUR"
-      },
-      {
+        },
+        {
           "@type": "Offer",
           "name": "Pack 8 Sesiones de Coaching Holístico",
           "description": "8 semanas de acompañamiento con soporte por WhatsApp y sesión extra de regalo",
           "price": "320",
           "priceCurrency": "EUR"
-      }
-  ],
-        "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Sesiones de Coaching Holístico para la Menopausia",
-        "itemListElement": [
-          { "@type": "Offer", "name": "Sesión Única de Coaching Holístico", "description": "60-90 minutos de sesión por videollamada", "price": "50", "priceCurrency": "EUR" },
-          { "@type": "Offer", "name": "Pack 4 Sesiones de Coaching Holístico", "description": "Proceso completo con seguimiento entre sesiones y meditación personalizada", "price": "180", "priceCurrency": "EUR" },
-          { "@type": "Offer", "name": "Pack 8 Sesiones de Coaching Holístico", "description": "8 semanas de acompañamiento con soporte por WhatsApp y sesión extra de regalo", "price": "320", "priceCurrency": "EUR" }
-        ]
-      }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/coaching-holistico/para-la-menopausia#service"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Coaching Holístico", "item": "https://www.luisacorralcoach.com/coaching-holistico" },
-        { "@type": "ListItem", "position": 3, "name": "Para la menopausia", "item": "https://www.luisacorralcoach.com/coaching-holistico/para-la-menopausia" }
-      ]
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Coaching Holístico",
+          "item": "https://www.luisacorralcoach.com/coaching-holistico"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Para la menopausia",
+          "item": "https://www.luisacorralcoach.com/coaching-holistico/para-la-menopausia"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/coaching-holistico/para-la-menopausia#breadcrumb"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"¿Cómo ayuda el coaching holístico para la menopausia exactamente?","acceptedAnswer":{"@type":"Answer","text":"Es un espacio para ordenar cómo vives esta etapa y lo que sientes, y para acompañar el cambio de identidad que trae. Combina coaching conversacional con técnicas de respiración. No actúa sobre los síntomas físicos ni sustituye el seguimiento ginecológico: es un acompañamiento emocional, complementario a la atención médica."}},
-        {"@type":"Question","name":"¿Cuánto cuesta el coaching para la menopausia?","acceptedAnswer":{"@type":"Answer","text":"La sesión única cuesta 50€ (60-90 minutos). También hay packs de 4 sesiones (180€) y 8 sesiones (320€), con seguimiento y meditación personalizada incluidos. La primera sesión de valoración es gratuita."}},
-        {"@type":"Question","name":"¿El coaching sustituye el tratamiento médico de la menopausia?","acceptedAnswer":{"@type":"Answer","text":"No. Si tienes síntomas físicos intensos o un diagnóstico ginecológico, el coaching holístico es un complemento emocional, nunca un sustituto del seguimiento médico. Trabajamos en paralelo a tu tratamiento, no en su lugar."}},
-        {"@type":"Question","name":"¿El coaching sirve para los sofocos?","acceptedAnswer":{"@type":"Answer","text":"No. El coaching no actúa sobre los síntomas físicos: es un espacio para ordenar cómo vives esta etapa y lo que sientes. Si los sofocos u otros síntomas te preocupan, consulta con tu médico o tu ginecóloga."}},
-        {"@type":"Question","name":"¿A partir de qué edad tiene sentido este acompañamiento?","acceptedAnswer":{"@type":"Answer","text":"No hay una edad fija: depende de cuándo empiezan los cambios hormonales y emocionales. Puede ser útil en la perimenopausia (los cambios previos al cese de la regla) y durante toda la etapa del climaterio, habitualmente entre los 40 y 55 años."}},
-        {"@type":"Question","name":"¿Cuántas sesiones se necesitan para notar cambios?","acceptedAnswer":{"@type":"Answer","text":"Cada persona lo vive a su ritmo y los resultados no se pueden garantizar. Para trabajar en profundidad el cambio de identidad y tu manera de vivir esta etapa, se recomienda un mínimo de 4 a 8 sesiones."}},
-        {"@type":"Question","name":"¿Las sesiones son online o hay que ir presencialmente?","acceptedAnswer":{"@type":"Answer","text":"El servicio es online, por videollamada, para toda España, con la misma dedicación que cara a cara. Las sesiones presenciales son solo en Narón (A Coruña): si te viene bien desplazarte, también puedes venir en persona."}},
-        {"@type":"Question","name":"¿Cómo reservo mi primera sesión de coaching para la menopausia?","acceptedAnswer":{"@type":"Answer","text":"Escribe por WhatsApp al +34 616 054 001 o por email a luisacorralcoach@gmail.com. La primera sesión de valoración de 30 minutos es gratuita y sin compromiso."}}
-      ]
+        {
+          "@type": "Question",
+          "name": "¿Cómo ayuda el coaching holístico para la menopausia exactamente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es un espacio para ordenar cómo vives esta etapa y lo que sientes, y para acompañar el cambio de identidad que trae. Combina coaching conversacional con técnicas de respiración. No actúa sobre los síntomas físicos ni sustituye el seguimiento ginecológico: es un acompañamiento emocional, complementario a la atención médica."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta el coaching para la menopausia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La sesión única cuesta 50€ (60-90 minutos). También hay packs de 4 sesiones (180€) y 8 sesiones (320€), con seguimiento y meditación personalizada incluidos. La primera sesión de valoración es gratuita."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El coaching sustituye el tratamiento médico de la menopausia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Si tienes síntomas físicos intensos o un diagnóstico ginecológico, el coaching holístico es un complemento emocional, nunca un sustituto del seguimiento médico. Trabajamos en paralelo a tu tratamiento, no en su lugar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El coaching sirve para los sofocos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El coaching no actúa sobre los síntomas físicos: es un espacio para ordenar cómo vives esta etapa y lo que sientes. Si los sofocos u otros síntomas te preocupan, consulta con tu médico o tu ginecóloga."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿A partir de qué edad tiene sentido este acompañamiento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No hay una edad fija: depende de cuándo empiezan los cambios hormonales y emocionales. Puede ser útil en la perimenopausia (los cambios previos al cese de la regla) y durante toda la etapa del climaterio, habitualmente entre los 40 y 55 años."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántas sesiones se necesitan para notar cambios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada persona lo vive a su ritmo y los resultados no se pueden garantizar. Para trabajar en profundidad el cambio de identidad y tu manera de vivir esta etapa, se recomienda un mínimo de 4 a 8 sesiones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las sesiones son online o hay que ir presencialmente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El servicio es online, por videollamada, para toda España, con la misma dedicación que cara a cara. Las sesiones presenciales son solo en Narón (A Coruña): si te viene bien desplazarte, también puedes venir en persona."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo reservo mi primera sesión de coaching para la menopausia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escribe por WhatsApp al +34 616 054 001 o por email a luisacorralcoach@gmail.com. La primera sesión de valoración de 30 minutos es gratuita y sin compromiso."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/coaching-holistico/para-la-menopausia#faq"
     }
-  
-    
   ]
 }
 </script>

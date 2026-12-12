@@ -71,63 +71,199 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Flores de Bach", "item": "https://www.luisacorralcoach.com/flores-de-bach" },
-    { "@type": "ListItem", "position": 3, "name": "Preparado Personalizado" }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#webpage",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado",
+      "name": "Flores de Bach personalizadas con envío a domicilio",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#breadcrumb"
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#product",
+      "name": "Preparado personalizado de Flores de Bach",
+      "description": "Combinación de flores de Bach elaborada solo para ti tras una consulta emocional gratuita: agua de manantial, conservante (brandy orgánico o glicerina vegetal sin alcohol) y las esencias del sistema Bach que tu situación necesite, de las 38 disponibles, en un frasco con cuentagotas para 3-4 semanas.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado",
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://www.luisacorralcoach.com/assets/images/preparados/preparado-flores-de-bach-frascos-embalados.webp",
+          "contentUrl": "https://www.luisacorralcoach.com/assets/images/preparados/preparado-flores-de-bach-frascos-embalados.webp",
+          "width": 1000,
+          "height": 1333,
+          "caption": "Frascos de un preparado de Flores de Bach personalizado etiquetados a mano y envueltos en plástico de burbujas para el transporte"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://www.luisacorralcoach.com/assets/images/preparados/preparado-flores-de-bach-envio-caja.webp",
+          "contentUrl": "https://www.luisacorralcoach.com/assets/images/preparados/preparado-flores-de-bach-envio-caja.webp",
+          "width": 1000,
+          "height": 1333,
+          "caption": "Caja abierta con los frascos de un preparado personalizado de Flores de Bach protegidos con plástico de burbujas, lista para enviar"
+        }
+      ],
+      "brand": {
+        "@type": "Organization",
+        "@id": "https://www.luisacorralcoach.com/#business",
+        "name": "Luisa Corral Coach"
+      },
+      "manufacturer": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "25",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/MadeToOrder",
+        "itemCondition": "https://schema.org/NewCondition",
+        "url": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado",
+        "seller": {
+          "@type": "Organization",
+          "@id": "https://www.luisacorralcoach.com/#business",
+          "name": "Luisa Corral Coach"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "ES"
+          },
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": 0,
+            "currency": "EUR"
+          }
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Terapia con Flores de Bach",
+      "name": "Consulta de valoración para el preparado personalizado de Flores de Bach",
+      "description": "Consulta emocional gratuita de unos 30 minutos por videollamada, llamada, WhatsApp o email para entender tu estado emocional y elegir las esencias de tu preparado personalizado de Flores de Bach.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Consulta de valoración",
+        "description": "Consulta emocional gratuita para conocer tu situación, por videollamada, llamada, WhatsApp o email",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Flores de Bach",
+          "item": "https://www.luisacorralcoach.com/flores-de-bach"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Preparado Personalizado"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es un preparado personalizado de Flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es un frasco con una combinación de flores de Bach única, formada por esencias florales del sistema Bach —tantas como necesite tu caso, de las 38 disponibles— seleccionadas para tu estado emocional concreto tras una consulta personal. A diferencia de un preparado genérico ya combinado, el tuyo no existe hasta que se elabora específicamente para ti."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué lleva exactamente un preparado personalizado de Flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agua de manantial como base, un conservante (brandy orgánico o glicerina vegetal sin alcohol) y las esencias florales de Bach que tu caso necesite, de las 38 disponibles. El frasco suele durar entre 3 y 4 semanas de uso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se elabora mi preparado de Flores de Bach personalizado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Primero hay una consulta emocional gratuita, por videollamada, llamada, WhatsApp o email, de unos 30 minutos. Con esa información se seleccionan las esencias, se combinan en el frasco y tu preparado de Flores de Bach personalizado se envía por correo a tu domicilio en toda España, normalmente en pocos días."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo pedir un preparado personalizado sin hacer la consulta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, y es justo lo que lo diferencia de una mezcla genérica: sin conocer tu situación no hay forma de saber qué esencias necesitas realmente. La consulta es gratuita, así que no hay ningún coste por resolver tus dudas antes de decidir si pides el preparado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencia mi combinación de flores de Bach de una mezcla genérica que venden en farmacias o herbolarios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una mezcla genérica combina esencias predefinidas para síntomas generales, sin conocer tu situación. Tu preparado personalizado parte de una entrevista individual: dos personas con la misma preocupación pueden recibir combinaciones distintas si lo que hay de fondo es diferente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura un preparado de Flores de Bach y cómo se toma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo habitual es tomar 4 gotas bajo la lengua, 4 veces al día, o diluir 2 gotas por cada esencia en un vaso de agua y beberlo a sorbos durante el día. Un frasco dura entre 3 y 4 semanas de uso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta un preparado personalizado de Flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La consulta es gratuita. Solo se paga si decides pedir el preparado: desde 25€, según las esencias y la cantidad de gotas que necesite tu combinación concreta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre un preparado personalizado y el Rescue Remedy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El Rescue Remedy es una combinación fija de 5 flores pensada para un momento puntual de nervios (un examen, un vuelo, una noticia inesperada). El preparado personalizado se elabora a medida para tu estado emocional de fondo y se ajusta a tu situación de fondo, no solo al pico de tensión del momento."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#faq"
+    }
   ]
 }
 </script>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Flores de Bach personalizadas con envío a domicilio">
 <meta name="twitter:description" content="Encarga tus Flores de Bach personalizadas: preparado a medida desde 25 € con envío incluido a toda España. Las esencias se eligen en una consulta gratuita.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type":"Question","name":"¿Qué es un preparado personalizado de Flores de Bach?","acceptedAnswer":{"@type":"Answer","text":"Es un frasco con una combinación de flores de Bach única, formada por esencias florales del sistema Bach —tantas como necesite tu caso, de las 38 disponibles— seleccionadas para tu estado emocional concreto tras una consulta personal. A diferencia de un preparado genérico ya combinado, el tuyo no existe hasta que se elabora específicamente para ti."}},
-    {"@type":"Question","name":"¿Qué lleva exactamente un preparado personalizado de Flores de Bach?","acceptedAnswer":{"@type":"Answer","text":"Agua de manantial como base, un conservante (brandy orgánico o glicerina vegetal sin alcohol) y las esencias florales de Bach que tu caso necesite, de las 38 disponibles. El frasco suele durar entre 3 y 4 semanas de uso."}},
-    {"@type":"Question","name":"¿Cómo se elabora mi preparado de Flores de Bach personalizado?","acceptedAnswer":{"@type":"Answer","text":"Primero hay una consulta emocional gratuita, por videollamada, llamada, WhatsApp o email, de unos 30 minutos. Con esa información se seleccionan las esencias, se combinan en el frasco y tu preparado de Flores de Bach personalizado se envía por correo a tu domicilio en toda España, normalmente en pocos días."}},
-    {"@type":"Question","name":"¿Puedo pedir un preparado personalizado sin hacer la consulta?","acceptedAnswer":{"@type":"Answer","text":"No, y es justo lo que lo diferencia de una mezcla genérica: sin conocer tu situación no hay forma de saber qué esencias necesitas realmente. La consulta es gratuita, así que no hay ningún coste por resolver tus dudas antes de decidir si pides el preparado."}},
-    {"@type":"Question","name":"¿En qué se diferencia mi combinación de flores de Bach de una mezcla genérica que venden en farmacias o herbolarios?","acceptedAnswer":{"@type":"Answer","text":"Una mezcla genérica combina esencias predefinidas para síntomas generales, sin conocer tu situación. Tu preparado personalizado parte de una entrevista individual: dos personas con la misma preocupación pueden recibir combinaciones distintas si lo que hay de fondo es diferente."}},
-    {"@type":"Question","name":"¿Cuánto dura un preparado de Flores de Bach y cómo se toma?","acceptedAnswer":{"@type":"Answer","text":"Lo habitual es tomar 4 gotas bajo la lengua, 4 veces al día, o diluir 2 gotas por cada esencia en un vaso de agua y beberlo a sorbos durante el día. Un frasco dura entre 3 y 4 semanas de uso."}},
-    {"@type":"Question","name":"¿Cuánto cuesta un preparado personalizado de Flores de Bach?","acceptedAnswer":{"@type":"Answer","text":"La consulta es gratuita. Solo se paga si decides pedir el preparado: desde 25€, según las esencias y la cantidad de gotas que necesite tu combinación concreta."}},
-    {"@type":"Question","name":"¿Qué diferencia hay entre un preparado personalizado y el Rescue Remedy?","acceptedAnswer":{"@type":"Answer","text":"El Rescue Remedy es una combinación fija de 5 flores pensada para un momento puntual de nervios (un examen, un vuelo, una noticia inesperada). El preparado personalizado se elabora a medida para tu estado emocional de fondo y se ajusta a tu situación de fondo, no solo al pico de tensión del momento."}}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service", "serviceType": "Terapia con Flores de Bach",
-  "name": "Preparado Personalizado de Flores de Bach",
-  "description": "Elaboración de un preparado personalizado de Flores de Bach (combinación de flores de Bach a medida): consulta emocional gratuita, selección de las esencias necesarias de las 38 del sistema Bach y envío del frasco a domicilio. Online para toda España.",
-  "url": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado",
-  "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-  "areaServed": "España",
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Consulta de valoración",
-      "description": "Consulta emocional gratuita para conocer tu situación, por videollamada, llamada, WhatsApp o email",
-      "price": "0",
-      "priceCurrency": "EUR"
-    },
-    {
-      "@type": "Offer",
-      "name": "Preparado Personalizado de Flores de Bach",
-      "description": "Frasco elaborado con las esencias que tu caso necesite. El precio final depende de las esencias y gotas utilizadas.",
-      "price": "25",
-      "priceCurrency": "EUR"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SpeakableSpecification","cssSelector":["h1","[data-speakable]"]}
-</script>
     <link rel="modulepreload" href="/js/flores-de-bach/index.js">
       <script src="/js/cookie-consent.js" defer></script>
       <link rel="stylesheet" href="/public/exit-intent.css">

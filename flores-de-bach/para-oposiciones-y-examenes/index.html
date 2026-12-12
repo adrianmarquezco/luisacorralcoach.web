@@ -71,56 +71,141 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Flores de Bach", "item": "https://www.luisacorralcoach.com/flores-de-bach" },
-    { "@type": "ListItem", "position": 3, "name": "Flores de Bach para Oposiciones y Exámenes" }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-oposiciones-y-examenes#webpage",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/para-oposiciones-y-examenes",
+      "name": "Flores de Bach para Oposiciones y Exámenes | Luisa Corral",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-oposiciones-y-examenes#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Terapia con Flores de Bach",
+      "name": "Terapia de Flores de Bach para Oposiciones y Exámenes",
+      "description": "Fórmula personalizada de Flores de Bach para opositores: nervios ante el examen, agobio y mente dispersa. Sistema del Dr. Edward Bach. Sesiones en Narón y online.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/para-oposiciones-y-examenes",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Consulta de valoración",
+        "description": "Consulta inicial gratuita para conocer el caso y orientar, por videollamada, llamada, WhatsApp o email",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-oposiciones-y-examenes#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Flores de Bach",
+          "item": "https://www.luisacorralcoach.com/flores-de-bach"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Flores de Bach para Oposiciones y Exámenes"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-oposiciones-y-examenes#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Sirven las flores de Bach para estudiar oposiciones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pueden acompañar la parte emocional de la preparación. El sistema Bach incluye esencias asociadas a los pensamientos repetitivos (White Chestnut), la mente dispersa (Clematis) y el miedo al examen (Mimulus, Rock Rose). No mejoran la memoria ni el rendimiento: son un apoyo emocional mientras estudias."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué flores de Bach son las más usadas por opositores?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el sistema de Bach, White Chestnut se asocia a los pensamientos repetitivos, Clematis a la mente dispersa, Mimulus al miedo concreto al examen, Elm a sentirse desbordada por el temario y Larch a la falta de confianza en las propias capacidades."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo tomar Rescue Remedy el día del examen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es la combinación que muchas personas eligen para un momento puntual de nervios, como un examen. Úsalo como un apoyo más, nunca en lugar de la preparación del temario, y si tomas medicación, consúltalo antes con tu médico."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las flores de Bach mejoran la concentración al estudiar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No actúan sobre la concentración ni sobre la capacidad cognitiva. Esencias como Clematis o White Chestnut se asocian a la mente dispersa y a los pensamientos en bucle, y se usan como acompañamiento emocional durante las largas jornadas de estudio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo es una sesión de flores de Bach para opositores?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se realiza por videollamada, llamada, WhatsApp o email. Hablamos de en qué fase de la preparación estás: el agobio al empezar, los nervios según se acerca la fecha o el miedo al examen. Con eso preparo una fórmula adaptada a ese momento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta la terapia de flores de Bach para oposiciones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La primera consulta de valoración es gratuita. El precio del proceso se concreta en esa consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tiempo antes del examen debo empezar con flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), así que conviene empezar con margen antes de la fecha para ajustar la fórmula con calma."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo tomar flores de Bach si tomo medicación para los nervios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, como apoyo complementario, pero coméntalo antes con tu médico. Si estás embarazada o es para un menor, pide también consejo a tu médico o pediatra."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-oposiciones-y-examenes#faq"
+    }
   ]
 }
 </script>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Flores de Bach para Oposiciones y Exámenes - Acompañamiento emocional">
 <meta name="twitter:description" content="Terapia floral de Bach para opositores: nervios ante el examen, agobio y mente dispersa. Luisa Corral, Narón y online.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "¿Sirven las flores de Bach para estudiar oposiciones?", "acceptedAnswer": {"@type": "Answer", "text": "Pueden acompañar la parte emocional de la preparación. El sistema Bach incluye esencias asociadas a los pensamientos repetitivos (White Chestnut), la mente dispersa (Clematis) y el miedo al examen (Mimulus, Rock Rose). No mejoran la memoria ni el rendimiento: son un apoyo emocional mientras estudias."}},
-    {"@type": "Question", "name": "¿Qué flores de Bach son las más usadas por opositores?", "acceptedAnswer": {"@type": "Answer", "text": "En el sistema de Bach, White Chestnut se asocia a los pensamientos repetitivos, Clematis a la mente dispersa, Mimulus al miedo concreto al examen, Elm a sentirse desbordada por el temario y Larch a la falta de confianza en las propias capacidades."}},
-    {"@type": "Question", "name": "¿Puedo tomar Rescue Remedy el día del examen?", "acceptedAnswer": {"@type": "Answer", "text": "Es la combinación que muchas personas eligen para un momento puntual de nervios, como un examen. Úsalo como un apoyo más, nunca en lugar de la preparación del temario, y si tomas medicación, consúltalo antes con tu médico."}},
-    {"@type": "Question", "name": "¿Las flores de Bach mejoran la concentración al estudiar?", "acceptedAnswer": {"@type": "Answer", "text": "No actúan sobre la concentración ni sobre la capacidad cognitiva. Esencias como Clematis o White Chestnut se asocian a la mente dispersa y a los pensamientos en bucle, y se usan como acompañamiento emocional durante las largas jornadas de estudio."}},
-    {"@type": "Question", "name": "¿Cómo es una sesión de flores de Bach para opositores?", "acceptedAnswer": {"@type": "Answer", "text": "Se realiza por videollamada, llamada, WhatsApp o email. Hablamos de en qué fase de la preparación estás: el agobio al empezar, los nervios según se acerca la fecha o el miedo al examen. Con eso preparo una fórmula adaptada a ese momento."}},
-    {"@type": "Question", "name": "¿Cuánto cuesta la terapia de flores de Bach para oposiciones?", "acceptedAnswer": {"@type": "Answer", "text": "La primera consulta de valoración es gratuita. El precio del proceso se concreta en esa consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."}},
-    {"@type": "Question", "name": "¿Cuánto tiempo antes del examen debo empezar con flores de Bach?", "acceptedAnswer": {"@type": "Answer", "text": "Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), así que conviene empezar con margen antes de la fecha para ajustar la fórmula con calma."}},
-    {"@type": "Question", "name": "¿Puedo tomar flores de Bach si tomo medicación para los nervios?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, como apoyo complementario, pero coméntalo antes con tu médico. Si estás embarazada o es para un menor, pide también consejo a tu médico o pediatra."}}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service", "serviceType": "Terapia con Flores de Bach",
-  "name": "Terapia de Flores de Bach para Oposiciones y Exámenes",
-  "description": "Fórmula personalizada de Flores de Bach para opositores: nervios ante el examen, agobio y mente dispersa. Sistema del Dr. Edward Bach. Sesiones en Narón y online.",
-  "url": "https://www.luisacorralcoach.com/flores-de-bach/para-oposiciones-y-examenes",
-  "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-  "areaServed": "España",
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Consulta de valoración",
-      "description": "Consulta inicial gratuita para conocer el caso y orientar, por videollamada, llamada, WhatsApp o email",
-      "price": "0",
-      "priceCurrency": "EUR"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SpeakableSpecification","cssSelector":["h1","[data-speakable]"]}
-</script>
     <link rel="modulepreload" href="/js/flores-de-bach/index.js">
       <script src="/js/cookie-consent.js" defer></script>
       <link rel="stylesheet" href="/public/exit-intent.css">

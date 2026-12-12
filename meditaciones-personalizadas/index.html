@@ -69,10 +69,204 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Meditaciones Personalizadas" }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/meditaciones-personalizadas#webpage",
+      "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
+      "name": "Meditación guiada personalizada y mindfulness desde 10 €",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/meditaciones-personalizadas#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Meditación personalizada",
+      "name": "Meditación guiada personalizada online",
+      "description": "Sesiones de meditación guiada adaptadas a las necesidades de cada persona. Incluye técnicas de mindfulness, respiración y relajación para gestionar el estrés y conectar con la paz interior. Online para toda España, con opción presencial solo en Narón (Galicia).",
+      "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Sesión de iniciación a la meditación",
+          "description": "Sesión de 45 minutos. Introducción y técnicas básicas para empezar.",
+          "price": "10",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Meditación mindfulness",
+          "description": "Sesión de meditación guiada de 60 minutos por videollamada.",
+          "price": "18",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Meditación personalizada en audio",
+          "description": "Cuestionario previo, creación del audio personalizado para practicar en casa.",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pack 8 semanas de mindfulness",
+          "description": "8 sesiones semanales de 60 minutos por videollamada.",
+          "price": "120",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/meditaciones-personalizadas#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Meditaciones Personalizadas"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/meditaciones-personalizadas#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿En qué se diferencia una meditación personalizada de una guiada normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una meditación guiada estándar sirve para todo el mundo pero no está adaptada a nadie en particular. La personalizada se diseña para ti: tu situación, tu objetivo y tu forma de procesar. Por eso suele encajar mejor contigo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Para qué sirven las meditaciones personalizadas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para dedicarte momentos de calma, acompañar el estrés y el descanso, trabajar la autoestima, soltar bloqueos emocionales, conectar con tu propósito de vida y desarrollar inteligencia emocional."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito experiencia previa en meditación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Las sesiones están pensadas para principiantes y para quien ya medita y quiere profundizar. Te acompaño paso a paso, sin posturas complicadas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las sesiones son online o presenciales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las sesiones son online, por videollamada, para toda España; si te viene bien desplazarte a Narón (A Coruña), también puedes venir en persona: las sesiones presenciales son solo allí. Los audios personalizados los recibes para practicar en casa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es el mindfulness personalizado y en qué se diferencia de una app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El mindfulness personalizado es la práctica de atención plena adaptada específicamente a ti: tu situación emocional, tu objetivo, tu nivel de experiencia y el tiempo que tienes disponible. Las apps ofrecen el mismo programa para todos. Aquí el punto de partida es una sesión contigo para entender qué necesitas trabajar, y a partir de ahí diseño técnicas y audios que realmente encajan con tu vida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las meditaciones personalizadas sirven para el insomnio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No son un tratamiento para el insomnio, pero muchas personas las usan como ritual de relajación antes de dormir. La meditación para la noche combina relajación progresiva, respiración consciente y visualización, y se adapta a lo que te mantiene despierta: pensamientos en bucle, preocupaciones o tensión corporal. Si el insomnio es persistente, consúltalo con tu médico."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tiempo conviene practicar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada persona lo vive a su ritmo. Lo habitual es practicar de forma consistente durante varias semanas para que la meditación se convierta en un hábito. No se garantizan resultados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo comprar solo el audio sin hacer una sesión en directo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La meditación personalizada en audio (25€) requiere solo rellenar un cuestionario previo, sin necesidad de sesión por videollamada; recibes tu audio por WhatsApp o email en pocos días."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El audio personalizado caduca o puedo escucharlo siempre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El audio es tuyo para siempre. Puedes escucharlo las veces que quieras, en cualquier momento, sin límite ni caducidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre la sesión de iniciación (10€) y la meditación mindfulness (18€)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La sesión de iniciación (45 min) introduce técnicas básicas para quien empieza; la meditación mindfulness (60 min) es una sesión guiada completa ya orientada a tu objetivo concreto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El pack de 8 semanas (120€) incluye seguimiento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Son 8 sesiones semanales de 60 minutos por Google Meet, con continuidad y ajuste progresivo según tu evolución durante las 8 semanas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo pedir una meditación para un objetivo muy específico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El cuestionario previo recoge tu objetivo exacto (chakras, duelo, propósito, guía espiritual u otro), y la meditación —en audio o en sesión— se diseña específicamente para eso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo recibo el audio, por email o por app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se entrega en formato descargable directamente por WhatsApp o email, listo para guardar en tu móvil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo reservo mi sesión o pido mi audio personalizado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escribe por WhatsApp al +34 616 054 001 contándole brevemente tu objetivo (rutina de noche, calma, estrés u otro) y te indica el siguiente paso."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/meditaciones-personalizadas#faq"
+    }
   ]
 }
 </script>
@@ -80,104 +274,6 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <meta name="twitter:title" content="Meditación guiada personalizada y mindfulness desde 10 €">
 <meta name="twitter:description" content="Meditación guiada personalizada y mindfulness personalizado online: sesiones desde 10 € y audio creado para ti por 25 €. Sin experiencia previa.">
 <meta name="keywords" content="meditación guiada personalizada, meditaciones personalizadas online, mindfulness personalizado, meditación para dormir, meditación para la calma, meditación para estrés, meditación guiada online España, meditación guiada para trabajar cuerpo y mente, meditación de armonización guiada, meditación guiada para chakras, meditación guiada para conectar con tu guía espiritual, ho'oponopono meditación, meditación guiada por la mañana, meditación guiada claridad mental, coaching mindfulness, meditación holística">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type":"Question","name":"¿En qué se diferencia una meditación personalizada de una guiada normal?","acceptedAnswer":{"@type":"Answer","text":"Una meditación guiada estándar sirve para todo el mundo pero no está adaptada a nadie en particular. La personalizada se diseña para ti: tu situación, tu objetivo y tu forma de procesar. Por eso suele encajar mejor contigo."}},
-    {"@type":"Question","name":"¿Para qué sirven las meditaciones personalizadas?","acceptedAnswer":{"@type":"Answer","text":"Para dedicarte momentos de calma, acompañar el estrés y el descanso, trabajar la autoestima, soltar bloqueos emocionales, conectar con tu propósito de vida y desarrollar inteligencia emocional."}},
-    {"@type":"Question","name":"¿Necesito experiencia previa en meditación?","acceptedAnswer":{"@type":"Answer","text":"No. Las sesiones están pensadas para principiantes y para quien ya medita y quiere profundizar. Te acompaño paso a paso, sin posturas complicadas."}},
-    {"@type":"Question","name":"¿Las sesiones son online o presenciales?","acceptedAnswer":{"@type":"Answer","text":"Las sesiones son online, por videollamada, para toda España; si te viene bien desplazarte a Narón (A Coruña), también puedes venir en persona: las sesiones presenciales son solo allí. Los audios personalizados los recibes para practicar en casa."}},
-    {"@type":"Question","name":"¿Qué es el mindfulness personalizado y en qué se diferencia de una app?","acceptedAnswer":{"@type":"Answer","text":"El mindfulness personalizado es la práctica de atención plena adaptada específicamente a ti: tu situación emocional, tu objetivo, tu nivel de experiencia y el tiempo que tienes disponible. Las apps ofrecen el mismo programa para todos. Aquí el punto de partida es una sesión contigo para entender qué necesitas trabajar, y a partir de ahí diseño técnicas y audios que realmente encajan con tu vida."}},
-    {"@type":"Question","name":"¿Las meditaciones personalizadas sirven para el insomnio?","acceptedAnswer":{"@type":"Answer","text":"No son un tratamiento para el insomnio, pero muchas personas las usan como ritual de relajación antes de dormir. La meditación para la noche combina relajación progresiva, respiración consciente y visualización, y se adapta a lo que te mantiene despierta: pensamientos en bucle, preocupaciones o tensión corporal. Si el insomnio es persistente, consúltalo con tu médico."}},
-    {"@type":"Question","name":"¿Cuánto tiempo conviene practicar?","acceptedAnswer":{"@type":"Answer","text":"Cada persona lo vive a su ritmo. Lo habitual es practicar de forma consistente durante varias semanas para que la meditación se convierta en un hábito. No se garantizan resultados."}},
-    {"@type":"Question","name":"¿Puedo comprar solo el audio sin hacer una sesión en directo?","acceptedAnswer":{"@type":"Answer","text":"Sí. La meditación personalizada en audio (25€) requiere solo rellenar un cuestionario previo, sin necesidad de sesión por videollamada; recibes tu audio por WhatsApp o email en pocos días."}},
-    {"@type":"Question","name":"¿El audio personalizado caduca o puedo escucharlo siempre?","acceptedAnswer":{"@type":"Answer","text":"El audio es tuyo para siempre. Puedes escucharlo las veces que quieras, en cualquier momento, sin límite ni caducidad."}},
-    {"@type":"Question","name":"¿Qué diferencia hay entre la sesión de iniciación (10€) y la meditación mindfulness (18€)?","acceptedAnswer":{"@type":"Answer","text":"La sesión de iniciación (45 min) introduce técnicas básicas para quien empieza; la meditación mindfulness (60 min) es una sesión guiada completa ya orientada a tu objetivo concreto."}},
-    {"@type":"Question","name":"¿El pack de 8 semanas (120€) incluye seguimiento?","acceptedAnswer":{"@type":"Answer","text":"Sí. Son 8 sesiones semanales de 60 minutos por Google Meet, con continuidad y ajuste progresivo según tu evolución durante las 8 semanas."}},
-    {"@type":"Question","name":"¿Puedo pedir una meditación para un objetivo muy específico?","acceptedAnswer":{"@type":"Answer","text":"Sí. El cuestionario previo recoge tu objetivo exacto (chakras, duelo, propósito, guía espiritual u otro), y la meditación —en audio o en sesión— se diseña específicamente para eso."}},
-    {"@type":"Question","name":"¿Cómo recibo el audio, por email o por app?","acceptedAnswer":{"@type":"Answer","text":"Se entrega en formato descargable directamente por WhatsApp o email, listo para guardar en tu móvil."}},
-    {"@type":"Question","name":"¿Cómo reservo mi sesión o pido mi audio personalizado?","acceptedAnswer":{"@type":"Answer","text":"Escribe por WhatsApp al +34 616 054 001 contándole brevemente tu objetivo (rutina de noche, calma, estrés u otro) y te indica el siguiente paso."}}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service", "serviceType": "Meditación personalizada",
-      "name": "Meditaciones Personalizadas",
-      "description": "Sesiones de meditación guiada adaptadas a las necesidades de cada persona. Incluye técnicas de mindfulness, respiración y relajación para gestionar el estrés y conectar con la paz interior. Online para toda España, con opción presencial solo en Narón (Galicia).",
-      "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
-      "provider": { "@type": ["LocalBusiness", "Organization"], "@id": "https://www.luisacorralcoach.com/#business", "name": "Luisa Corral Coach", "telephone": "+34616054001", "email": "luisacorralcoach@gmail.com", "address": { "@type": "PostalAddress", "addressLocality": "Narón", "addressRegion": "A Coruña", "postalCode": "15570", "addressCountry": "ES" }, "url": "https://www.luisacorralcoach.com/" },
-      "areaServed": "España",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Sesión de iniciación a la meditación",
-          "description": "Sesión de 45 minutos. Introducción y técnicas básicas para empezar.",
-          "price": "10",
-          "priceCurrency": "EUR", "availability": "https://schema.org/InStock" },
-        {
-          "@type": "Offer",
-          "name": "Meditación mindfulness",
-          "description": "Sesión de meditación guiada de 60 minutos por videollamada.",
-          "price": "18",
-          "priceCurrency": "EUR", "availability": "https://schema.org/InStock" },
-        {
-          "@type": "Offer",
-          "name": "Meditación personalizada en audio",
-          "description": "Cuestionario previo, creación del audio personalizado para practicar en casa.",
-          "price": "25",
-          "priceCurrency": "EUR", "availability": "https://schema.org/InStock" },
-        {
-          "@type": "Offer",
-          "name": "Pack 8 semanas de mindfulness",
-          "description": "8 sesiones semanales de 60 minutos por videollamada.",
-          "price": "120",
-          "priceCurrency": "EUR", "availability": "https://schema.org/InStock" }
-      ]
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "Cómo obtener tu meditación personalizada con Luisa Corral",
-  "description": "Proceso para recibir una meditación guiada personalizada online con Luisa Corral, coach holística en Narón y toda España.",
-  "totalTime": "PT2D",
-  "step": [
-    {
-      "@type": "HowToStep",
-      "position": 1,
-      "name": "Contacta con Luisa",
-      "text": "Escríbele por WhatsApp o rellena el formulario de contacto. Cuéntale brevemente qué quieres trabajar: descanso, estrés, propósito u otro objetivo emocional."
-    },
-    {
-      "@type": "HowToStep",
-      "position": 2,
-      "name": "Rellena el cuestionario previo",
-      "text": "Luisa te envía un cuestionario para conocer tu situación emocional, tus objetivos y tus preferencias de meditación. Con esa información diseña tu audio personalizado."
-    },
-    {
-      "@type": "HowToStep",
-      "position": 3,
-      "name": "Recibe tu meditación personalizada",
-      "text": "Luisa graba el audio de meditación guiada específico para ti y te lo envía. También puedes optar por una sesión en directo por videollamada de 45 o 60 minutos."
-    },
-    {
-      "@type": "HowToStep",
-      "position": 4,
-      "name": "Practica cuando y donde necesites",
-      "text": "El audio es tuyo para siempre. Puedes escucharlo las veces que quieras, en cualquier momento del día, sin necesidad de programar nuevas sesiones."
-    }
-  ]
-}
-</script>
     <link rel="modulepreload" href="/js/meditaciones-personalizadas/index.js">
       <script src="/js/cookie-consent.js" defer></script>
       <link rel="stylesheet" href="/public/exit-intent.css">

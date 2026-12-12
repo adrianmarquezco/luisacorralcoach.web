@@ -74,25 +74,33 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Reiki Delfín", "item": "https://www.luisacorralcoach.com/reiki-delfin" },
-    { "@type": "ListItem", "position": 3, "name": "Reiki Delfín para Mascotas" }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Service", "serviceType": "Sesión de Reiki Delfín a distancia",
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin/para-mascotas#webpage",
+      "url": "https://www.luisacorralcoach.com/reiki-delfin/para-mascotas",
+      "name": "Reiki para mascotas a distancia: sesión 30 € | Luisa Corral",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/reiki-delfin/para-mascotas#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Sesión de Reiki Delfín a distancia",
       "name": "Reiki Delfín para Mascotas",
       "description": "Sesión de Reiki Delfín a distancia adaptada a animales, como un momento de calma en situaciones de miedo, cambios o vejez de perros y gatos, siempre junto a la atención veterinaria. Sesiones online para toda España.",
       "url": "https://www.luisacorralcoach.com/reiki-delfin/para-mascotas",
-      "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-      "areaServed": "España",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
       "offers": [
         {
           "@type": "Offer",
@@ -115,32 +123,111 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           "price": "25",
           "priceCurrency": "EUR"
         }
-      ]
+      ],
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin/para-mascotas#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reiki Delfín",
+          "item": "https://www.luisacorralcoach.com/reiki-delfin"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Reiki Delfín para Mascotas"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin/para-mascotas#breadcrumb"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "¿Cómo funciona el Reiki Delfín para mascotas si no está presente el animal?", "acceptedAnswer": {"@type": "Answer", "text": "Desde la perspectiva del Reiki, la energía no depende de la distancia física. Me conecto con tu mascota a través de una foto y su nombre y hago la armonización en el horario acordado. Tu mascota puede estar en casa, tranquila, mientras tanto."}},
-        {"@type": "Question", "name": "¿En qué momentos se suele pedir una sesión para una mascota?", "acceptedAnswer": {"@type": "Answer", "text": "Sobre todo cuando hay miedo a ruidos (petardos, tormentas), cambios en casa, separaciones, vejez o cuando el animal está delicado, como un rato de calma y cuidado. Acompaña, pero no sustituye, la atención veterinaria."}},
-        {"@type": "Question", "name": "¿Cuánto cuesta una sesión de Reiki Delfín para mascotas?", "acceptedAnswer": {"@type": "Answer", "text": "La sesión de Reiki Delfín (60 min) cuesta 30€. También hay dos modalidades guiadas de 60 min a 25€ cada una. Todas se coordinan por WhatsApp y se realizan a distancia."}},
-        {"@type": "Question", "name": "¿El Reiki Delfín sustituye al veterinario o a un etólogo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Si tu mascota tiene un problema de salud o de conducta, debe valorarla un veterinario o un especialista en conducta animal; el Reiki puede acompañar ese proceso, nunca sustituirlo."}},
-        {"@type": "Question", "name": "¿Cuántas sesiones necesita mi mascota?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de cada caso. Ante un miedo puntual, como las tormentas, muchas personas piden una sesión antes del episodio; en la vejez o en etapas delicadas, algunas prefieren repetir de vez en cuando. Lo valoramos juntas."}},
-        {"@type": "Question", "name": "¿Qué información necesito para hacer la sesión a mi mascota?", "acceptedAnswer": {"@type": "Answer", "text": "El nombre de tu mascota, una foto reciente y una breve descripción de lo que está viviendo (miedo, edad, cambios en casa). Con eso es suficiente para la sesión a distancia."}},
-        {"@type": "Question", "name": "¿Se puede hacer con perros, gatos u otros animales?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. La sesión se adapta a cualquier animal doméstico: perros, gatos, conejos, aves u otras mascotas. El proceso a distancia es el mismo sea cual sea la especie."}},
-        {"@type": "Question", "name": "¿Hay algún riesgo para mi mascota?", "acceptedAnswer": {"@type": "Answer", "text": "Es una práctica suave y a distancia, sin contacto con el animal. Si tu mascota tiene un problema de salud o de conducta, lo primero es siempre el veterinario."}},
-        {"@type": "Question", "name": "¿Cómo reservo una sesión de Reiki Delfín para mi mascota?", "acceptedAnswer": {"@type": "Answer", "text": "Escribe por WhatsApp al +34 616 054 001 contando qué está viviendo tu mascota y te indicaré el horario y la modalidad que mejor encaje."}}
-      ]
+        {
+          "@type": "Question",
+          "name": "¿Cómo funciona el Reiki Delfín para mascotas si no está presente el animal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Desde la perspectiva del Reiki, la energía no depende de la distancia física. Me conecto con tu mascota a través de una foto y su nombre y hago la armonización en el horario acordado. Tu mascota puede estar en casa, tranquila, mientras tanto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué momentos se suele pedir una sesión para una mascota?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sobre todo cuando hay miedo a ruidos (petardos, tormentas), cambios en casa, separaciones, vejez o cuando el animal está delicado, como un rato de calma y cuidado. Acompaña, pero no sustituye, la atención veterinaria."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta una sesión de Reiki Delfín para mascotas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La sesión de Reiki Delfín (60 min) cuesta 30€. También hay dos modalidades guiadas de 60 min a 25€ cada una. Todas se coordinan por WhatsApp y se realizan a distancia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El Reiki Delfín sustituye al veterinario o a un etólogo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Si tu mascota tiene un problema de salud o de conducta, debe valorarla un veterinario o un especialista en conducta animal; el Reiki puede acompañar ese proceso, nunca sustituirlo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántas sesiones necesita mi mascota?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende de cada caso. Ante un miedo puntual, como las tormentas, muchas personas piden una sesión antes del episodio; en la vejez o en etapas delicadas, algunas prefieren repetir de vez en cuando. Lo valoramos juntas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué información necesito para hacer la sesión a mi mascota?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El nombre de tu mascota, una foto reciente y una breve descripción de lo que está viviendo (miedo, edad, cambios en casa). Con eso es suficiente para la sesión a distancia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede hacer con perros, gatos u otros animales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La sesión se adapta a cualquier animal doméstico: perros, gatos, conejos, aves u otras mascotas. El proceso a distancia es el mismo sea cual sea la especie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay algún riesgo para mi mascota?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una práctica suave y a distancia, sin contacto con el animal. Si tu mascota tiene un problema de salud o de conducta, lo primero es siempre el veterinario."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo reservo una sesión de Reiki Delfín para mi mascota?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escribe por WhatsApp al +34 616 054 001 contando qué está viviendo tu mascota y te indicaré el horario y la modalidad que mejor encaje."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin/para-mascotas#faq"
     }
-  
-    
   ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SpeakableSpecification",
-  "cssSelector": ["#respuesta-que-es", "#respuesta-senales", "#respuesta-precio"]
 }
 </script>
     <link rel="modulepreload" href="/js/reiki-delfin/index.js">

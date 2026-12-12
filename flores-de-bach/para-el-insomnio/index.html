@@ -71,56 +71,141 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Flores de Bach", "item": "https://www.luisacorralcoach.com/flores-de-bach" },
-    { "@type": "ListItem", "position": 3, "name": "Flores de Bach para el Insomnio" }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-insomnio#webpage",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/para-el-insomnio",
+      "name": "Flores de Bach para dormir: qué pueden y qué no hacer",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-insomnio#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Terapia con Flores de Bach",
+      "name": "Flores de Bach e insomnio: acompañamiento emocional complementario",
+      "description": "Fórmula personalizada de Flores de Bach para acompañar la parte emocional del descanso: pensamientos repetitivos, preocupación y tensión. Sistema del Dr. Edward Bach. Sesiones en Narón y online.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/para-el-insomnio",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Consulta de valoración",
+        "description": "Consulta inicial gratuita para conocer el caso y orientar, por videollamada, llamada, WhatsApp o email",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-insomnio#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Flores de Bach",
+          "item": "https://www.luisacorralcoach.com/flores-de-bach"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Flores de Bach para el Insomnio"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-insomnio#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Sirven las flores de Bach para el insomnio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No son un tratamiento para el insomnio ni inducen el sueño. Son un acompañamiento emocional: en el sistema de Bach, White Chestnut se asocia a los pensamientos repetitivos, Agrimony a la inquietud que se disimula bajo una apariencia tranquila y Rock Rose al sobresalto. La fórmula se adapta a cómo lo vive cada persona."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué flores de Bach se usan más cuando cuesta descansar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el sistema de Bach, White Chestnut se asocia a la mente que da vueltas sin parar, Agrimony a la inquietud que se disimula durante el día y aparece de noche, Impatiens a la impaciencia, Rock Rose al sobresalto y Vervain al exceso de activación. No actúan sobre el sueño: se eligen según tu estado emocional."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las flores de Bach sustituyen a los somníferos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Si tomas somníferos u otra medicación, no la dejes ni la cambies sin consultarlo antes con tu médico. Las flores de Bach acompañan la parte emocional del descanso; no inducen el sueño."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura un proceso con flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), aunque cada proceso es distinto. No se garantizan resultados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo tomar flores de Bach si ya tomo melatonina o un inductor del sueño?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, como apoyo complementario. Si tomas medicación, estás embarazada o es para un menor, pídele antes consejo a tu médico o pediatra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo es una sesión de flores de Bach centrada en el descanso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Se realiza por videollamada, llamada, WhatsApp o email y se centra en entender qué sientes justo antes de dormir: pensamientos repetitivos, preocupación, tensión o despertares. Con esa información preparo una fórmula con las esencias que encajan contigo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta la terapia de flores de Bach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La primera consulta de valoración es gratuita. El precio del proceso se concreta en esa consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre el Rescue Remedy y una fórmula personalizada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El Rescue Remedy se usa en un momento puntual de nervios, como la noche antes de un viaje o un evento importante. La fórmula personalizada se ajusta a tu situación emocional de fondo y se revisa cada pocas semanas."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-insomnio#faq"
+    }
   ]
 }
 </script>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Flores de Bach para dormir: qué pueden y qué no hacer">
 <meta name="twitter:description" content="Las Flores de Bach no tratan el insomnio: son un acompañamiento emocional complementario. Luisa Corral, Narón y online.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "¿Sirven las flores de Bach para el insomnio?", "acceptedAnswer": {"@type": "Answer", "text": "No son un tratamiento para el insomnio ni inducen el sueño. Son un acompañamiento emocional: en el sistema de Bach, White Chestnut se asocia a los pensamientos repetitivos, Agrimony a la inquietud que se disimula bajo una apariencia tranquila y Rock Rose al sobresalto. La fórmula se adapta a cómo lo vive cada persona."}},
-    {"@type": "Question", "name": "¿Qué flores de Bach se usan más cuando cuesta descansar?", "acceptedAnswer": {"@type": "Answer", "text": "En el sistema de Bach, White Chestnut se asocia a la mente que da vueltas sin parar, Agrimony a la inquietud que se disimula durante el día y aparece de noche, Impatiens a la impaciencia, Rock Rose al sobresalto y Vervain al exceso de activación. No actúan sobre el sueño: se eligen según tu estado emocional."}},
-    {"@type": "Question", "name": "¿Las flores de Bach sustituyen a los somníferos?", "acceptedAnswer": {"@type": "Answer", "text": "No. Si tomas somníferos u otra medicación, no la dejes ni la cambies sin consultarlo antes con tu médico. Las flores de Bach acompañan la parte emocional del descanso; no inducen el sueño."}},
-    {"@type": "Question", "name": "¿Cuánto dura un proceso con flores de Bach?", "acceptedAnswer": {"@type": "Answer", "text": "Lo habitual es una primera consulta y tres revisiones de seguimiento, una cada 3-4 semanas (unos 2-3 meses en total), aunque cada proceso es distinto. No se garantizan resultados."}},
-    {"@type": "Question", "name": "¿Puedo tomar flores de Bach si ya tomo melatonina o un inductor del sueño?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, como apoyo complementario. Si tomas medicación, estás embarazada o es para un menor, pídele antes consejo a tu médico o pediatra."}},
-    {"@type": "Question", "name": "¿Cómo es una sesión de flores de Bach centrada en el descanso?", "acceptedAnswer": {"@type": "Answer", "text": "Se realiza por videollamada, llamada, WhatsApp o email y se centra en entender qué sientes justo antes de dormir: pensamientos repetitivos, preocupación, tensión o despertares. Con esa información preparo una fórmula con las esencias que encajan contigo."}},
-    {"@type": "Question", "name": "¿Cuánto cuesta la terapia de flores de Bach?", "acceptedAnswer": {"@type": "Answer", "text": "La primera consulta de valoración es gratuita. El precio del proceso se concreta en esa consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."}},
-    {"@type": "Question", "name": "¿Qué diferencia hay entre el Rescue Remedy y una fórmula personalizada?", "acceptedAnswer": {"@type": "Answer", "text": "El Rescue Remedy se usa en un momento puntual de nervios, como la noche antes de un viaje o un evento importante. La fórmula personalizada se ajusta a tu situación emocional de fondo y se revisa cada pocas semanas."}}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service", "serviceType": "Terapia con Flores de Bach",
-  "name": "Flores de Bach e insomnio: acompañamiento emocional complementario",
-  "description": "Fórmula personalizada de Flores de Bach para acompañar la parte emocional del descanso: pensamientos repetitivos, preocupación y tensión. Sistema del Dr. Edward Bach. Sesiones en Narón y online.",
-  "url": "https://www.luisacorralcoach.com/flores-de-bach/para-el-insomnio",
-  "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-  "areaServed": "España",
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Consulta de valoración",
-      "description": "Consulta inicial gratuita para conocer el caso y orientar, por videollamada, llamada, WhatsApp o email",
-      "price": "0",
-      "priceCurrency": "EUR"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SpeakableSpecification","cssSelector":["h1","[data-speakable]"]}
-</script>
     <link rel="modulepreload" href="/js/flores-de-bach/index.js">
       <script src="/js/cookie-consent.js" defer></script>
       <link rel="stylesheet" href="/public/exit-intent.css">

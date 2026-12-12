@@ -74,24 +74,78 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "CollectionPage",
+      "@id": "https://www.luisacorralcoach.com/blog#webpage",
+      "url": "https://www.luisacorralcoach.com/blog",
+      "name": "Blog Bienestar Holístico | Luisa Corral",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/blog#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.luisacorralcoach.com/blog#blog"
+      }
+    },
+    {
       "@type": "Blog",
       "name": "Blog de Bienestar Holístico - Luisa Corral",
       "description": "Artículos sobre coaching holístico, Flores de Bach y crecimiento personal por Luisa Corral en Narón (Ferrolterra) y online.",
       "author": {
         "@type": "Person",
+        "@id": "https://www.luisacorralcoach.com/sobre-mi#person",
         "name": "Luisa Corral",
         "url": "https://www.luisacorralcoach.com/sobre-mi"
       },
       "publisher": {
-        "@type": "Organization",
-        "name": "Luisa Corral Coach",
-        "url": "https://www.luisacorralcoach.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.luisacorralcoach.com/assets/uploads/b3f76780-ddae-46b6-b492-f8eaf4baab97/7cec306b-129e-4df9-bd7e-4bd3b2f7e77d.webp"
-        }
+        "@id": "https://www.luisacorralcoach.com/#business"
       },
-      "url": "https://www.luisacorralcoach.com/blog"
+      "url": "https://www.luisacorralcoach.com/blog",
+      "@id": "https://www.luisacorralcoach.com/blog#blog",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "blogPost": [
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/coach-holistico-o-psicologo#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/como-encontrar-paz-mental#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/como-es-meditacion-guiada-reiki-delfin#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/encontrar-proposito-vida-40#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/flores-de-bach-para-la-ansiedad#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/flores-de-bach-precio#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/que-es-coach-holistico#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/que-es-coaching-angelical#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/que-es-la-terapia-holistica#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/que-son-las-flores-de-bach#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/reiki-delfin-sanacion-energia-delfines#blogposting"
+        },
+        {
+          "@id": "https://www.luisacorralcoach.com/blog/tecnicas-mindfulness-reducir-estres#blogposting"
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -108,7 +162,8 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           "name": "Blog",
           "item": "https://www.luisacorralcoach.com/blog"
         }
-      ]
+      ],
+      "@id": "https://www.luisacorralcoach.com/blog#breadcrumb"
     }
   ]
 }

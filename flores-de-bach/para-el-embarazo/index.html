@@ -71,56 +71,141 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Flores de Bach", "item": "https://www.luisacorralcoach.com/flores-de-bach" },
-    { "@type": "ListItem", "position": 3, "name": "Flores de Bach Durante el Embarazo" }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-embarazo#webpage",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/para-el-embarazo",
+      "name": "Flores de Bach en el embarazo: qué debes saber | L. Corral",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-embarazo#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Terapia con Flores de Bach",
+      "name": "Flores de Bach en el embarazo: acompañamiento emocional complementario",
+      "description": "Fórmula personalizada de Flores de Bach durante el embarazo: miedo al parto, preocupaciones e inseguridades emocionales. Sistema del Dr. Edward Bach. Sesiones en Narón y online.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach/para-el-embarazo",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": {
+        "@type": "Offer",
+        "name": "Consulta de valoración",
+        "description": "Consulta inicial gratuita para conocer el caso y orientar, por videollamada, llamada, WhatsApp o email",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-embarazo#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Flores de Bach",
+          "item": "https://www.luisacorralcoach.com/flores-de-bach"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Flores de Bach Durante el Embarazo"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-embarazo#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué debo tener en cuenta si estoy embarazada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Antes de empezar, consúltalo con tu ginecólogo o matrona. Las Flores de Bach son un acompañamiento emocional complementario, que no sustituye la atención médica ni psicológica. Las mujeres embarazadas suelen consultarme por miedos, inseguridades y preocupaciones propias de esta etapa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué flores de Bach se usan más durante el embarazo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el sistema de Bach, Mimulus se asocia al miedo concreto, como el miedo al parto o a que algo salga mal; Aspen, a la inquietud sin causa concreta; Walnut, a los grandes cambios vitales; Red Chestnut, a la preocupación excesiva por los demás, como el bebé, y Elm, a sentirse desbordada por las responsabilidades."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las flores de Bach pueden afectar al bebé?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una pregunta que debe responder tu ginecólogo o matrona, así que coméntaselo antes de empezar. Si el preparado lleva alcohol como conservante, existe la opción de una base sin alcohol."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo tomar flores de Bach si tengo un embarazo de riesgo o estoy medicada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo si tu ginecólogo te da el visto bueno. Es un apoyo complementario, nunca un sustituto de la atención sanitaria."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo es una sesión de flores de Bach durante el embarazo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una conversación por videollamada, llamada, WhatsApp o email centrada en cómo te sientes: tus miedos, tus preocupaciones y los cambios emocionales de esta etapa. A partir de ahí preparo una fórmula personalizada con las esencias que encajan contigo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta la terapia de flores de Bach para embarazadas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La primera consulta de valoración es gratuita. El precio del proceso se concreta en esa consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo seguir con flores de Bach después del parto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, si tu médico o matrona no indican lo contrario. Algunas mujeres continúan en el posparto como acompañamiento emocional en los cambios de la nueva maternidad; la fórmula se ajusta en las revisiones a la nueva etapa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las flores de Bach sustituyen el control ginecológico del embarazo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Son un acompañamiento emocional complementario, nunca un sustituto del seguimiento médico y ginecológico del embarazo, que siempre debe mantenerse con normalidad."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/flores-de-bach/para-el-embarazo#faq"
+    }
   ]
 }
 </script>
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Flores de Bach en el embarazo: qué debes saber">
 <meta name="twitter:description" content="Flores de Bach en el embarazo: acompañamiento emocional complementario, siempre con el visto bueno de tu ginecólogo o matrona. Luisa Corral, Narón y online.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "¿Qué debo tener en cuenta si estoy embarazada?", "acceptedAnswer": {"@type": "Answer", "text": "Antes de empezar, consúltalo con tu ginecólogo o matrona. Las Flores de Bach son un acompañamiento emocional complementario, que no sustituye la atención médica ni psicológica. Las mujeres embarazadas suelen consultarme por miedos, inseguridades y preocupaciones propias de esta etapa."}},
-    {"@type": "Question", "name": "¿Qué flores de Bach se usan más durante el embarazo?", "acceptedAnswer": {"@type": "Answer", "text": "En el sistema de Bach, Mimulus se asocia al miedo concreto, como el miedo al parto o a que algo salga mal; Aspen, a la inquietud sin causa concreta; Walnut, a los grandes cambios vitales; Red Chestnut, a la preocupación excesiva por los demás, como el bebé, y Elm, a sentirse desbordada por las responsabilidades."}},
-    {"@type": "Question", "name": "¿Las flores de Bach pueden afectar al bebé?", "acceptedAnswer": {"@type": "Answer", "text": "Es una pregunta que debe responder tu ginecólogo o matrona, así que coméntaselo antes de empezar. Si el preparado lleva alcohol como conservante, existe la opción de una base sin alcohol."}},
-    {"@type": "Question", "name": "¿Puedo tomar flores de Bach si tengo un embarazo de riesgo o estoy medicada?", "acceptedAnswer": {"@type": "Answer", "text": "Solo si tu ginecólogo te da el visto bueno. Es un apoyo complementario, nunca un sustituto de la atención sanitaria."}},
-    {"@type": "Question", "name": "¿Cómo es una sesión de flores de Bach durante el embarazo?", "acceptedAnswer": {"@type": "Answer", "text": "Es una conversación por videollamada, llamada, WhatsApp o email centrada en cómo te sientes: tus miedos, tus preocupaciones y los cambios emocionales de esta etapa. A partir de ahí preparo una fórmula personalizada con las esencias que encajan contigo."}},
-    {"@type": "Question", "name": "¿Cuánto cuesta la terapia de flores de Bach para embarazadas?", "acceptedAnswer": {"@type": "Answer", "text": "La primera consulta de valoración es gratuita. El precio del proceso se concreta en esa consulta, según si necesitas terapia floral, coaching o ambos enfoques combinados."}},
-    {"@type": "Question", "name": "¿Puedo seguir con flores de Bach después del parto?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, si tu médico o matrona no indican lo contrario. Algunas mujeres continúan en el posparto como acompañamiento emocional en los cambios de la nueva maternidad; la fórmula se ajusta en las revisiones a la nueva etapa."}},
-    {"@type": "Question", "name": "¿Las flores de Bach sustituyen el control ginecológico del embarazo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Son un acompañamiento emocional complementario, nunca un sustituto del seguimiento médico y ginecológico del embarazo, que siempre debe mantenerse con normalidad."}}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service", "serviceType": "Terapia con Flores de Bach",
-  "name": "Flores de Bach en el embarazo: acompañamiento emocional complementario",
-  "description": "Fórmula personalizada de Flores de Bach durante el embarazo: miedo al parto, preocupaciones e inseguridades emocionales. Sistema del Dr. Edward Bach. Sesiones en Narón y online.",
-  "url": "https://www.luisacorralcoach.com/flores-de-bach/para-el-embarazo",
-  "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-  "areaServed": "España",
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Consulta de valoración",
-      "description": "Consulta inicial gratuita para conocer el caso y orientar, por videollamada, llamada, WhatsApp o email",
-      "price": "0",
-      "priceCurrency": "EUR"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SpeakableSpecification","cssSelector":["h1","[data-speakable]"]}
-</script>
     <link rel="modulepreload" href="/js/flores-de-bach/index.js">
       <script src="/js/cookie-consent.js" defer></script>
       <link rel="stylesheet" href="/public/exit-intent.css">

@@ -73,33 +73,6 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Inicio",
-      "item": "https://www.luisacorralcoach.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Lectura de oráculo",
-      "item": "https://www.luisacorralcoach.com/lectura-de-oraculo"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Trayectoria profesional",
-      "item": "https://www.luisacorralcoach.com/lectura-de-oraculo/trayectoria-profesional"
-    }
-  ],
-  "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/trayectoria-profesional#breadcrumb"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
@@ -113,6 +86,9 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       },
       "mainEntity": {
         "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/trayectoria-profesional#service"
+      },
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
       }
     },
     {
@@ -144,6 +120,30 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       }
     },
     {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Lectura de oráculo",
+          "item": "https://www.luisacorralcoach.com/lectura-de-oraculo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Trayectoria profesional",
+          "item": "https://www.luisacorralcoach.com/lectura-de-oraculo/trayectoria-profesional"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/trayectoria-profesional#breadcrumb"
+    },
+    {
       "@type": "FAQPage",
       "mainEntity": [
         {
@@ -170,7 +170,8 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
             "text": "Cuesta 15 € y la recibes en imágenes y audios por WhatsApp en 24-48 h."
           }
         }
-      ]
+      ],
+      "@id": "https://www.luisacorralcoach.com/lectura-de-oraculo/trayectoria-profesional#faq"
     }
   ]
 }
