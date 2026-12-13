@@ -70,292 +70,194 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <meta name="twitter:description" content="Coaching holístico y angelical, Flores de Bach y Reiki Delfín por videollamada para Zaragoza, Huesca, Teruel y los pueblos de Aragón.">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "WebPage",
-   "@id": "https://www.luisacorralcoach.com/en-aragon#webpage",
-   "url": "https://www.luisacorralcoach.com/en-aragon",
-   "name": "Coach holística online para Aragón | Luisa Corral",
-   "description": "Coaching holístico y angelical, Flores de Bach y Reiki Delfín por videollamada para Zaragoza, Huesca, Teruel y los pueblos de Aragón.",
-   "inLanguage": "es-ES",
-   "about": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "breadcrumb": {
-    "@id": "https://www.luisacorralcoach.com/en-aragon#breadcrumb"
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "@id": "https://www.luisacorralcoach.com/en-aragon#breadcrumb",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://www.luisacorralcoach.com/"
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/en-aragon#webpage",
+      "url": "https://www.luisacorralcoach.com/en-aragon",
+      "name": "Coach holística online para Aragón | Luisa Corral",
+      "description": "Coaching holístico y angelical, Flores de Bach y Reiki Delfín por videollamada para Zaragoza, Huesca, Teruel y los pueblos de Aragón.",
+      "inLanguage": "es-ES",
+      "about": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/en-aragon#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      }
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Aragón",
-     "item": "https://www.luisacorralcoach.com/en-aragon"
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-aragon#servicio-angelical",
+      "name": "Coaching angelical online para Aragón",
+      "serviceType": "Coaching angelical",
+      "description": "Sesiones de coaching angelical por videollamada para conectar con la energía de los arcángeles y ganar claridad.",
+      "url": "https://www.luisacorralcoach.com/coaching-angelical",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Aragón"
+      },
+      "availableLanguage": "es"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-aragon#servicio-holistico",
+      "name": "Coaching holístico online para Aragón",
+      "serviceType": "Coaching holístico",
+      "description": "Acompañamiento 1:1 por videollamada para bloqueos emocionales, cambios y propósito vital.",
+      "url": "https://www.luisacorralcoach.com/coaching-holistico",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Aragón"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión Única de Coaching Holístico",
+        "description": "Sesión por videollamada",
+        "price": "50",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-aragon#servicio-flores",
+      "name": "Flores de Bach online para Aragón",
+      "serviceType": "Flores de Bach",
+      "description": "Consulta online de Flores de Bach y preparado personalizado enviado por correo a domicilio.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Aragón"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Consulta de valoración",
+        "description": "Consulta inicial gratuita para conocer tu caso",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-aragon#servicio-reiki",
+      "name": "Reiki Delfín a distancia online para Aragón",
+      "serviceType": "Reiki Delfín a distancia",
+      "description": "Armonización energética a distancia por videollamada, en sesiones de 60 minutos.",
+      "url": "https://www.luisacorralcoach.com/reiki-delfin",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Aragón"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión de Reiki Delfín",
+        "description": "Sesión de armonización energética de 60 minutos por videollamada",
+        "price": "30",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-aragon#servicio-meditaciones",
+      "name": "Meditación personalizada online para Aragón",
+      "serviceType": "Meditación personalizada",
+      "description": "Iniciación a la meditación, mindfulness guiado y audios de meditación hechos a medida.",
+      "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Aragón"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Meditación personalizada en audio",
+        "description": "Audio personalizado tras cuestionario previo",
+        "price": "25",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.luisacorralcoach.com/en-aragon#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Aragón",
+          "item": "https://www.luisacorralcoach.com/en-aragon"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.luisacorralcoach.com/en-aragon#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Puedo hacer la sesión si vivo en un pueblo con mala cobertura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Si la videollamada no es estable, la consulta de valoración puede hacerse por llamada o WhatsApp, y el preparado de Flores de Bach llega por correo a cualquier dirección de Aragón."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las sesiones son en castellano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Aunque en algunas zonas de Aragón se hablan el aragonés o el catalán, todas las sesiones se hacen en castellano."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significa ver siempre el mismo número, como 111 o 444?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada número angelical tiene un significado propio: el 111 suele indicar nuevos comienzos, el 222 que vas por el camino correcto, el 444 protección de tus arcángeles. Si te pasa de forma repetida, es exactamente el tipo de señal que se trabaja en una sesión de coaching angelical."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las Flores de Bach sustituyen un tratamiento médico para el pánico o la ansiedad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Son un apoyo emocional complementario. Si el pánico o la ansiedad son intensos o frecuentes, lo adecuado es consultar también con un profesional de la salud."
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-aragon#servicio-angelical",
-   "name": "Coaching angelical online para Aragón",
-   "serviceType": "Coaching angelical",
-   "description": "Sesiones de coaching angelical por videollamada para conectar con la energía de los arcángeles y ganar claridad.",
-   "url": "https://www.luisacorralcoach.com/coaching-angelical",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Aragón"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de exploración",
-     "description": "Primera sesión gratuita de 30 minutos",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Sesión de Coaching Angelical",
-     "description": "Sesión de 90 minutos por videollamada",
-     "price": "60",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 4 Sesiones de Coaching Angelical",
-     "description": "Trabajo profundo con seguimiento entre sesiones",
-     "price": "200",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-aragon#servicio-holistico",
-   "name": "Coaching holístico online para Aragón",
-   "serviceType": "Coaching holístico",
-   "description": "Acompañamiento 1:1 por videollamada para bloqueos emocionales, cambios y propósito vital.",
-   "url": "https://www.luisacorralcoach.com/coaching-holistico",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Aragón"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión Única de Coaching Holístico",
-     "description": "60-90 minutos de sesión por videollamada",
-     "price": "50",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 4 Sesiones de Coaching Holístico",
-     "description": "Proceso completo con seguimiento entre sesiones y meditación personalizada",
-     "price": "180",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 8 Sesiones de Coaching Holístico",
-     "description": "8 semanas de acompañamiento con soporte por WhatsApp y sesión extra de regalo",
-     "price": "320",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-aragon#servicio-flores",
-   "name": "Flores de Bach online para Aragón",
-   "serviceType": "Flores de Bach",
-   "description": "Consulta online de Flores de Bach y preparado personalizado enviado por correo a domicilio.",
-   "url": "https://www.luisacorralcoach.com/flores-de-bach",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Aragón"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Consulta de valoración",
-     "description": "Consulta inicial gratuita para conocer tu caso",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Preparado Personalizado de Flores de Bach",
-     "description": "Frasco elaborado con las esencias que tu caso necesite; el precio final depende de las esencias",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-aragon#servicio-reiki",
-   "name": "Reiki Delfín a distancia online para Aragón",
-   "serviceType": "Reiki Delfín a distancia",
-   "description": "Armonización energética a distancia por videollamada, en sesiones de 60 minutos.",
-   "url": "https://www.luisacorralcoach.com/reiki-delfin",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Aragón"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de Reiki Delfín",
-     "description": "Sesión de armonización energética de 60 minutos por videollamada",
-     "price": "30",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Conexión con los Delfines",
-     "description": "Sesión guiada de 60 minutos",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Armonización Guiada con Reiki Delfín",
-     "description": "Sesión guiada de 60 minutos",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-aragon#servicio-meditaciones",
-   "name": "Meditación personalizada online para Aragón",
-   "serviceType": "Meditación personalizada",
-   "description": "Iniciación a la meditación, mindfulness guiado y audios de meditación hechos a medida.",
-   "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Aragón"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de iniciación a la meditación",
-     "description": "Sesión de 45 minutos",
-     "price": "10",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Meditación mindfulness",
-     "description": "Sesión de meditación guiada de 60 minutos por videollamada",
-     "price": "18",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Meditación personalizada en audio",
-     "description": "Audio personalizado tras cuestionario previo",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 8 semanas de mindfulness",
-     "description": "8 sesiones semanales de 60 minutos por videollamada",
-     "price": "120",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "@id": "https://www.luisacorralcoach.com/en-aragon#faq",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "¿Puedo hacer la sesión si vivo en un pueblo con mala cobertura?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sí. Si la videollamada no es estable, la consulta de valoración puede hacerse por llamada o WhatsApp, y el preparado de Flores de Bach llega por correo a cualquier dirección de Aragón."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Las sesiones son en castellano?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sí. Aunque en algunas zonas de Aragón se hablan el aragonés o el catalán, todas las sesiones se hacen en castellano."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Qué significa ver siempre el mismo número, como 111 o 444?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Cada número angelical tiene un significado propio: el 111 suele indicar nuevos comienzos, el 222 que vas por el camino correcto, el 444 protección de tus arcángeles. Si te pasa de forma repetida, es exactamente el tipo de señal que se trabaja en una sesión de coaching angelical."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Las Flores de Bach sustituyen un tratamiento médico para el pánico o la ansiedad?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. Son un apoyo emocional complementario. Si el pánico o la ansiedad son intensos o frecuentes, lo adecuado es consultar también con un profesional de la salud."
-   }
-  }
- ]
+  ]
 }
 </script>
     <script src="/js/cookie-consent.js" defer></script>
@@ -611,7 +513,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
         </p>
         <div class="flex flex-wrap items-center gap-4">
           <span class="inline-flex items-center px-4 py-2 bg-[#FAF7FC] rounded-full text-[#2D1B3D] font-semibold text-sm border border-[#E5D9F2]">30€ · sesión de una hora</span>
-          <a href="/reiki-delfin" class="inline-flex items-center gap-2 text-[#9B7EBD] font-semibold hover:underline">sesiones de Reiki Delfín <i class="fa-solid fa-arrow-right text-xs"></i></a>
+          <a href="/reiki-delfin" class="inline-flex items-center gap-2 text-[#9B7EBD] font-semibold hover:underline">sesiones de reiki a distancia <i class="fa-solid fa-arrow-right text-xs"></i></a>
         </div>
       </div>
       <div class="bg-white rounded-3xl border border-[#E5D9F2] shadow-lg p-8">

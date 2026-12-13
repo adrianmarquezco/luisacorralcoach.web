@@ -73,99 +73,119 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://www.luisacorralcoach.com/sobre-mi#person",
-  "name": "Luisa Corral",
-  "jobTitle": "Coach Holística",
-  "url": "https://www.luisacorralcoach.com/sobre-mi",
-  "description": "Coach holística certificada especializada en Flores de Bach, Coaching Angelical, Reiki Delfín y meditaciones personalizadas. Trabaja online para toda España.",
-  "knowsAbout": ["Coaching Holístico", "Flores de Bach", "Reiki Delfín", "Coaching Angelical", "Mindfulness", "Meditación", "Crecimiento Personal", "Gestión Emocional", "Bienestar Holístico", "Terapias Complementarias", "Desarrollo Espiritual"],
-  "image": "https://www.luisacorralcoach.com/assets/images/luisa-corral-retrato-sobre-mi.webp",
-  "address": {
-  "@type": "PostalAddress",
-  "addressLocality": "Narón",
-  "addressRegion": "A Coruña",
-  "postalCode": "15570",
-  "addressCountry": "ES"
- },
-  "workLocation": {
-    "@type": "Place",
-    "name": "Narón, Ferrolterra, A Coruña, Galicia"
-  },
-  "email": "luisacorralcoach@gmail.com",
-  "telephone": "+34616054001",
-  "sameAs": [
-    "https://www.instagram.com/luisacorralcoach/",
-    "https://www.tiktok.com/@luisacorral_coach",
-    "https://www.google.com/maps?cid=6013598372108663446"
-  ],
-  "hasCredential": [
+  "@graph": [
     {
-      "@type": "EducationalOccupationalCredential",
-      "name": "Coach Holística Certificada",
-      "credentialCategory": "Certificación profesional"
+      "@type": "ProfilePage",
+      "name": "Sobre Mí - Luisa Corral, Coach Holística",
+      "description": "Conoce a Luisa Corral, coach holística certificada con más de 8 años de experiencia en Flores de Bach, Coaching Angelical, Reiki Delfín y meditación. Acompañamiento online para España.",
+      "url": "https://www.luisacorralcoach.com/sobre-mi",
+      "inLanguage": "es-ES",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "@id": "https://www.luisacorralcoach.com/sobre-mi#webpage",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/sobre-mi#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.luisacorralcoach.com/sobre-mi#person"
+      }
     },
     {
-      "@type": "EducationalOccupationalCredential",
-      "name": "Formación en Mindfulness",
-      "credentialCategory": "Certificación profesional"
+      "@type": "Person",
+      "@id": "https://www.luisacorralcoach.com/sobre-mi#person",
+      "name": "Luisa Corral",
+      "url": "https://www.luisacorralcoach.com/sobre-mi",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.luisacorralcoach.com/assets/images/luisa-corral-retrato-sobre-mi.webp",
+        "contentUrl": "https://www.luisacorralcoach.com/assets/images/luisa-corral-retrato-sobre-mi.webp",
+        "width": 1200,
+        "height": 1599,
+        "caption": "Luisa Corral, coach holística"
+      },
+      "jobTitle": "Coach holística",
+      "description": "Me llamo Luisa Corral y llevo más de 8 años acompañando a mujeres que sienten que algo no encaja en su vida. Trabajo desde Narón (Galicia) y online para toda España con Flores de Bach, coaching holístico, Reiki Delfín y meditaciones personalizadas.",
+      "worksFor": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "workLocation": {
+        "@type": "Place",
+        "name": "Narón, A Coruña",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Narón",
+          "addressRegion": "A Coruña",
+          "addressCountry": "ES"
+        }
+      },
+      "knowsAbout": [
+        "Coaching holístico",
+        "Flores de Bach",
+        "Mindfulness",
+        "Meditación",
+        "Coaching angelical",
+        "Reiki Delfín",
+        "Sakh Majat"
+      ],
+      "knowsLanguage": "es",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Coach holística certificada",
+          "credentialCategory": "certificación"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Formación en meditación y técnicas de mindfulness",
+          "credentialCategory": "formación"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Coach Angelical",
+          "credentialCategory": "formación"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Formación en Reiki Delfín",
+          "credentialCategory": "formación"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Certificado de formación en Sakh Majat 1",
+          "credentialCategory": "certificado",
+          "creator": {
+            "@type": "Person",
+            "name": "Ariel León"
+          },
+          "dateCreated": "2026-07-12",
+          "url": "https://www.luisacorralcoach.com/sakh-majat"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/luisacorralcoach/",
+        "https://www.tiktok.com/@luisacorral_coach"
+      ]
     },
     {
-      "@type": "EducationalOccupationalCredential",
-      "name": "Coach Angelical",
-      "credentialCategory": "Certificación profesional"
-    },
-    {
-      "@type": "EducationalOccupationalCredential",
-      "name": "Terapeuta de Reiki Delfín",
-      "credentialCategory": "Certificación profesional"
-    }
-  ],
-  "nationality": {
-    "@type": "Country",
-    "name": "España"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Inicio",
-      "item": "https://www.luisacorralcoach.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Sobre Mí",
-      "item": "https://www.luisacorralcoach.com/sobre-mi"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sobre Mí",
+          "item": "https://www.luisacorralcoach.com/sobre-mi"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/sobre-mi#breadcrumb"
     }
   ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Sobre Mí - Luisa Corral, Coach Holística",
-  "description": "Conoce a Luisa Corral, coach holística certificada con más de 8 años de experiencia en Flores de Bach, Coaching Angelical, Reiki Delfín y meditación. Acompañamiento online para España.",
-  "url": "https://www.luisacorralcoach.com/sobre-mi",
-  "inLanguage": "es-ES",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "Luisa Corral - Coach Holística",
-    "url": "https://www.luisacorralcoach.com/"
-  },
-  "about": {
-    "@type": "Person",
-    "name": "Luisa Corral",
-    "jobTitle": "Coach Holística",
-    "url": "https://www.luisacorralcoach.com/sobre-mi"
-  }
 }
 </script>
     <link rel="modulepreload" href="/js/sobre-mi/index.js">

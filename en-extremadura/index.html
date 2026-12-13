@@ -70,292 +70,196 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <meta name="twitter:description" content="Acompañamiento online en Badajoz y Cáceres, también durante el embarazo: coaching angelical, Flores de Bach sin alcohol con envío y meditación.">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "WebPage",
-   "@id": "https://www.luisacorralcoach.com/en-extremadura#webpage",
-   "url": "https://www.luisacorralcoach.com/en-extremadura",
-   "name": "Coaching y Flores de Bach online en Extremadura",
-   "description": "Acompañamiento online en Badajoz y Cáceres, también durante el embarazo: coaching angelical, Flores de Bach sin alcohol con envío y meditación.",
-   "inLanguage": "es-ES",
-   "about": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "breadcrumb": {
-    "@id": "https://www.luisacorralcoach.com/en-extremadura#breadcrumb"
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "@id": "https://www.luisacorralcoach.com/en-extremadura#breadcrumb",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://www.luisacorralcoach.com/"
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/en-extremadura#webpage",
+      "url": "https://www.luisacorralcoach.com/en-extremadura",
+      "name": "Coaching y Flores de Bach online en Extremadura",
+      "description": "Acompañamiento online en Badajoz y Cáceres, también durante el embarazo: coaching angelical, Flores de Bach sin alcohol con envío y meditación.",
+      "inLanguage": "es-ES",
+      "about": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/en-extremadura#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      }
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Extremadura",
-     "item": "https://www.luisacorralcoach.com/en-extremadura"
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-extremadura#servicio-angelical",
+      "name": "Coaching angelical online para Extremadura",
+      "serviceType": "Coaching angelical",
+      "description": "Sesiones de coaching angelical por videollamada para conectar con la energía de los arcángeles y ganar claridad.",
+      "url": "https://www.luisacorralcoach.com/coaching-angelical",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Extremadura"
+      },
+      "availableLanguage": "es"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-extremadura#servicio-holistico",
+      "name": "Coaching holístico online para Extremadura",
+      "serviceType": "Coaching holístico",
+      "description": "Acompañamiento 1:1 por videollamada para bloqueos emocionales, cambios y propósito vital.",
+      "url": "https://www.luisacorralcoach.com/coaching-holistico",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Extremadura"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión Única de Coaching Holístico",
+        "description": "60-90 minutos de sesión por videollamada",
+        "price": "50",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-extremadura#servicio-flores",
+      "name": "Flores de Bach online para Extremadura",
+      "serviceType": "Flores de Bach",
+      "description": "Consulta online de Flores de Bach y preparado personalizado enviado por correo a domicilio.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Extremadura"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Preparado Personalizado de Flores de Bach",
+        "description": "Frasco elaborado con las esencias que tu caso necesite; el precio final depende de las esencias",
+        "price": "25",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#product"
+        }
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-extremadura#servicio-reiki",
+      "name": "Reiki Delfín a distancia online para Extremadura",
+      "serviceType": "Reiki Delfín a distancia",
+      "description": "Armonización energética a distancia por videollamada, en sesiones de 60 minutos.",
+      "url": "https://www.luisacorralcoach.com/reiki-delfin",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Extremadura"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión de Reiki Delfín",
+        "description": "Sesión de armonización energética de 60 minutos por videollamada",
+        "price": "30",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-extremadura#servicio-meditaciones",
+      "name": "Meditación personalizada online para Extremadura",
+      "serviceType": "Meditación personalizada",
+      "description": "Iniciación a la meditación, mindfulness guiado y audios de meditación hechos a medida.",
+      "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Extremadura"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión de iniciación a la meditación",
+        "price": "10",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.luisacorralcoach.com/en-extremadura#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Extremadura",
+          "item": "https://www.luisacorralcoach.com/en-extremadura"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.luisacorralcoach.com/en-extremadura#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿El coaching angelical ayuda durante el embarazo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí: el arcángel Gabriel acompaña los nuevos comienzos, y ayuda a calmar miedos sobre el parto o la crianza y a conectar con una sensación de confianza en el proceso. No sustituye el seguimiento médico del embarazo. Antes de empezar, consúltalo con tu ginecólogo o matrona."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay preparados de Flores de Bach sin alcohol?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Además del brandy orgánico, el preparado puede elaborarse con glicerina vegetal como conservante, una opción pensada para niños, embarazo o lactancia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las Flores de Bach sustituyen el seguimiento médico del embarazo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Son un apoyo emocional complementario durante el embarazo; el seguimiento médico y las revisiones habituales siguen siendo imprescindibles. Antes de empezar, consúltalo con tu ginecólogo o matrona."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo recibo la fórmula de Flores de Bach si vivo en Extremadura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tras la videollamada, si pides tu preparado, Luisa compone tu fórmula y la envía por correo postal; llega en pocos días, igual si vives en Badajoz que en Cáceres."
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-extremadura#servicio-angelical",
-   "name": "Coaching angelical online para Extremadura",
-   "serviceType": "Coaching angelical",
-   "description": "Sesiones de coaching angelical por videollamada para conectar con la energía de los arcángeles y ganar claridad.",
-   "url": "https://www.luisacorralcoach.com/coaching-angelical",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Extremadura"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de exploración",
-     "description": "Primera sesión gratuita de 30 minutos",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Sesión de Coaching Angelical",
-     "description": "Sesión de 90 minutos por videollamada",
-     "price": "60",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 4 Sesiones de Coaching Angelical",
-     "description": "Trabajo profundo con seguimiento entre sesiones",
-     "price": "200",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-extremadura#servicio-holistico",
-   "name": "Coaching holístico online para Extremadura",
-   "serviceType": "Coaching holístico",
-   "description": "Acompañamiento 1:1 por videollamada para bloqueos emocionales, cambios y propósito vital.",
-   "url": "https://www.luisacorralcoach.com/coaching-holistico",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Extremadura"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión Única de Coaching Holístico",
-     "description": "60-90 minutos de sesión por videollamada",
-     "price": "50",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 4 Sesiones de Coaching Holístico",
-     "description": "Proceso completo con seguimiento entre sesiones y meditación personalizada",
-     "price": "180",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 8 Sesiones de Coaching Holístico",
-     "description": "8 semanas de acompañamiento con soporte por WhatsApp y sesión extra de regalo",
-     "price": "320",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-extremadura#servicio-flores",
-   "name": "Flores de Bach online para Extremadura",
-   "serviceType": "Flores de Bach",
-   "description": "Consulta online de Flores de Bach y preparado personalizado enviado por correo a domicilio.",
-   "url": "https://www.luisacorralcoach.com/flores-de-bach",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Extremadura"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Consulta de valoración",
-     "description": "Consulta inicial gratuita para conocer tu caso",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Preparado Personalizado de Flores de Bach",
-     "description": "Frasco elaborado con las esencias que tu caso necesite; el precio final depende de las esencias",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-extremadura#servicio-reiki",
-   "name": "Reiki Delfín a distancia online para Extremadura",
-   "serviceType": "Reiki Delfín a distancia",
-   "description": "Armonización energética a distancia por videollamada, en sesiones de 60 minutos.",
-   "url": "https://www.luisacorralcoach.com/reiki-delfin",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Extremadura"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de Reiki Delfín",
-     "description": "Sesión de armonización energética de 60 minutos por videollamada",
-     "price": "30",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Conexión con los Delfines",
-     "description": "Sesión guiada de 60 minutos",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Armonización Guiada con Reiki Delfín",
-     "description": "Sesión guiada de 60 minutos",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-extremadura#servicio-meditaciones",
-   "name": "Meditación personalizada online para Extremadura",
-   "serviceType": "Meditación personalizada",
-   "description": "Iniciación a la meditación, mindfulness guiado y audios de meditación hechos a medida.",
-   "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Extremadura"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de iniciación a la meditación",
-     "description": "Sesión de 45 minutos",
-     "price": "10",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Meditación mindfulness",
-     "description": "Sesión de meditación guiada de 60 minutos por videollamada",
-     "price": "18",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Meditación personalizada en audio",
-     "description": "Audio personalizado tras cuestionario previo",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 8 semanas de mindfulness",
-     "description": "8 sesiones semanales de 60 minutos por videollamada",
-     "price": "120",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "@id": "https://www.luisacorralcoach.com/en-extremadura#faq",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "¿El coaching angelical ayuda durante el embarazo?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sí: el arcángel Gabriel acompaña los nuevos comienzos, y ayuda a calmar miedos sobre el parto o la crianza y a conectar con una sensación de confianza en el proceso. No sustituye el seguimiento médico del embarazo. Antes de empezar, consúltalo con tu ginecólogo o matrona."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Hay preparados de Flores de Bach sin alcohol?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sí. Además del brandy orgánico, el preparado puede elaborarse con glicerina vegetal como conservante, una opción pensada para niños, embarazo o lactancia."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Las Flores de Bach sustituyen el seguimiento médico del embarazo?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. Son un apoyo emocional complementario durante el embarazo; el seguimiento médico y las revisiones habituales siguen siendo imprescindibles. Antes de empezar, consúltalo con tu ginecólogo o matrona."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Cómo recibo la fórmula de Flores de Bach si vivo en Extremadura?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Tras la videollamada, si pides tu preparado, Luisa compone tu fórmula y la envía por correo postal; llega en pocos días, igual si vives en Badajoz que en Cáceres."
-   }
-  }
- ]
+  ]
 }
 </script>
     <script src="/js/cookie-consent.js" defer></script>
@@ -533,7 +437,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       Tres opciones que pueden combinarse: el coaching angelical, para calmar miedos sobre el parto o la crianza; un preparado de Flores de Bach elaborado con glicerina vegetal en lugar de alcohol; y meditaciones pensadas para embarazadas. Ninguna sustituye el seguimiento médico del embarazo: son un apoyo emocional complementario. Antes de empezar, consúltalo con tu ginecólogo o matrona.
     </p>
     <p class="text-lg text-[#6B5B7A] mb-6 leading-relaxed">
-      Puedes ver qué esencias se suelen usar en esta etapa en la página de <a href="/flores-de-bach/para-el-embarazo" class="text-[#7A5FA0] font-semibold underline">Flores de Bach en el embarazo</a>.
+      Puedes ver qué esencias se suelen usar en esta etapa en la página de <a href="/flores-de-bach/para-el-embarazo" class="text-[#7A5FA0] font-semibold underline">Flores de Bach para embarazadas</a>.
     </p>
     <p class="text-lg text-[#6B5B7A] mb-6 leading-relaxed">
       Y si lo que buscas es un rato de calma guiada, hay <a href="/meditaciones-personalizadas/para-embarazadas" class="text-[#7A5FA0] font-semibold underline">meditaciones para embarazadas</a> que se adaptan a cada trimestre y a cómo te sientes.
@@ -611,7 +515,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
         </p>
         <div class="flex flex-wrap items-center gap-4">
           <span class="inline-flex items-center px-4 py-2 bg-[#FAF7FC] rounded-full text-[#2D1B3D] font-semibold text-sm border border-[#E5D9F2]">30€ la sesión</span>
-          <a href="/reiki-delfin" class="inline-flex items-center gap-2 text-[#9B7EBD] font-semibold hover:underline">Reiki Delfín a distancia <i class="fa-solid fa-arrow-right text-xs"></i></a>
+          <a href="/reiki-delfin" class="inline-flex items-center gap-2 text-[#9B7EBD] font-semibold hover:underline">reiki a distancia <i class="fa-solid fa-arrow-right text-xs"></i></a>
         </div>
       </div>
       <div class="bg-white rounded-3xl border border-[#E5D9F2] shadow-lg p-8">

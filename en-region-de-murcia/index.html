@@ -70,318 +70,248 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <meta name="twitter:description" content="Sesiones online para Murcia, Cartagena, Lorca y toda la región: coaching holístico y angelical, Flores de Bach con envío y lecturas de oráculo.">
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "WebPage",
-   "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#webpage",
-   "url": "https://www.luisacorralcoach.com/en-region-de-murcia",
-   "name": "Coach holística online en la Región de Murcia",
-   "description": "Sesiones online para Murcia, Cartagena, Lorca y toda la región: coaching holístico y angelical, Flores de Bach con envío y lecturas de oráculo.",
-   "inLanguage": "es-ES",
-   "about": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "breadcrumb": {
-    "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#breadcrumb"
-   }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#breadcrumb",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://www.luisacorralcoach.com/"
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#webpage",
+      "url": "https://www.luisacorralcoach.com/en-region-de-murcia",
+      "name": "Coach holística online en la Región de Murcia",
+      "description": "Sesiones online para Murcia, Cartagena, Lorca y toda la región: coaching holístico y angelical, Flores de Bach con envío y lecturas de oráculo.",
+      "inLanguage": "es-ES",
+      "about": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#breadcrumb"
+      },
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      }
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Región de Murcia",
-     "item": "https://www.luisacorralcoach.com/en-region-de-murcia"
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-angelical",
+      "name": "Coaching angelical online para la Región de Murcia",
+      "serviceType": "Coaching angelical",
+      "description": "Sesiones de coaching angelical por videollamada para conectar con la energía de los arcángeles y ganar claridad.",
+      "url": "https://www.luisacorralcoach.com/coaching-angelical",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Región de Murcia"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión de exploración",
+        "description": "Primera sesión gratuita de 30 minutos",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-holistico",
+      "name": "Coaching holístico online para la Región de Murcia",
+      "serviceType": "Coaching holístico",
+      "description": "Acompañamiento 1:1 por videollamada para bloqueos emocionales, cambios y propósito vital.",
+      "url": "https://www.luisacorralcoach.com/coaching-holistico",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Región de Murcia"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión Única de Coaching Holístico",
+        "description": "60-90 minutos de sesión por videollamada",
+        "price": "50",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-flores",
+      "name": "Flores de Bach online para la Región de Murcia",
+      "serviceType": "Flores de Bach",
+      "description": "Consulta online de Flores de Bach y preparado personalizado enviado por correo a domicilio.",
+      "url": "https://www.luisacorralcoach.com/flores-de-bach",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Región de Murcia"
+      },
+      "availableLanguage": "es",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Consulta de valoración",
+          "description": "Consulta inicial gratuita para conocer tu caso",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Preparado Personalizado de Flores de Bach",
+          "description": "Frasco elaborado con las esencias que tu caso necesite; el precio final depende de las esencias",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "itemOffered": {
+            "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#product"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-reiki",
+      "name": "Reiki Delfín a distancia online para la Región de Murcia",
+      "serviceType": "Reiki Delfín a distancia",
+      "description": "Armonización energética a distancia por videollamada, en sesiones de 60 minutos.",
+      "url": "https://www.luisacorralcoach.com/reiki-delfin",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Región de Murcia"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Sesión de Reiki Delfín",
+        "description": "Sesión de armonización energética de 60 minutos por videollamada",
+        "price": "30",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-meditaciones",
+      "name": "Meditación personalizada online para la Región de Murcia",
+      "serviceType": "Meditación personalizada",
+      "description": "Iniciación a la meditación, mindfulness guiado y audios de meditación hechos a medida.",
+      "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Región de Murcia"
+      },
+      "availableLanguage": "es",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Sesión de iniciación a la meditación",
+          "price": "10",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Meditación personalizada en audio",
+          "description": "Audio personalizado tras cuestionario previo",
+          "price": "25",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-oraculo",
+      "name": "Lectura de oráculo online para la Región de Murcia",
+      "serviceType": "Lectura de oráculo",
+      "description": "Lectura de cartas de oráculo enviada en imágenes y audios por WhatsApp en 24-48 h.",
+      "url": "https://www.luisacorralcoach.com/lectura-de-oraculo",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "Región de Murcia"
+      },
+      "availableLanguage": "es",
+      "offers": {
+        "@type": "Offer",
+        "name": "Lectura de oráculo",
+        "description": "Imágenes y audios por WhatsApp en 24-48 h",
+        "price": "15",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Región de Murcia",
+          "item": "https://www.luisacorralcoach.com/en-region-de-murcia"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Las sesiones llegan a toda la Región de Murcia o solo a la capital?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A toda la región: Murcia, Cartagena, Lorca, Molina de Segura o cualquier municipio. Todo se hace por videollamada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué arcángel ayuda a poner límites en el trabajo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El arcángel Miguel ayuda a poner límites cuando el trabajo invade cada parte del día: da claridad para decir que no, delegar o pedir ayuda sin culpa. No reduce la carga de trabajo real, pero ayuda a mirarla con más perspectiva y menos sensación de estar sin salida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo recibo una lectura de oráculo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La recibes en imágenes y audios, normalmente por WhatsApp, en un plazo de 24 a 48 horas desde que la pides. Cuesta 15 euros."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo empezar con una consulta gratuita?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La sesión de exploración de coaching angelical y la consulta de valoración de Flores de Bach son gratuitas y sin compromiso."
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-angelical",
-   "name": "Coaching angelical online para la Región de Murcia",
-   "serviceType": "Coaching angelical",
-   "description": "Sesiones de coaching angelical por videollamada para conectar con la energía de los arcángeles y ganar claridad.",
-   "url": "https://www.luisacorralcoach.com/coaching-angelical",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Región de Murcia"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de exploración",
-     "description": "Primera sesión gratuita de 30 minutos",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Sesión de Coaching Angelical",
-     "description": "Sesión de 90 minutos por videollamada",
-     "price": "60",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 4 Sesiones de Coaching Angelical",
-     "description": "Trabajo profundo con seguimiento entre sesiones",
-     "price": "200",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-holistico",
-   "name": "Coaching holístico online para la Región de Murcia",
-   "serviceType": "Coaching holístico",
-   "description": "Acompañamiento 1:1 por videollamada para bloqueos emocionales, cambios y propósito vital.",
-   "url": "https://www.luisacorralcoach.com/coaching-holistico",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Región de Murcia"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión Única de Coaching Holístico",
-     "description": "60-90 minutos de sesión por videollamada",
-     "price": "50",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 4 Sesiones de Coaching Holístico",
-     "description": "Proceso completo con seguimiento entre sesiones y meditación personalizada",
-     "price": "180",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 8 Sesiones de Coaching Holístico",
-     "description": "8 semanas de acompañamiento con soporte por WhatsApp y sesión extra de regalo",
-     "price": "320",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-flores",
-   "name": "Flores de Bach online para la Región de Murcia",
-   "serviceType": "Flores de Bach",
-   "description": "Consulta online de Flores de Bach y preparado personalizado enviado por correo a domicilio.",
-   "url": "https://www.luisacorralcoach.com/flores-de-bach",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Región de Murcia"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Consulta de valoración",
-     "description": "Consulta inicial gratuita para conocer tu caso",
-     "price": "0",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Preparado Personalizado de Flores de Bach",
-     "description": "Frasco elaborado con las esencias que tu caso necesite; el precio final depende de las esencias",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-reiki",
-   "name": "Reiki Delfín a distancia online para la Región de Murcia",
-   "serviceType": "Reiki Delfín a distancia",
-   "description": "Armonización energética a distancia por videollamada, en sesiones de 60 minutos.",
-   "url": "https://www.luisacorralcoach.com/reiki-delfin",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Región de Murcia"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de Reiki Delfín",
-     "description": "Sesión de armonización energética de 60 minutos por videollamada",
-     "price": "30",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Conexión con los Delfines",
-     "description": "Sesión guiada de 60 minutos",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Armonización Guiada con Reiki Delfín",
-     "description": "Sesión guiada de 60 minutos",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-meditaciones",
-   "name": "Meditación personalizada online para la Región de Murcia",
-   "serviceType": "Meditación personalizada",
-   "description": "Iniciación a la meditación, mindfulness guiado y audios de meditación hechos a medida.",
-   "url": "https://www.luisacorralcoach.com/meditaciones-personalizadas",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Región de Murcia"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Sesión de iniciación a la meditación",
-     "description": "Sesión de 45 minutos",
-     "price": "10",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Meditación mindfulness",
-     "description": "Sesión de meditación guiada de 60 minutos por videollamada",
-     "price": "18",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Meditación personalizada en audio",
-     "description": "Audio personalizado tras cuestionario previo",
-     "price": "25",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    },
-    {
-     "@type": "Offer",
-     "name": "Pack 8 semanas de mindfulness",
-     "description": "8 sesiones semanales de 60 minutos por videollamada",
-     "price": "120",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  },
-  {
-   "@type": "Service",
-   "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#servicio-oraculo",
-   "name": "Lectura de oráculo online para la Región de Murcia",
-   "serviceType": "Lectura de oráculo",
-   "description": "Lectura de cartas de oráculo enviada en imágenes y audios por WhatsApp en 24-48 h.",
-   "url": "https://www.luisacorralcoach.com/lectura-de-oraculo",
-   "provider": {
-    "@id": "https://www.luisacorralcoach.com/#business"
-   },
-   "areaServed": {
-    "@type": "AdministrativeArea",
-    "name": "Región de Murcia"
-   },
-   "availableLanguage": "es",
-   "offers": [
-    {
-     "@type": "Offer",
-     "name": "Lectura de oráculo",
-     "description": "Imágenes y audios por WhatsApp en 24-48 h",
-     "price": "15",
-     "priceCurrency": "EUR",
-     "availability": "https://schema.org/InStock"
-    }
-   ]
-  }
- ]
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "@id": "https://www.luisacorralcoach.com/en-region-de-murcia#faq",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "¿Las sesiones llegan a toda la Región de Murcia o solo a la capital?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "A toda la región: Murcia, Cartagena, Lorca, Molina de Segura o cualquier municipio. Todo se hace por videollamada."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Qué arcángel ayuda a poner límites en el trabajo?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "El arcángel Miguel ayuda a poner límites cuando el trabajo invade cada parte del día: da claridad para decir que no, delegar o pedir ayuda sin culpa. No elimina la carga de trabajo real, pero sí la sensación de estar desbordada sin salida."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Cómo recibo una lectura de oráculo?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "La recibes en imágenes y audios, normalmente por WhatsApp, en un plazo de 24 a 48 horas desde que la pides. Cuesta 15 euros."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "¿Puedo empezar con una consulta gratuita?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Sí. La sesión de exploración de coaching angelical y la consulta de valoración de Flores de Bach son gratuitas y sin compromiso."
-   }
-  }
- ]
+  ]
 }
 </script>
     <script src="/js/cookie-consent.js" defer></script>
@@ -556,7 +486,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
     <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-6">¿Qué hacer cuando el trabajo ocupa todo el día?</h2>
     <p class="text-lg text-[#6B5B7A] mb-6 leading-relaxed" data-speakable>
-      Primero, reconocer que no es solo cuestión de organizarse mejor. El arcángel Miguel ayuda a poner límites cuando el trabajo invade cada parte del día: da claridad para decir que no, delegar o pedir ayuda sin culpa. No elimina la carga real, pero sí la sensación de estar desbordada y sin salida.
+      Primero, reconocer que no es solo cuestión de organizarse mejor. El arcángel Miguel ayuda a poner límites cuando el trabajo invade cada parte del día: da claridad para decir que no, delegar o pedir ayuda sin culpa. No reduce la carga real, pero ayuda a mirarla con más perspectiva y menos sensación de estar sin salida.
     </p>
     <p class="text-lg text-[#6B5B7A] mb-6 leading-relaxed">
       Si la decisión de fondo es cambiar de rumbo profesional, hay un enfoque concreto de <a href="/coaching-angelical/para-decisiones-profesionales" class="text-[#7A5FA0] font-semibold underline">coaching angelical para decisiones profesionales</a>.
@@ -700,7 +630,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           <i class="fa-solid fa-chevron-down text-[#9B7EBD] transition-transform"></i>
         </button>
         <div class="p-6 bg-white hidden" data-landingsite-faq-answer="">
-          <p class="text-[#6B5B7A]">El arcángel Miguel ayuda a poner límites cuando el trabajo invade cada parte del día: da claridad para decir que no, delegar o pedir ayuda sin culpa. No elimina la carga de trabajo real, pero sí la sensación de estar desbordada sin salida.</p>
+          <p class="text-[#6B5B7A]">El arcángel Miguel ayuda a poner límites cuando el trabajo invade cada parte del día: da claridad para decir que no, delegar o pedir ayuda sin culpa. No reduce la carga de trabajo real, pero ayuda a mirarla con más perspectiva y menos sensación de estar sin salida.</p>
         </div>
       </div>
       <div class="border border-[#E5D9F2] rounded-2xl overflow-hidden" data-landingsite-faq-item="">

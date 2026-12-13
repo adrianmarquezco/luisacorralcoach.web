@@ -82,71 +82,152 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       "url": "https://www.luisacorralcoach.com/coaching-holistico/para-emprendedoras",
       "description": "Coaching holístico para emprendedoras con Luisa Corral: burnout, síndrome del impostor y límites. Online toda España, con base en Narón. Desde 50€.",
       "inLanguage": "es-ES",
-      "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".speakable-intro", ".speakable-faq"] }
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".speakable-intro",
+          ".speakable-faq"
+        ]
+      },
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/coaching-holistico/para-emprendedoras#breadcrumb"
+      }
     },
     {
-      "@type": "Service", "serviceType": "Coaching holístico",
+      "@type": "Service",
+      "serviceType": "Coaching holístico",
       "name": "Coaching Holístico para Emprendedoras",
       "description": "Acompañamiento integral para el burnout, el síndrome del impostor y la falta de límites de la mujer emprendedora, con coaching holístico y herramientas complementarias.",
       "url": "https://www.luisacorralcoach.com/coaching-holistico/para-emprendedoras",
-      "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-      "areaServed": "España",
-  "offers": [
-      {
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "offers": [
+        {
           "@type": "Offer",
           "name": "Sesión Única de Coaching Holístico",
           "description": "60-90 minutos de sesión por videollamada",
           "price": "50",
           "priceCurrency": "EUR"
-      },
-      {
+        },
+        {
           "@type": "Offer",
           "name": "Pack 4 Sesiones de Coaching Holístico",
           "description": "Proceso completo con seguimiento entre sesiones y meditación personalizada",
           "price": "180",
           "priceCurrency": "EUR"
-      },
-      {
+        },
+        {
           "@type": "Offer",
           "name": "Pack 8 Sesiones de Coaching Holístico",
           "description": "8 semanas de acompañamiento con soporte por WhatsApp y sesión extra de regalo",
           "price": "320",
           "priceCurrency": "EUR"
-      }
-  ],
-        "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Sesiones de Coaching Holístico para Emprendedoras",
-        "itemListElement": [
-          { "@type": "Offer", "name": "Sesión Única de Coaching Holístico", "description": "60-90 minutos de sesión por videollamada", "price": "50", "priceCurrency": "EUR" },
-          { "@type": "Offer", "name": "Pack 4 Sesiones de Coaching Holístico", "description": "Proceso completo con seguimiento entre sesiones y meditación personalizada", "price": "180", "priceCurrency": "EUR" },
-          { "@type": "Offer", "name": "Pack 8 Sesiones de Coaching Holístico", "description": "8 semanas de acompañamiento con soporte por WhatsApp y sesión extra de regalo", "price": "320", "priceCurrency": "EUR" }
-        ]
-      }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/coaching-holistico/para-emprendedoras#service"
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Coaching Holístico", "item": "https://www.luisacorralcoach.com/coaching-holistico" },
-        { "@type": "ListItem", "position": 3, "name": "Para emprendedoras", "item": "https://www.luisacorralcoach.com/coaching-holistico/para-emprendedoras" }
-      ]
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Coaching Holístico",
+          "item": "https://www.luisacorralcoach.com/coaching-holistico"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Para emprendedoras",
+          "item": "https://www.luisacorralcoach.com/coaching-holistico/para-emprendedoras"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/coaching-holistico/para-emprendedoras#breadcrumb"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"¿Cómo ayuda el coaching holístico a una emprendedora exactamente?","acceptedAnswer":{"@type":"Answer","text":"Trabaja el agotamiento, la voz interna que dice que no eres suficiente y la dificultad para poner límites entre el negocio y la vida personal. Combina coaching conversacional con herramientas de regulación emocional para que sostengas tu proyecto sin sacrificar tu bienestar."}},
-        {"@type":"Question","name":"¿Cuánto cuesta el coaching para emprendedoras?","acceptedAnswer":{"@type":"Answer","text":"La sesión única cuesta 50€ (60-90 minutos). También hay packs de 4 sesiones (180€) y 8 sesiones (320€), con seguimiento y meditación personalizada incluidos. La primera sesión de valoración es gratuita."}},
-        {"@type":"Question","name":"¿Qué es el síndrome del impostor y cómo se trabaja en coaching?","acceptedAnswer":{"@type":"Answer","text":"Es la sensación persistente de no merecer tu éxito o de que en cualquier momento se van a dar cuenta de que no eres capaz. En coaching se trabaja identificando el origen de esa creencia y sustituyéndola por evidencia real de tus logros y capacidades."}},
-        {"@type":"Question","name":"¿El coaching sustituye la terapia si tengo ansiedad por el negocio?","acceptedAnswer":{"@type":"Answer","text":"No. Si la ansiedad es intensa o interfiere gravemente en tu día a día, el coaching es un complemento, nunca un sustituto de un tratamiento psicológico. Muchas emprendedoras combinan ambos: terapia para el diagnóstico y coaching para la acción diaria."}},
-        {"@type":"Question","name":"¿Sirve el coaching si acabo de empezar mi negocio o solo para negocios consolidados?","acceptedAnswer":{"@type":"Answer","text":"Sirve en cualquier fase. Al inicio ayuda a gestionar la incertidumbre y el miedo a fracasar; en fases más consolidadas, a poner límites y cuidar tus límites para no llegar al agotamiento."}},
-        {"@type":"Question","name":"¿Cuántas sesiones necesito para notar cambios en mi relación con el trabajo?","acceptedAnswer":{"@type":"Answer","text":"Cada persona lo vive a su ritmo y los resultados no se pueden garantizar. Para cambiar patrones de fondo como el perfeccionismo o la dificultad de delegar, se recomienda un proceso de 4 a 8 sesiones."}},
-        {"@type":"Question","name":"¿Las sesiones se adaptan a los horarios imprevisibles de una emprendedora?","acceptedAnswer":{"@type":"Answer","text":"Sí. Las sesiones online por videollamada facilitan encajar el proceso en agendas cambiantes, con franjas de mañana y tarde entre semana."}},
-        {"@type":"Question","name":"¿Cómo reservo mi primera sesión de coaching para emprendedoras?","acceptedAnswer":{"@type":"Answer","text":"Escribe por WhatsApp al +34 616 054 001 o por email a luisacorralcoach@gmail.com. La primera sesión de valoración de 30 minutos es gratuita y sin compromiso."}}
-      ]
+        {
+          "@type": "Question",
+          "name": "¿Cómo ayuda el coaching holístico a una emprendedora exactamente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trabaja el agotamiento, la voz interna que dice que no eres suficiente y la dificultad para poner límites entre el negocio y la vida personal. Combina coaching conversacional con herramientas de regulación emocional para que sostengas tu proyecto sin sacrificar tu bienestar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta el coaching para emprendedoras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La sesión única cuesta 50€ (60-90 minutos). También hay packs de 4 sesiones (180€) y 8 sesiones (320€), con seguimiento y meditación personalizada incluidos. La primera sesión de valoración es gratuita."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es el síndrome del impostor y cómo se trabaja en coaching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es la sensación persistente de no merecer tu éxito o de que en cualquier momento se van a dar cuenta de que no eres capaz. En coaching se trabaja identificando el origen de esa creencia y sustituyéndola por evidencia real de tus logros y capacidades."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El coaching sustituye la terapia si tengo ansiedad por el negocio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Si la ansiedad es intensa o interfiere gravemente en tu día a día, el coaching es un complemento, nunca un sustituto de un tratamiento psicológico. Muchas emprendedoras combinan ambos: terapia para el diagnóstico y coaching para la acción diaria."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve el coaching si acabo de empezar mi negocio o solo para negocios consolidados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sirve en cualquier fase. Al inicio ayuda a gestionar la incertidumbre y el miedo a fracasar; en fases más consolidadas, a poner límites y cuidar tus límites para no llegar al agotamiento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántas sesiones necesito para notar cambios en mi relación con el trabajo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada persona lo vive a su ritmo y los resultados no se pueden garantizar. Para cambiar patrones de fondo como el perfeccionismo o la dificultad de delegar, se recomienda un proceso de 4 a 8 sesiones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Las sesiones se adaptan a los horarios imprevisibles de una emprendedora?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Las sesiones online por videollamada facilitan encajar el proceso en agendas cambiantes, con franjas de mañana y tarde entre semana."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo reservo mi primera sesión de coaching para emprendedoras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escribe por WhatsApp al +34 616 054 001 o por email a luisacorralcoach@gmail.com. La primera sesión de valoración de 30 minutos es gratuita y sin compromiso."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/coaching-holistico/para-emprendedoras#faq"
     }
-  
-    
   ]
 }
 </script>

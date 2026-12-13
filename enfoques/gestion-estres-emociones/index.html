@@ -78,10 +78,17 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       "name": "Estrés y Emociones Online",
       "url": "https://www.luisacorralcoach.com/enfoques/gestion-estres-emociones",
       "description": "¿Estrés, agobio o burnout? Qué los diferencia, cuándo pedir ayuda profesional y cómo el coaching holístico con Luisa Corral puede acompañar tu gestión emocional, online para toda España.",
-      "inLanguage": "es-ES"
+      "inLanguage": "es-ES",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/enfoques/gestion-estres-emociones#breadcrumb"
+      }
     },
     {
-      "@type": "Service", "serviceType": "Coaching holístico",
+      "@type": "Service",
+      "serviceType": "Coaching holístico",
       "name": "Gestión del estrés y emociones",
       "description": "¿Estrés, agobio o burnout? Qué los diferencia, cuándo pedir ayuda profesional y cómo el coaching holístico con Luisa Corral puede acompañar tu gestión emocional, online para toda España.",
       "url": "https://www.luisacorralcoach.com/enfoques/gestion-estres-emociones",
@@ -104,11 +111,12 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
       ],
       "offers": {
         "@type": "Offer",
-        "price": "50",
-        "priceCurrency": "EUR",
-        "url": "https://www.luisacorralcoach.com/contacto",
-        "availability": "https://schema.org/InStock"
-      }
+        "name": "Primera conversación gratuita",
+        "description": "Primera conversación gratuita para valorar juntas tu situación y tus objetivos",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "@id": "https://www.luisacorralcoach.com/enfoques/gestion-estres-emociones#service"
     },
     {
       "@type": "BreadcrumbList",
@@ -131,7 +139,8 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           "name": "Gestión del estrés y emociones",
           "item": "https://www.luisacorralcoach.com/enfoques/gestion-estres-emociones"
         }
-      ]
+      ],
+      "@id": "https://www.luisacorralcoach.com/enfoques/gestion-estres-emociones#breadcrumb"
     },
     {
       "@type": "FAQPage",
@@ -192,9 +201,9 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
             "text": "Son un acompañamiento complementario que no sustituye la atención médica ni la medicación prescrita. Si estás embarazada, tomas medicación, tienes algún problema de salud o es para un niño, consúltalo antes con tu médico o pediatra."
           }
         }
-      ]
+      ],
+      "@id": "https://www.luisacorralcoach.com/enfoques/gestion-estres-emociones#faq"
     }
-    
   ]
 }
 </script>
@@ -341,7 +350,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
     </nav>
     <div class="grid lg:grid-cols-2 gap-12 items-center">
       <div>
-        <span class="inline-block px-4 py-2 bg-[#E8D7F1] text-[#7A5FA0] rounded-full text-sm font-semibold mb-4">Enfoque transaccional</span>
+        <span class="inline-block px-4 py-2 bg-[#E8D7F1] text-[#7A5FA0] rounded-full text-sm font-semibold mb-4">Enfoque de acompañamiento</span>
         <h1 class="text-4xl md:text-5xl font-bold text-[#2D1B3D] mb-6 leading-tight">Coach para el estrés <span class="text-[#9B7EBD]">y las emociones online</span></h1>
         <p class="text-lg text-[#6B5B7A] mb-6">Cuando el estrés, el agobio constante o el burnout te pesan día a día, aguantar sin más no es la solución. El coaching holístico te acompaña a entender qué hay detrás de lo que sientes y a practicar herramientas de calma que puedas usar también fuera de las sesiones. No es un tratamiento sanitario ni sustituye la atención médica o psicológica.</p>
         <div class="flex flex-col sm:flex-row gap-4 mb-6">

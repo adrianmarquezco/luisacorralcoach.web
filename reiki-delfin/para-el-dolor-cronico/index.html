@@ -74,25 +74,33 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.luisacorralcoach.com/" },
-    { "@type": "ListItem", "position": 2, "name": "Reiki Delfín", "item": "https://www.luisacorralcoach.com/reiki-delfin" },
-    { "@type": "ListItem", "position": 3, "name": "Reiki Delfín para el Dolor Crónico" }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Service", "serviceType": "Sesión de Reiki Delfín a distancia",
+      "@type": "WebPage",
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin/para-el-dolor-cronico#webpage",
+      "url": "https://www.luisacorralcoach.com/reiki-delfin/para-el-dolor-cronico",
+      "name": "Reiki Delfín para convivir con el dolor crónico | L. Corral",
+      "isPartOf": {
+        "@id": "https://www.luisacorralcoach.com/#website"
+      },
+      "inLanguage": "es-ES",
+      "breadcrumb": {
+        "@id": "https://www.luisacorralcoach.com/reiki-delfin/para-el-dolor-cronico#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "Sesión de Reiki Delfín a distancia",
       "name": "Reiki Delfín para convivir con el dolor crónico",
       "description": "Sesión de Reiki Delfín como espacio de relajación y acompañamiento emocional para personas que conviven con dolor crónico, complementaria a su seguimiento médico. Sesión online por videollamada, con base en Narón, Galicia.",
       "url": "https://www.luisacorralcoach.com/reiki-delfin/para-el-dolor-cronico",
-      "provider": { "@id": "https://www.luisacorralcoach.com/#business" },
-      "areaServed": "España",
+      "provider": {
+        "@id": "https://www.luisacorralcoach.com/#business"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
       "offers": [
         {
           "@type": "Offer",
@@ -115,31 +123,103 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           "price": "25",
           "priceCurrency": "EUR"
         }
-      ]
+      ],
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin/para-el-dolor-cronico#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://www.luisacorralcoach.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Reiki Delfín",
+          "item": "https://www.luisacorralcoach.com/reiki-delfin"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Reiki Delfín para el Dolor Crónico"
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin/para-el-dolor-cronico#breadcrumb"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "¿El Reiki Delfín quita el dolor?", "acceptedAnswer": {"@type": "Answer", "text": "No lo planteo así. Es un espacio de relajación y acompañamiento emocional para convivir con el dolor con algo más de calma; no actúa sobre su causa ni promete aliviarlo."}},
-        {"@type": "Question", "name": "¿Qué puede aportarme si convivo con dolor crónico?", "acceptedAnswer": {"@type": "Answer", "text": "Una hora para parar, respirar y descansar, y un espacio para poner palabras a cómo te afecta emocionalmente convivir con el dolor. Cada persona lo vive a su manera y no se garantizan resultados."}},
-        {"@type": "Question", "name": "¿Cuántas sesiones necesito?", "acceptedAnswer": {"@type": "Answer", "text": "No hay un número fijo: algunas personas prefieren una sesión puntual y otras un acompañamiento más largo. Lo valoramos juntas en la primera conversación."}},
-        {"@type": "Question", "name": "¿Cuánto cuesta una sesión de Reiki Delfín?", "acceptedAnswer": {"@type": "Answer", "text": "La sesión de Reiki Delfín (60 min) cuesta 30€. También hay dos modalidades guiadas de 60 min a 25€ cada una: «Conexión con los Delfines» y «Armonización Guiada». Todas se realizan por Google Meet."}},
-        {"@type": "Question", "name": "¿Puedo hacer Reiki Delfín si tomo medicación para el dolor?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, como práctica de relajación complementaria. Sigue las pautas de tu médico y, si tienes dudas, coméntaselo antes de reservar."}},
-        {"@type": "Question", "name": "¿Debo dejar de ir al médico si hago sesiones de Reiki Delfín?", "acceptedAnswer": {"@type": "Answer", "text": "No, nunca. El Reiki Delfín se suma a tu seguimiento médico como un rato de bienestar, no lo reemplaza."}},
-        {"@type": "Question", "name": "¿Qué se siente durante la sesión?", "acceptedAnswer": {"@type": "Answer", "text": "Es habitual sentir calor, relajación profunda o una sensación de calma. Cada persona lo vive a su manera: algunas lo notan durante la sesión y otras en los días siguientes."}},
-        {"@type": "Question", "name": "¿Cómo reservo mi sesión de Reiki Delfín?", "acceptedAnswer": {"@type": "Answer", "text": "Escribe por WhatsApp al +34 616 054 001 contando brevemente tu situación y te propondré la modalidad que mejor encaje contigo."}}
-      ]
+        {
+          "@type": "Question",
+          "name": "¿El Reiki Delfín quita el dolor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No lo planteo así. Es un espacio de relajación y acompañamiento emocional para convivir con el dolor con algo más de calma; no actúa sobre su causa ni promete aliviarlo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué puede aportarme si convivo con dolor crónico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una hora para parar, respirar y descansar, y un espacio para poner palabras a cómo te afecta emocionalmente convivir con el dolor. Cada persona lo vive a su manera y no se garantizan resultados."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántas sesiones necesito?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No hay un número fijo: algunas personas prefieren una sesión puntual y otras un acompañamiento más largo. Lo valoramos juntas en la primera conversación."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta una sesión de Reiki Delfín?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La sesión de Reiki Delfín (60 min) cuesta 30€. También hay dos modalidades guiadas de 60 min a 25€ cada una: «Conexión con los Delfines» y «Armonización Guiada». Todas se realizan por Google Meet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo hacer Reiki Delfín si tomo medicación para el dolor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, como práctica de relajación complementaria. Sigue las pautas de tu médico y, si tienes dudas, coméntaselo antes de reservar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Debo dejar de ir al médico si hago sesiones de Reiki Delfín?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, nunca. El Reiki Delfín se suma a tu seguimiento médico como un rato de bienestar, no lo reemplaza."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué se siente durante la sesión?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es habitual sentir calor, relajación profunda o una sensación de calma. Cada persona lo vive a su manera: algunas lo notan durante la sesión y otras en los días siguientes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo reservo mi sesión de Reiki Delfín?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escribe por WhatsApp al +34 616 054 001 contando brevemente tu situación y te propondré la modalidad que mejor encaje contigo."
+          }
+        }
+      ],
+      "@id": "https://www.luisacorralcoach.com/reiki-delfin/para-el-dolor-cronico#faq"
     }
-  
-    
   ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SpeakableSpecification",
-  "cssSelector": ["#respuesta-que-es", "#respuesta-senales", "#respuesta-precio"]
 }
 </script>
     <link rel="modulepreload" href="/js/reiki-delfin/index.js">

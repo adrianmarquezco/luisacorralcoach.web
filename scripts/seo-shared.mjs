@@ -4,17 +4,22 @@ export const LOGO_URL = `${BASE}/assets/uploads/b3f76780-ddae-46b6-b492-f8eaf4ba
 
 export const ORG_PUBLISHER = {
   '@type': 'Organization',
-  name: 'Luisa Corral - Coach Holística',
+  '@id': BUSINESS_ID,
+  name: 'Luisa Corral Coach',
   url: `${BASE}/`,
-  logo: { '@type': 'ImageObject', url: LOGO_URL },
+  logo: {
+    '@type': 'ImageObject',
+    url: `${BASE}/assets/images/cf/xaKlCos5cTg_1RWzIu_h-A-b366db84-bd47-474a-5c88-9bc6624d9b00.webp`,
+    width: 640,
+    height: 391,
+  },
 }
 
+// Negocio de área de servicio sin dirección pública: sin calle ni código postal.
 export const POSTAL_ADDRESS = {
   '@type': 'PostalAddress',
-  streetAddress: 'Comarca de Ferrolterra',
   addressLocality: 'Narón',
   addressRegion: 'A Coruña',
-  postalCode: '15570',
   addressCountry: 'ES',
 }
 
