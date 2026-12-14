@@ -116,9 +116,13 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
         {
           "@type": "Offer",
           "name": "Preparado Personalizado de Flores de Bach",
-          "description": "Frasco elaborado con las esencias que tu caso necesite. El precio final depende de las esencias y gotas utilizadas.",
-          "price": "25",
+          "description": "Frasco elaborado con las esencias que tu caso necesite. Desde 25 €; el precio final depende de las esencias y gotas utilizadas.",
           "priceCurrency": "EUR",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": "25",
+            "priceCurrency": "EUR"
+          },
           "availability": "https://schema.org/InStock",
           "itemOffered": {
             "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#product"
@@ -1799,6 +1803,9 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           </li>
           <li>
             <a href="/retiros-espirituales" class="text-[#B8A4C9] hover:text-white transition-colors">Retiros</a>
+          </li>
+          <li>
+            <a href="/precios" class="text-[#B8A4C9] hover:text-white transition-colors">Precios</a>
           </li>
         </ul>
       </div>

@@ -60,7 +60,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 .precios-table thead th{background:#E8D7F1;color:#2D1B3D;font-weight:700;text-align:left;padding:.75rem 1rem;white-space:nowrap}
 .precios-table td,.precios-table tbody th{padding:.85rem 1rem;border-top:1px solid #E5D9F2;color:#6B5B7A;vertical-align:top;text-align:left}
 .precios-table tbody+tbody{border-top:2px solid #E5D9F2}
-.precios-servicio{background:#FAF7FC;width:11rem}
+.precios-servicio{background:#FAF7FC;width:10rem;min-width:8.5rem}.precios-table tbody th+td{min-width:15rem}
 .precios-servicio__nombre{display:block;font-weight:700;color:#2D1B3D;margin-bottom:.4rem}
 .precios-opcion{display:block;color:#2D1B3D;font-weight:600}
 .precios-inc{display:block;font-size:.875rem}
@@ -71,7 +71,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 .precios-link{white-space:nowrap;background:#FAF7FC}
 .precios-link a{color:#7A5FA0;font-weight:600;text-decoration:underline}
 .precios-link a:hover{color:#2D1B3D}
-.precio-badge{display:inline-block;font-size:.75rem;line-height:1rem;font-weight:600;padding:.2rem .55rem;border-radius:9999px}
+.precio-badge{display:inline-block;white-space:nowrap;font-size:.75rem;line-height:1rem;font-weight:600;padding:.2rem .55rem;border-radius:9999px}
 .precio-badge--free{background:#DDF3E6;color:#1E6B40}
 .precio-badge--no{background:#EFEAF3;color:#6B5B7A}
 .precios-hint{font-size:.875rem;color:#6B5B7A;margin-bottom:.5rem}
@@ -82,7 +82,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 .precios-list li{display:flex;gap:.6rem;align-items:flex-start;color:#6B5B7A;margin-bottom:.6rem}
 .precios-list li i{color:#9B7EBD;margin-top:.3rem}
 .precios-capsula{font-size:1.125rem;line-height:1.75rem;color:#2D1B3D;background:#fff;border-left:4px solid #9B7EBD;border-radius:.75rem;padding:1rem 1.25rem;box-shadow:0 4px 6px -1px rgb(0 0 0 / .06)}
-.m-0{margin:0}.text-base{font-size:1rem;line-height:1.5rem}.space-y-4>:not([hidden])~:not([hidden]){margin-top:1rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.text-left{text-align:left}.to-\[\#E8D7F1\]{--tw-gradient-to:#E8D7F1 var(--tw-gradient-to-position)}.m-0{margin:0}.text-base{font-size:1rem;line-height:1.5rem}.space-y-4>:not([hidden])~:not([hidden]){margin-top:1rem}
 .precios-cta-row{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
 .precios-cta-row a{max-width:100%}
 .precios-sec h2{font-size:1.875rem;line-height:2.25rem;font-weight:700;color:#2D1B3D;margin-bottom:1rem}
@@ -706,7 +706,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <nav class="site-breadcrumb mb-8" aria-label="Breadcrumb"><ol><li><a href="/">Inicio</a></li><li aria-hidden="true">/</li><li aria-current="page">Precios</li></ol></nav>
     <span class="inline-block px-4 py-2 bg-[#E8D7F1] text-[#7A5FA0] rounded-full text-sm font-semibold mb-4">Tarifas claras, sin sorpresas</span>
     <h1 class="text-4xl md:text-5xl font-bold text-[#2D1B3D] mb-6">Precios de mis sesiones <span class="text-[#9B7EBD]">y servicios</span></h1>
-    <p class="precios-capsula mb-6" id="respuesta-rapida">¿Cuánto cuesta una sesión conmigo? Depende del servicio: la iniciación a la meditación cuesta 10 €, una sesión de Reiki Delfín a distancia 30 €, la de coaching holístico 50 € y la de coaching angelical 60 €. Los packs empiezan en 33 €. En casi todo, la primera consulta es gratuita, y trabajo online para toda España.</p>
+    <p class="precios-capsula mb-6" id="respuesta-rapida">¿Cuánto cuesta una sesión conmigo? Depende del servicio: la iniciación a la meditación cuesta 10&nbsp;€, una sesión de Reiki Delfín a distancia 30&nbsp;€, la de coaching holístico 50&nbsp;€ y la de coaching angelical 60&nbsp;€. Los packs empiezan en 33&nbsp;€. En casi todo, la primera consulta es gratuita, y trabajo online para toda España.</p>
     <ul class="precios-list mb-8">
       <li><i class="fa-solid fa-gift" aria-hidden="true"></i><span>Primera consulta gratuita en casi todos los servicios (las lecturas de oráculo no la tienen).</span></li>
       <li><i class="fa-solid fa-laptop" aria-hidden="true"></i><span>Sesiones online para toda España; presenciales, solo en Narón (A Coruña).</span></li>
@@ -741,7 +741,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 </tbody>
 <tbody>
 <tr><th scope="rowgroup" rowspan="2" class="precios-servicio"><span class="precios-servicio__nombre">Coaching espiritual</span><span class="precio-badge precio-badge--free">1.ª consulta gratis</span></th><td><strong class="precios-opcion">Primera conversación</strong><span class="precios-inc">Hablamos de lo que buscas y elegimos juntas el camino.</span></td><td class="precios-dur">—</td><td><span class="precio precio-gratis">Gratis</span></td><td rowspan="2" class="precios-link"><a href="/coaching-espiritual">Ver coaching espiritual <span aria-hidden="true">→</span></a></td></tr>
-<tr><td><strong class="precios-opcion">Sesiones de coaching espiritual</strong><span class="precios-inc">El precio depende del camino que elijamos: desde 50 € en coaching holístico o desde 60 € en coaching angelical.</span></td><td class="precios-dur">Según el camino</td><td><span class="precio">Desde 50&nbsp;€</span></td></tr>
+<tr><td><strong class="precios-opcion">Sesiones de coaching espiritual</strong><span class="precios-inc">El precio depende del camino que elijamos: desde 50&nbsp;€ en coaching holístico o desde 60&nbsp;€ en coaching angelical.</span></td><td class="precios-dur">Según el camino</td><td><span class="precio">Desde 50&nbsp;€</span></td></tr>
 </tbody>
 </table></div>
 <h3 class="precios-h3" id="t-energeticas">Reiki Delfín y Sakh Majat</h3>
@@ -760,8 +760,8 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 </tbody>
 <tbody>
 <tr><th scope="rowgroup" rowspan="4" class="precios-servicio"><span class="precios-servicio__nombre">Terapia Sakh Majat</span><span class="precio-badge precio-badge--free">1.ª consulta gratis</span></th><td><strong class="precios-opcion">Primera consulta de Sakh Majat</strong><span class="precios-inc">Resolvemos tus dudas y te explico cómo funciona, sin compromiso.</span></td><td class="precios-dur">30 min</td><td><span class="precio precio-gratis">Gratis</span></td><td rowspan="4" class="precios-link"><a href="/sakh-majat">Ver Sakh Majat <span aria-hidden="true">→</span></a></td></tr>
-<tr><td><strong class="precios-opcion">Pack de 3 sesiones de Sakh Majat</strong><span class="precios-inc">Tres sesiones online de Sakh Majat 1 (11 € por sesión).</span></td><td class="precios-dur">Se concreta en la consulta</td><td><span class="precio">33&nbsp;€</span></td></tr>
-<tr><td><strong class="precios-opcion">Pack de 6 sesiones de Sakh Majat</strong><span class="precios-inc">Seis sesiones online de Sakh Majat 1 (unos 9,17 € por sesión).</span></td><td class="precios-dur">Se concreta en la consulta</td><td><span class="precio">55&nbsp;€</span></td></tr>
+<tr><td><strong class="precios-opcion">Pack de 3 sesiones de Sakh Majat</strong><span class="precios-inc">Tres sesiones online de Sakh Majat 1 (11&nbsp;€ por sesión).</span></td><td class="precios-dur">Se concreta en la consulta</td><td><span class="precio">33&nbsp;€</span></td></tr>
+<tr><td><strong class="precios-opcion">Pack de 6 sesiones de Sakh Majat</strong><span class="precios-inc">Seis sesiones online de Sakh Majat 1 (unos 9,17&nbsp;€ por sesión).</span></td><td class="precios-dur">Se concreta en la consulta</td><td><span class="precio">55&nbsp;€</span></td></tr>
 <tr><td><strong class="precios-opcion">Sesión suelta de Sakh Majat</strong><span class="precios-inc">Si prefieres no coger un pack, lo vemos en la consulta.</span></td><td class="precios-dur">Se concreta en la consulta</td><td><span class="precio precio-texto">A consultar</span></td></tr>
 </tbody>
 </table></div>
@@ -826,10 +826,10 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
     <h2>Packs y descuentos</h2>
     <p>Si sabes que vas a necesitar varias sesiones, los packs te salen más a cuenta:</p>
     <ul class="precios-list mb-4">
-      <li><i class="fa-solid fa-tag" aria-hidden="true"></i><span><strong class="text-[#2D1B3D]">Coaching holístico:</strong> 4 sesiones por 180 € (45 € cada una, frente a 50 € la sesión única) u 8 semanas por 320 €, con una sesión extra de regalo. El pago de los packs se puede fraccionar.</span></li>
-      <li><i class="fa-solid fa-tag" aria-hidden="true"></i><span><strong class="text-[#2D1B3D]">Coaching angelical:</strong> 4 sesiones por 200 €, un 17 % menos que pagarlas sueltas.</span></li>
-      <li><i class="fa-solid fa-tag" aria-hidden="true"></i><span><strong class="text-[#2D1B3D]">Sakh Majat:</strong> 3 sesiones por 33 € (11 € cada una) o 6 por 55 € (unos 9,17 €), 11 € menos que dos packs de 3.</span></li>
-      <li><i class="fa-solid fa-tag" aria-hidden="true"></i><span><strong class="text-[#2D1B3D]">Meditación:</strong> 8 semanas de mindfulness por 120 €, es decir, 15 € por clase frente a 18 € la sesión suelta.</span></li>
+      <li><i class="fa-solid fa-tag" aria-hidden="true"></i><span><strong class="text-[#2D1B3D]">Coaching holístico:</strong> 4 sesiones por 180&nbsp;€ (45&nbsp;€ cada una, frente a 50&nbsp;€ la sesión única) u 8 semanas por 320&nbsp;€, con una sesión extra de regalo. El pago de los packs se puede fraccionar.</span></li>
+      <li><i class="fa-solid fa-tag" aria-hidden="true"></i><span><strong class="text-[#2D1B3D]">Coaching angelical:</strong> 4 sesiones por 200&nbsp;€, un 17&nbsp;% menos que pagarlas sueltas.</span></li>
+      <li><i class="fa-solid fa-tag" aria-hidden="true"></i><span><strong class="text-[#2D1B3D]">Sakh Majat:</strong> 3 sesiones por 33&nbsp;€ (11&nbsp;€ cada una) o 6 por 55&nbsp;€ (unos 9,17&nbsp;€), 11&nbsp;€ menos que dos packs de 3.</span></li>
+      <li><i class="fa-solid fa-tag" aria-hidden="true"></i><span><strong class="text-[#2D1B3D]">Meditación:</strong> 8 semanas de mindfulness por 120&nbsp;€, es decir, 15&nbsp;€ por clase frente a 18&nbsp;€ la sesión suelta.</span></li>
     </ul>
     <p>En Reiki Delfín ahora mismo no hay packs: reservas las sesiones sueltas que necesites.</p>
   </div>
@@ -839,7 +839,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
     <h2>Formas de pago</h2>
     <p>Puedes pagar por transferencia bancaria, Bizum o PayPal, lo que te resulte más cómodo.</p>
     <h2 class="mt-12">Envío del preparado de Flores de Bach</h2>
-    <p>El preparado personalizado cuesta desde 25 € y el envío por correo a cualquier punto de España está incluido. Suele llegar en pocos días, con los frascos protegidos con plástico de burbujas dentro de una caja. Si vives en Ferrolterra (Ferrol, Narón y alrededores), también puedes recogerlo en mano.</p>
+    <p>El preparado personalizado cuesta desde 25&nbsp;€ y el envío por correo a cualquier punto de España está incluido. Suele llegar en pocos días, con los frascos protegidos con plástico de burbujas dentro de una caja. Si vives en Ferrolterra (Ferrol, Narón y alrededores), también puedes recogerlo en mano.</p>
     <h2 class="mt-12">Si necesitas cambiar la cita</h2>
     <p>Escríbeme por WhatsApp con antelación razonable y reprogramamos la sesión sin coste adicional. En los retiros, si tienes que cancelar o cambiar de fecha, lo hablamos y lo vemos caso a caso.</p>
   </div>
@@ -903,7 +903,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           <i class="fa-solid fa-chevron-down text-[#9B7EBD] transition-transform"></i>
         </button>
         <div class="p-6 bg-white hidden" data-landingsite-faq-answer="">
-          <p class="text-[#6B5B7A]">Sí. En coaching holístico, los 50 € de la sesión única pueden ajustarse si contratas un pack justo después, según disponibilidad. En coaching angelical puedes contratar el pack de 4 sesiones en cualquier momento.</p>
+          <p class="text-[#6B5B7A]">Sí. En coaching holístico, los 50&nbsp;€ de la sesión única pueden ajustarse si contratas un pack justo después, según disponibilidad. En coaching angelical puedes contratar el pack de 4 sesiones en cualquier momento.</p>
         </div>
       </div>
       <div class="border border-[#E5D9F2] rounded-2xl overflow-hidden" data-landingsite-faq-item="">
@@ -921,7 +921,7 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           <i class="fa-solid fa-chevron-down text-[#9B7EBD] transition-transform"></i>
         </button>
         <div class="p-6 bg-white hidden" data-landingsite-faq-answer="">
-          <p class="text-[#6B5B7A]">Sí. Cada una de las 13 lecturas cuesta 15 €, también las de Navidad, y la recibes en 24-48 horas. Puedes pedir las que quieras.</p>
+          <p class="text-[#6B5B7A]">Sí. Cada una de las 13 lecturas cuesta 15&nbsp;€, también las de Navidad, y la recibes en 24-48 horas. Puedes pedir las que quieras.</p>
         </div>
       </div>
     </div>
@@ -1007,6 +1007,9 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           </li>
           <li>
             <a href="/retiros-espirituales" class="text-[#B8A4C9] hover:text-white transition-colors">Retiros</a>
+          </li>
+          <li>
+            <a href="/precios" class="text-[#B8A4C9] hover:text-white transition-colors">Precios</a>
           </li>
         </ul>
       </div>
