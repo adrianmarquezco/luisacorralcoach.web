@@ -116,9 +116,13 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
         {
           "@type": "Offer",
           "name": "Preparado Personalizado de Flores de Bach",
-          "description": "Frasco elaborado con las esencias que tu caso necesite. El precio final depende de las esencias y gotas utilizadas.",
-          "price": "25",
+          "description": "Frasco elaborado con las esencias que tu caso necesite. Desde 25 €; el precio final depende de las esencias y gotas utilizadas.",
           "priceCurrency": "EUR",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": "25",
+            "priceCurrency": "EUR"
+          },
           "availability": "https://schema.org/InStock",
           "itemOffered": {
             "@id": "https://www.luisacorralcoach.com/flores-de-bach/preparado-personalizado#product"
@@ -1326,12 +1330,9 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
 <section class="code-section py-16 bg-[#FAF7FC]" id="flores-bach-mascotas">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-6">Flores de Bach para <span class="text-[#9B7EBD]">mascotas y perros</span></h2>
-      <p class="text-lg text-[#6B5B7A] mb-6 leading-relaxed">
-        Las flores de Bach también se usan como apoyo emocional complementario en perros y otros animales de compañía: nerviosismo, miedo a los ruidos o a los viajes, dificultad para quedarse solos o adaptación a cambios de rutina. Para mascotas, Luisa prepara una fórmula personalizada que se administra añadiendo unas gotas directamente en el agua que bebe el animal, de forma sencilla y sin ningún estrés añadido.
-      </p>
-      <p class="text-[#6B5B7A] text-base leading-relaxed">
-        Como con cualquier terapia floral, no sustituye la atención veterinaria: si tu mascota tiene un problema de salud o de comportamiento persistente, consúltalo también con tu veterinario. Si quieres un preparado de Flores de Bach para tu perro o mascota, cuéntamelo en la consulta inicial y se prepara junto con cualquier otra fórmula que necesites.
+      <h2 class="text-3xl md:text-4xl font-bold text-[#2D1B3D] mb-6">¿Y para tu <span class="text-[#9B7EBD]">perro o tu gato</span>?</h2>
+      <p class="text-lg text-[#6B5B7A] leading-relaxed">
+        También preparo <a href="/flores-de-bach/para-mascotas" class="text-[#7A5FA0] underline hover:text-[#9B7EBD]">Flores de Bach para mascotas</a>: unas gotas en el agua que bebe tu perro o tu gato, como apoyo emocional complementario ante el miedo a los petardos, quedarse solo o los cambios en casa. No sustituye al veterinario.
       </p>
     </div>
   </div>
@@ -1762,7 +1763,6 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           <li>
             <a href="/sobre-mi" class="text-[#B8A4C9] hover:text-white transition-colors">Sobre Mí</a>
           </li>
-          <li></li>
           <li>
             <a href="/testimonios" class="text-[#B8A4C9] hover:text-white transition-colors">Testimonios</a>
           </li>
@@ -1802,6 +1802,9 @@ function gtag_report_conversion_tel(url){var done=false;var cb=function(){if(don
           </li>
           <li>
             <a href="/retiros-espirituales" class="text-[#B8A4C9] hover:text-white transition-colors">Retiros</a>
+          </li>
+          <li>
+            <a href="/precios" class="text-[#B8A4C9] hover:text-white transition-colors">Precios</a>
           </li>
         </ul>
       </div>
