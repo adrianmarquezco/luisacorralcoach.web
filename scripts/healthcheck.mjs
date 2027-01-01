@@ -124,7 +124,7 @@ if (/\/\/www\./.test(BASE)) {
   for (const p of ['/', '/flores-de-bach']) {
     const { res } = await get(apex + p, { redirect: 'manual', method: 'HEAD' })
     const loc = (res && res.headers.get('location')) || ''
-    if (!res || res.status !== 301 || !loc.startsWith(BASE)) fail('sin www ' + p, `la versión sin www debe redirigir 301 a www (da ${res ? res.status : 'error'} ${loc})`)
+    if (!res || ![301, 308].includes(res.status) || !loc.startsWith(BASE)) fail('sin www ' + p, `la versión sin www debe redirigir (301/308) a www (da ${res ? res.status : 'error'} ${loc})`)
   }
 }
 
